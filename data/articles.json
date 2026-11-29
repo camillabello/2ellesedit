@@ -1,6 +1,884 @@
 {
-  "generatedAt": "2026-11-29T06:49:13.876326+00:00",
+  "generatedAt": "2026-11-29T16:51:44.861019+00:00",
   "articles": [
+    {
+      "id": "e1e0c24c6d32",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Exame",
+      "title": "Morre aos 85 anos Mike Love, um dos fundadores da lendária banda Beach Boys",
+      "excerpt": "Cantor e compositor ajudou a popularizar a surf music nos anos 1960 e integrou um dos grupos mais influentes da história do rock, com mais de 100 milhões de discos vendidos",
+      "image": null,
+      "link": "https://exame.com/pop/morre-aos-85-anos-mike-love-um-dos-fundadores-da-lendaria-banda-beach-boys/",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:39.514900+00:00"
+    },
+    {
+      "id": "cdcd31860521",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Exame",
+      "title": "A arte de transformar um apartamento em um lugar onde queremos viver",
+      "excerpt": "Anny Meisler, da LZ, defende que o decorado não é despesa de marketing: ele faz o comprador se imaginar no imóvel e acelera o giro das unidades",
+      "image": null,
+      "link": "https://exame.com/casual/a-arte-de-transformar-um-apartamento-em-um-lugar-onde-queremos-viver/",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:39.512918+00:00"
+    },
+    {
+      "id": "a28214c3de3c",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Exame",
+      "title": "Com marca da Accor, criadora do Madero Harbour vende imóveis no Uruguai via Coelho da Fonseca",
+      "excerpt": "Projeto do grupo por trás do Madero Harbour tem hotel de 80 quartos, renda em dólar e abertura prevista para 2029",
+      "image": null,
+      "link": "https://exame.com/mercado-imobiliario/com-marca-da-accor-criadora-do-madero-harbour-vende-imoveis-no-uruguai-via-coelho-da-fonseca/",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:39.511992+00:00"
+    },
+    {
+      "id": "f1b9f678cbb7",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Sallve recebe Ikesaki para dia de cocriação e treinamento",
+      "excerpt": "Dermoconsultores da rede de perfumaria estiveram na Casa Sallve, em São Paulo Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/sallve-recebe-ikesaki-para-dia-de-cocriacao-e-treinamento",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.746363+00:00"
+    },
+    {
+      "id": "f93ddaff12a6",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Protetor Solar Antioleosidade: por dentro da fórmula",
+      "excerpt": "Conheça os ativos que garantem alta proteção e controle de oleosidade o dia todo Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/protetor-solar-antioleosidade-por-dentro-da-formula",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.746077+00:00"
+    },
+    {
+      "id": "283ce354bb7c",
+      "editorial": "em-pauta",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Como usar o Protetor Solar Antioleosidade?",
+      "excerpt": "Vem tirar as principais dúvidas aqui Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/como-usar-o-protetor-solar-antioleosidade",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.745803+00:00"
+    },
+    {
+      "id": "9e9202d28a54",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Protetor Solar Antioleosidade: conheça 5 benefícios para pele oleosa",
+      "excerpt": "Pele sequinha e protegida o tempo todo Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/protetor-solar-antioleosidade-conheca-5-beneficios-para-pele-oleosa",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.745667+00:00"
+    },
+    {
+      "id": "69d7423c5925",
+      "editorial": "em-pauta",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Vitamina C Pura x Derivada: Quais as Diferenças?",
+      "excerpt": "Entenda cada tipo de vitamina C e descubra a melhor para sua rotina Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/vitamina-c-pura-x-derivadas-quais-as-diferencas",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.745380+00:00"
+    },
+    {
+      "id": "a7ae6836c7ca",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Bastão Vitamina C Pura: conheça a fórmula",
+      "excerpt": "Um tratamento antioxidante que devolve o viço, firmeza e reduz linhas Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-conheca-a-formula",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.745203+00:00"
+    },
+    {
+      "id": "246f1129a0ec",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "6 motivos para você se apaixonar pelo Bastão Vitamina C Pura",
+      "excerpt": "Conheça todos os benefícios dessa fórmula inovadora e inteligente Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/6-motivos-para-voce-se-apaixonar-pelo-bastao-vitamina-c-pura",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.744960+00:00"
+    },
+    {
+      "id": "db5832e5ea42",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Bastão Vitamina C Pura: conheça a tecnologia de dupla camada",
+      "excerpt": "Fórmula inteligente que protege a potência da vitamina C pura Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-conheca-a-tecnologia-de-dupla-camada",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.744649+00:00"
+    },
+    {
+      "id": "225607197097",
+      "editorial": "em-pauta",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Bastão Vitamina C Pura: como usar e com o que combinar?",
+      "excerpt": "Pele mais luminosa, firme e linhas finas reduzidas Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-como-usar-e-com-o-que-combinar",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.744345+00:00"
+    },
+    {
+      "id": "967d2e85a897",
+      "editorial": "em-pauta",
+      "scope": "nacional",
+      "source": "Sallve Blog",
+      "title": "Elastina: o que é e o que faz na nossa pele?",
+      "excerpt": "Essa estrutura tem tudo a ver com a elasticidade, como próprio nome já diz Mais",
+      "image": null,
+      "link": "https://www.sallve.com.br/blogs/sallve/elastina-o-que-e-e-o-que-faz-na-nossa-pele",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:31.744162+00:00"
+    },
+    {
+      "id": "ca23d81bf379",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "What we learned from the winner of the HM Design Award 2026, Macy Grimshaw",
+      "excerpt": "The French-British womenswear designer came out on top of an eight-person shortlist, chosen by a jury including Paloma Elsesser, IB Kamara, Emma Chopova and Laura Lowena",
+      "image": null,
+      "link": "https://www.dazeddigital.com/fashion/article/71407/1/what-we-learned-from-the-winner-of-the-hm-design-award-2026-macy-grimshaw?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-we-learned-from-the-winner-of-the-hm-design-award-2026-macy-grimshaw",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.494481+00:00"
+    },
+    {
+      "id": "ebef02abf9f3",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "Come Together: A new music photography auction to support Palestine",
+      "excerpt": "Organised in aid of Health Workers 4 Palestine, the auction features rare, one-of-a-kind portraits of Sinead O’Connor, Nirvana, Andre 3000, Bob Marley, and more",
+      "image": null,
+      "link": "https://www.dazeddigital.com/music/article/71406/1/come-together-a-new-music-photography-auction-to-support-palestine?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=come-together-a-new-music-photography-auction-to-support-palestine",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.493158+00:00"
+    },
+    {
+      "id": "564e7b5c9748",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "The Dazed beauty gift guide 2026",
+      "excerpt": "From skincare butches to whimsigoth witches, here’s our selection of the best beauty products to gift every archetype in your life this holiday season",
+      "image": null,
+      "link": "https://www.dazeddigital.com/beauty/article/71415/1/the-dazed-beauty-gift-guide-2026-christmas-presents-inspiration-archetypes?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-dazed-beauty-gift-guide-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.493000+00:00"
+    },
+    {
+      "id": "30af1726465d",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "Listen to Thaiboy Digital and Eurohead’s mix to cure your winter blues",
+      "excerpt": "Following the release of their new single, the duo smash together nostalgic club anthems, trance and early-2010s EDM on this exclusive Dazed Mix",
+      "image": null,
+      "link": "https://www.dazeddigital.com/music/article/71419/1/listen-to-thaiboy-digital-and-eurohead-s-mix-to-cure-the-winter-blues?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=listen-to-thaiboy-digital-and-eurohead-s-mix-to-cure-your-winter-blues",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.492801+00:00"
+    },
+    {
+      "id": "27d99ffae6a5",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "2026: The year underscores, Ninajirachi and Jane Remover changed pop",
+      "excerpt": "From the wild, weird fringes of the internet to the world’s biggest stages, the trailblazing trio’s entry into the mainstream is a milestone moment for pop music",
+      "image": null,
+      "link": "https://www.dazeddigital.com/music/article/71358/1/underscores-ninajirachi-jane-remover-interview-coachella-2026-breakthrough-music?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=2026-the-year-underscores-ninajirachi-and-jane-remover-changed-pop",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.492481+00:00"
+    },
+    {
+      "id": "7b5fd609162a",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "The 20 best albums of 2026, ranked",
+      "excerpt": "From Kiss Facility’s ethereal Khazna, to Underscores’ revolutionary U, we share our pick of the year’s greatest records",
+      "image": null,
+      "link": "https://www.dazeddigital.com/music/article/71423/1/the-20-best-albums-of-2026-ranked-underscores-charli-xcx-kelela-tinashe?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-20-best-albums-of-2026-ranked",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.492225+00:00"
+    },
+    {
+      "id": "ce8767bf5b3c",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "The 20 best tracks of 2026, ranked",
+      "excerpt": "Featuring Adéla’s ‘Ain’t In LA’, fakemink’s ‘Blow The Speaker’, and Tinashe’s full-throttle ‘Melatonin’",
+      "image": null,
+      "link": "https://www.dazeddigital.com/music/article/71422/1/the-20-best-tracks-of-2026-ranked-tinashe-melatonin-fakemink-adela-madonna?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-20-best-tracks-of-2026-ranked",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.492024+00:00"
+    },
+    {
+      "id": "3f842878d36e",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "‘This got deep so fast’: dexter in the newsagent meets Sampha",
+      "excerpt": "As two pioneers of a dreamy, soulful strain of RB, dexter in the newsagent and Sampha are natural kindred spirits. Here, the trailblazers come together to discuss the changing musical landscape…",
+      "image": null,
+      "link": "https://www.dazeddigital.com/music/article/71389/1/dexter-in-the-newsagent-meets-sampha-head-to-head-winter-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=this-got-deep-so-fast-dexter-in-the-newsagent-meets-sampha",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.491824+00:00"
+    },
+    {
+      "id": "fa527238ff36",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "Ningning in Shanghai: What went down at the Alo pop-up opening",
+      "excerpt": "As drinks flowed and the stars turned out, Dazed reported from Alo’s night of acrobats, crystals and athleisure",
+      "image": null,
+      "link": "https://www.dazeddigital.com/fashion/article/71426/1/ningning-in-shanghai-what-went-down-at-the-alo-pop-up-opening?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=ningning-in-shanghai-what-went-down-at-the-alo-pop-up-opening",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.491082+00:00"
+    },
+    {
+      "id": "506a02125ab4",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "Rico Akhtar is the TikTok baddie with a closet full of heat",
+      "excerpt": "We chat to the cult social media star about his style inspirations, gay awakening, and what everyone gets so wrong about 2016 fashion",
+      "image": null,
+      "link": "https://www.dazeddigital.com/fashion/article/71425/1/rico-akhtar-tiktok-baddie-with-a-closet-full-of-heat-dazed-fashion-network?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=rico-akhtar-is-the-tiktok-baddie-with-a-closet-full-of-heat",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:51:25.490684+00:00"
+    },
+    {
+      "id": "23fe2c723ef0",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Victoria Beckham Pre-Fall 2027",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b083211e4152c646ed98c60/master/pass/00001-victoria-beckham-pre-fall-2027-credit-brand.jpg",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/victoria-beckham",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:50:10+00:00"
+    },
+    {
+      "id": "b6fc9976aee8",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "McQueen Pre-Fall 2027",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b0708d4d35b5afde2e68468/master/pass/00001-alexander-mcqueen-pre-fall-2027-credit-brand.jpg",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/alexander-mcqueen",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:50:10+00:00"
+    },
+    {
+      "id": "5b8c44abe850",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "Mariah Carey Channels Old St. Nick in Three Festive Gucci Looks for Her Christmas Tour in Birmingham",
+      "excerpt": "Carey worked alongside a few stylists and the Italian designer brand to bring her tour ensembles to life.",
+      "image": null,
+      "link": "https://wwd.com/pop-culture/celebrity-news/mariah-carey-festive-gucci-gown-christmas-tour-1239468515/",
+      "mentions": [
+        "Gucci"
+      ],
+      "pubDate": "2026-11-29T16:43:14+00:00"
+    },
+    {
+      "id": "bfb658211b57",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Harper's Bazaar Brasil",
+      "title": "Como NIGO transformou a cultura de rua em luxo",
+      "excerpt": "Em dezembro de 2004, na manhã de um sábado, uma fila dava a volta no quarteirão da Greene Street, em SoHo, Nova York. Muitas pessoas esperavam pela abertura da primeira loja da A Bathing Ape nos…",
+      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/11/nigo-kenzo-768x1152.jpg",
+      "link": "https://harpersbazaar.uol.com.br/bazaar-man/como-nigo-transformou-a-cultura-de-rua-em-luxo/",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:25:23+00:00"
+    },
+    {
+      "id": "bd41950bbbef",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Harper's Bazaar Brasil",
+      "title": "O glamour segundo a Taller Marmo",
+      "excerpt": "Nossas roupas têm uma identidade autoral forte porque o processo criativo não é diluído por outras vozes: cada peça expressa diretamente a nossa visão.” A fala de Riccardo Audisio e Yago Goicoechea…",
+      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/11/TM_FA26_1-768x1152.jpg",
+      "link": "https://harpersbazaar.uol.com.br/moda/o-glamour-segundo-a-taller-marmo/",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:24:53+00:00"
+    },
+    {
+      "id": "148590816f0f",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Harper's Bazaar US",
+      "title": "All the Red-Carpet Looks From the 2026 Fashion Trust Arabia Awards",
+      "excerpt": "From Venus Williams to Salma Hayek to Lily James",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/98f75117-112e-4ead-8607-82b5a8bbea8d.png",
+      "link": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74556714/all-the-red-carpet-looks-2026-fashion-trust-arabia-awards-photos/",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:19:13+00:00"
+    },
+    {
+      "id": "c31d21b7231b",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "The Best Dressed Stars of the Week Dialed Up the Razzle-Dazzle Factor",
+      "excerpt": "Glitzy holiday style is in full swing—with lots of killer suits, great gowns, and sparkling diamond jewels.",
+      "image": "https://assets.vogue.com/photos/6b0c4b9ccacae8d94d87dd08/master/pass/GettyImages-2306827747.jpg",
+      "link": "https://www.vogue.com/slideshow/10-best-dressed-stars-hoyeon-rihanna-keke-palmer",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:12:35+00:00"
+    },
+    {
+      "id": "14fcd239415e",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Harper's Bazaar Brasil",
+      "title": "O Pecado Mora ao Lado",
+      "excerpt": "Por Duda Leite O que é pecado para uns, pode ser a fonte de prazer para outros. Em Pecadora, baseado no best seller de Naná Pauvolih, Isabel (Rayssa Bratillieri) é uma evangélica que, sufocada pelas…",
+      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/11/PECADORA_Galeria_Michele-Albuquerque_05-768x478.jpg",
+      "link": "https://harpersbazaar.uol.com.br/cultura/o-pecado-mora-ao-lado/",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:09:14+00:00"
+    },
+    {
+      "id": "880687a281eb",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Por que protagonistas negros ainda são um dilema para autores brancos?",
+      "excerpt": "Declaração de Ali Hazelwood acende reflexões sobre os limites da criatividade na ficção quando o assunto é o protagonismo de personagens não brancos",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2023/07/THUMB-MATÉRIAS.png",
+      "link": "https://capricho.abril.com.br/comportamento/por-que-protagonistas-negros-ainda-sao-um-dilema-para-autores-brancos/",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:00:36+00:00"
+    },
+    {
+      "id": "156eaafb5293",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "Not Just Knee-High Boots—These Are the Winter 2026 Boot Trends to Know",
+      "excerpt": "Sierra Mayhew is a fashion editor at Who What Wear, bringing a decade of industry experience to the editorial team. Since joining in 2021, she has made her mark by blending luxury and accessible…",
+      "image": "https://cdn.mos.cms.futurecdn.net/pAoqkSxCFzSAfEkbLJpCWJ-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/shoes/winter-boot-trends-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T16:00:00+00:00"
+    },
+    {
+      "id": "dd9abb4ab9b0",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Clémentine Vaughn Has Her ‘Cinderella Fantasy’ in Chloé at Le Bal des Débutantes",
+      "excerpt": "From raiding her mother Claudia Schiffer’s archive to interning at Chloé, the Parsons student has been cultivating her own sense of style. For her society debut in Paris, she turned to Chemena Kamali.",
+      "image": "https://assets.vogue.com/photos/6b0c4735ed4d0ed82edda0fe/master/pass/261127_CHLOE_Shot04_0085.jpg",
+      "link": "https://www.vogue.com/article/clementine-vaughn-le-bal-des-debutantes-chloe-diary",
+      "mentions": [],
+      "pubDate": "2026-11-29T15:55:04+00:00"
+    },
+    {
+      "id": "caa947ff415f",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "Emma Corrin Plays Mannequin in Ornate Schiaparelli Jacket & Matching Mules at ‘Pride & Prejudice’ Immersive Experience",
+      "excerpt": "The actress' look was taken straight off the brand's spring 2027 runway.",
+      "image": null,
+      "link": "https://wwd.com/pop-culture/celebrity-news/emma-corrin-schiaparelli-jacket-pride-prejudice-experience-1239468486/",
+      "mentions": [],
+      "pubDate": "2026-11-29T15:51:31+00:00"
+    },
+    {
+      "id": "de96edc095c4",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "These 5 On-trend Ugg Styles Are Deeply Discounted For Cyber Monday",
+      "excerpt": "Chinazor \"Chichi\" Offor is a Georgia-born, Los Angeles–based Shopping editor who relocated from Brooklyn, New York, in 2022 and joined Who What Wear's West Coast offices. At WWW, she utilizes over 10…",
+      "image": "https://cdn.mos.cms.futurecdn.net/pbRs2MGbrnzD3p4dWSm8FQ-1920-80.gif",
+      "link": "https://www.whowhatwear.com/fashion/shopping/best-uggs-on-sale-anthropologie-cyber-monday-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T15:51:29+00:00"
+    },
+    {
+      "id": "00dd2f7d8992",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "These 27 J.Crew Cyber Monday Finds Scream Well-Dressed With Impeccable Taste",
+      "excerpt": "Ana Escalante is an award-winning journalist and Gen Z editor whose work ranges from dissecting size inclusivity at fashion week to discussing how American Girl Doll meme accounts are the the answer…",
+      "image": "https://cdn.mos.cms.futurecdn.net/BKDk5zSwJRnueXmfrb6Nng-1920-80.png",
+      "link": "https://www.whowhatwear.com/fashion/shopping/jcrew-cyber-week-sale-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T15:40:00+00:00"
+    },
+    {
+      "id": "f9dccee6b996",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Pedro Pascal se emociona ao relembrar suicídio da mãe: “Entendo essa dor”",
+      "excerpt": "Em entrevista, o ator falou sobre as tentativas de ajudá-la, seu processo de luto, os anos de terapia e a \"compaixão\" que passa por uma situação semelhante",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2025/04/camiseta-protect-the-dolls.jpg",
+      "link": "https://capricho.abril.com.br/entretenimento/pedro-pascal-se-emociona-ao-relembrar-suicidio-da-mae-entendo-essa-dor/",
+      "mentions": [],
+      "pubDate": "2026-11-29T15:38:37+00:00"
+    },
+    {
+      "id": "76a2ad27e318",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Emma Corrin’s Subversive Suiting Game Is Like No Other",
+      "excerpt": "On their “Pride and Prejudice” tour, Emma Corrin is leaning into cool, slightly-nineties tailoring that feels fresh.",
+      "image": "https://assets.vogue.com/photos/6b0c448fed4d0ed82edda0f8/master/pass/BGUS_3749735_002-1.jpg",
+      "link": "https://www.vogue.com/article/emma-corrin-suiting-style-pride-and-prejudice-2026-11-25",
+      "mentions": [],
+      "pubDate": "2026-11-29T15:32:13+00:00"
+    },
+    {
+      "id": "1bb71dcfa727",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Kendall Jenner’s Under-$200 Bag Is on Sale for Cyber Monday",
+      "excerpt": "Alix Earle, Camilla Cabello, and Becky G have also worn it.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/16438f33-a2d1-45f3-815b-14b0643923ce.jpg",
+      "link": "https://www.elle.com/fashion/shopping/a74442193/kendall-jenner-kate-spade-mini-duo-bag-black-friday-cyber-monday-sale-2026/",
+      "mentions": [],
+      "pubDate": "2026-11-29T15:13:00+00:00"
+    },
+    {
+      "id": "cfcbd2298b3c",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "The Vivid Return of Neons",
+      "excerpt": "Think: color to shock your palette.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/201289e2-5202-421a-b5e4-37a8a321ef9a.jpeg",
+      "link": "https://www.elle.com/fashion/trend-reports/a74519870/neon-fashion-trend-return-explained-2026/",
+      "mentions": [],
+      "pubDate": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "cd3a01e7e45b",
+      "editorial": "em-pauta",
+      "scope": "nacional",
+      "source": "Steal the Look",
+      "title": "A anabela está de volta e promete ser o salto confortável da vez",
+      "excerpt": "A anabela voltou com visual moderno e promete ser uma alternativa confortável. Veja como usar o salto com vestido, alfaiataria e jeans.",
+      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/11/Design-sem-nome-2026-11-27T181132.783.png",
+      "link": "https://stealthelook.com.br/a-anabela-esta-de-volta-e-promete-ser-o-salto-confortavel-da-vez/",
+      "mentions": [],
+      "pubDate": "2026-11-29T14:41:00+00:00"
+    },
+    {
+      "id": "fdf58e68a11f",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "The Best Thing to Buy This Cyber Weekend? Diamonds",
+      "excerpt": "Elizabeth Taylor would have loved this.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/143057d1-ec38-4d27-bc2a-34d0996b6b89.jpg",
+      "link": "https://www.elle.com/fashion/shopping/a74509329/brilliant-earth-black-friday-cyber-monday-sale-2026/",
+      "mentions": [],
+      "pubDate": "2026-11-29T14:41:00+00:00"
+    },
+    {
+      "id": "0088fe3b529c",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Taylor Swift’s Black Lace Top Is on Sale Right Now",
+      "excerpt": "Shop it while you can.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/6f8a4ccb-2a9f-4a17-b5ee-322a57420c3b.jpg",
+      "link": "https://www.elle.com/fashion/shopping/a74554293/taylor-swift-staud-top-black-friday-cyber-monday-sale-2026/",
+      "mentions": [],
+      "pubDate": "2026-11-29T14:35:00+00:00"
+    },
+    {
+      "id": "ff7388995bb2",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "Even Meghan Markle Can’t Resist Winter’s Hottest Coat Trend",
+      "excerpt": "The Duchess of Sussex, Meghan Markle, has been busy winterising her wardrobe since relocating to the Cotswolds from California.",
+      "image": "https://media.vogue.co.uk/photos/6b0c32976659bee847b49c2b/master/pass/meghan%20markle.jpeg",
+      "link": "https://www.vogue.co.uk/article/meghan-markle-winter-coat-trend",
+      "mentions": [],
+      "pubDate": "2026-11-29T14:17:57+00:00"
+    },
+    {
+      "id": "6bde3db945ba",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Harper's Bazaar US",
+      "title": "The 20 Best Black Friday 2026 Skincare Deals for Women Over 50",
+      "excerpt": "Save up to 40 percent on top brands like Caudalíe, Lyma, and Estée Lauder",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/129ee4be-1753-415e-a58f-fda5b7d8b612.jpg",
+      "link": "https://www.harpersbazaar.com/beauty/skin-care/a74512950/best-black-friday-mature-skin-beauty-sales-deals-2026/",
+      "mentions": [],
+      "pubDate": "2026-11-29T14:12:00+00:00"
+    },
+    {
+      "id": "13bc2d1def16",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Ponto de cor vermelho no look é a dica de moda favorita do momento",
+      "excerpt": "Dos calçados às bolsas e às meias, incorporar o vermelho no look é uma forma simples de deixar combinações básicas mais estilosas",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/11/Ponto-vermelho-de-cor-no-look-e-a-dica-de-moda-favorita.png",
+      "link": "https://capricho.abril.com.br/moda/ponto-de-cor-vermelho-no-look-e-a-dica-de-moda-favorita-do-momento/",
+      "mentions": [],
+      "pubDate": "2026-11-29T14:00:05+00:00"
+    },
+    {
+      "id": "3685b23e2eef",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Harper's Bazaar US",
+      "title": "Simple and Elegant “Peach Petal” Nails Are a Fresh Alternative to Classic Pink: 5 Ways to Wear Them Now",
+      "excerpt": "Bookmark this for your next nail appointment",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/b6acd6cf-84c0-49dd-a057-f2937b921b97.jpg",
+      "link": "https://www.harpersbazaar.com/beauty/nails/a74520964/peach-petal-nails/",
+      "mentions": [],
+      "pubDate": "2026-11-29T14:00:00+00:00"
+    },
+    {
+      "id": "e00475694aa9",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "I'm Technically on a Spending Ban, But I Have to Make Exceptions for These 7 Beauty Products",
+      "excerpt": "Shannon Lawlor is the beauty director at Who What Wear UK. With over a decade of experience working for some of the beauty industry’s most esteemed titles, including Marie Claire, Glamour UK…",
+      "image": "https://cdn.mos.cms.futurecdn.net/EgYcARxPAXbgyYTL5j4u6b-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/beauty/shannon-lawlor-beauty-empties-november-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T13:29:30+00:00"
+    },
+    {
+      "id": "18302fe9f857",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "With His New LA Hotel, Ian Schrager Still Knows How to Throw a Party",
+      "excerpt": "At the newly opened Public West Hollywood, the founder of Studio 54 and king of the boutique hotel brings his “luxury for all” ethos to a mid-century Sunset Strip landmark.",
+      "image": "https://assets.vogue.com/photos/6b087ac9d88ffe24f93c8adf/master/pass/LOBBY%20at%20PUBLIC%20West%20Hollywood%203%20(Courtesy%20of%20Ian%20Schrager%20Company).jpg",
+      "link": "https://www.vogue.com/article/public-west-hollywood-hotel-ian-schrager-interview",
+      "mentions": [],
+      "pubDate": "2026-11-29T13:06:35+00:00"
+    },
+    {
+      "id": "4cf93bfe3989",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Como lidar com o ciúme de alguém de Sagitário?",
+      "excerpt": "Gostar de sagitarianos pode despertar inseguranças pela postura sociável e livre do signo",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2021/11/GettyImages-1219900562.jpg",
+      "link": "https://capricho.abril.com.br/comportamento/horoscopo-como-lidar-com-o-ciume-de-alguem-de-sagitario/",
+      "mentions": [],
+      "pubDate": "2026-11-29T13:00:41+00:00"
+    },
+    {
+      "id": "b5ab4a8a4d12",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Elle Brasil",
+      "title": "8 lugares em São Paulo para encomendar um kit de café da manhã digno de foto",
+      "excerpt": "De cestas artesanais a caixas de brunch com combinações de doces, salgados, cafés e frutas, selecionamos endereços paulistanos para transformar a primeira refeição do dia em um presente especial.",
+      "image": "https://images.elle.com.br/2026/11/encomendar-um-kit-de-cafe-da-manha-620x840.jpg",
+      "link": "https://elle.com.br/lifestyle/encomendar-um-kit-de-cafe-da-manha",
+      "mentions": [],
+      "pubDate": "2026-11-29T13:00:37+00:00"
+    },
+    {
+      "id": "743e35e6171c",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "From the Archives: Jeffrey Steingarten’s Three-Bird Culinary Odyssey",
+      "excerpt": "In December 1999, Steingarten investigated the turducken—a chicken stuffed inside a duck stuffed inside a turkey—and the considerable lengths to which one might go to prepare it.",
+      "image": "https://assets.vogue.com/photos/6afddd159ec9697bc7ebeeae/master/pass/1003-VO-WE20-01.jpg",
+      "link": "https://www.vogue.com/article/1999/12/from-the-archives-birds-of-a-feather",
+      "mentions": [],
+      "pubDate": "2026-11-29T13:00:00+00:00"
+    },
+    {
+      "id": "a8df630aad29",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Corduroy Pants Are the Cool-Weather Staple Your Wardrobe Needs",
+      "excerpt": "Swap your jeans for textured trousers that work from weekends to office days.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/165c9f37-0bc5-48ce-81fc-28314080e366.jpg",
+      "link": "https://www.elle.com/fashion/shopping/a74519969/how-to-style-corduroy-pants-outfits/",
+      "mentions": [],
+      "pubDate": "2026-11-29T13:00:00+00:00"
+    },
+    {
+      "id": "331abe69d1cc",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "I’ve Had My Eye on Sienna Miller’s Favourite High-Street Coat for Years—Now It's On Sale For 48 Hours",
+      "excerpt": "Marina Avraam is Senior Shopping Editor at Who What Wear UK , where she expertly navigates Zara, H&M, Toteme and Net-a-Porter (to name but a few) on a daily basis to unearth the most worthwhile…",
+      "image": "https://cdn.mos.cms.futurecdn.net/9TwbZ3pswpQPt8KE6ez8Mh-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/shopping/sienna-miller-aligne-coat-black-friday-sale-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T12:50:04+00:00"
+    },
+    {
+      "id": "3b7e3e2728d8",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "68 Best Beauty Black Friday Deals, According To A Vogue Editor",
+      "excerpt": "Black Friday is here, and the beauty deals span Vogue editor favourites. Shop for up-to-date insights on the best Black Friday beauty deals of 2026 here.",
+      "image": "https://media.vogue.co.uk/photos/6accf33f7469c9569e07d97f/master/pass/ED-121026-Shot_03_406_V5_CMYK.jpg",
+      "link": "https://www.vogue.co.uk/beauty/gallery/black-friday-beauty-deals-29-11-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T12:38:34+00:00"
+    },
+    {
+      "id": "62c5171dc49a",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Marie Claire Brasil",
+      "title": "Leila Pereira celebra conquista da Libertadores: 'Dedico esse título a vocês, mulheres'",
+      "excerpt": "Primeira mulher a presidir um clube campeão do torneio, a dirigente cumpriu a promessa de dançar funk com os jogadores do Palmeiras",
+      "image": "https://s2-marieclaire.glbimg.com/sIJyYydC_56KuyLd3meXa0DEUNI=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/Y/g/dEBdHjRgeW1fDUNsjPTQ/artes-site-14-.png",
+      "link": "https://revistamarieclaire.globo.com/carreira/noticia/2026/11/leila-pereira-celebra-conquista-da-libertadores-dedico-esse-titulo-a-voces-mulheres.ghtml",
+      "mentions": [],
+      "pubDate": "2026-11-29T12:29:47+00:00"
+    },
+    {
+      "id": "469c32c5e235",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "All the Red Carpet Looks From the 2026 Fashion Trust Arabia Awards",
+      "excerpt": "From Salma Hayek and Lily James to Amina Khalil and Razane Jammal, see what the stars wore to celebrate the next generation of fashion talent in Doha.",
+      "image": "https://assets.vogue.com/photos/6b0c12f813f7081e17e329d9/master/pass/Salma%20Hayek%202.jpg",
+      "link": "https://www.vogue.com/slideshow/red-carpet-looks-2026-fashion-trust-arabia-awards-2026-11-29",
+      "mentions": [],
+      "pubDate": "2026-11-29T12:26:09+00:00"
+    },
+    {
+      "id": "8cb5824284d1",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "This Currentbody Black Friday Deal Has Caught Our Attention",
+      "excerpt": "CurrentBody is a leader in the LED space. But which of its red light devices are worth the investment? Vogue puts the best CurrentBody products to the test.",
+      "image": "https://media.vogue.co.uk/photos/68a30db1598026f23d042a3b/master/pass/currentbody2.jpg",
+      "link": "https://www.vogue.co.uk/article/best-currentbody-black-friday-29-11-26",
+      "mentions": [],
+      "pubDate": "2026-11-29T12:01:11+00:00"
+    },
+    {
+      "id": "31df14485407",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "O Espetáculo Vai Começar: tudo o que você precisa saber sobre o k-drama da Netflix",
+      "excerpt": "Estrelada por Song Hye-kyo, Gong Yoo, Kim Seol-hyun e Cha Seung-won, nova série de época mergulha nos bastidores da indústria musical sul-coreana.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/11/o-espetaculo-vai-comecar-netflix.jpg",
+      "link": "https://capricho.abril.com.br/entretenimento/o-espetaculo-vai-comecar-tudo-o-que-voce-precisa-saber-sobre-o-novo-k-drama-da-netflix/",
+      "mentions": [],
+      "pubDate": "2026-11-29T12:00:49+00:00"
+    },
+    {
+      "id": "b21495a9ef9a",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "36 Cyber Week Deals from Nordstrom, Levi's, and Aritzia I'd Buy Even at Full Price",
+      "excerpt": "Nikki Chwatt is an associate fashion editor based in New York City. She joined Who What Wear in 2024 after writing fashion, beauty, and lifestyle content for WWD, Well+Good, Editorialist, and more…",
+      "image": "https://cdn.mos.cms.futurecdn.net/TVVJMbPXUnj2Q54yTi6eSQ-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/nordstrom-levis-aritzia-cyber-week-sale-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T12:00:00+00:00"
+    },
+    {
+      "id": "c65aa90b75e3",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "From Avène to A313: These Iconic French Pharmacy Essentials Are On Sale Right Now",
+      "excerpt": "Kaitlyn McLintock is a Beauty Editor at Who What Wear. She has 10 years of experience in the editorial industry, having previously written for other industry-leading publications, like Byrdie…",
+      "image": "https://cdn.mos.cms.futurecdn.net/f8QKao9pqe6qpSs8fdmu8f-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/beauty/skin/french-pharmacy-products-cyber-monday",
+      "mentions": [],
+      "pubDate": "2026-11-29T12:00:00+00:00"
+    },
+    {
+      "id": "f71c766ad0a6",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "The Story Behind Keira Knightley’s Emerald-Green Slip Dress From ‘Atonement’",
+      "excerpt": "Nearly two decades after its big-screen debut, the Jacqueline Durran-designed dress is heading to auction at Christie’s—with a six-figure estimate.",
+      "image": "https://assets.vogue.com/photos/68ff69b287bb4d3bb1540ee6/master/pass/EC-271025-P3RR5D-(1).jpg",
+      "link": "https://www.vogue.com/article/keira-knightley-emerald-green-slip-dress-atonement",
+      "mentions": [],
+      "pubDate": "2026-11-29T11:54:10+00:00"
+    },
+    {
+      "id": "e2b47465beef",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Vogue Brasil",
+      "title": "Jockey Club de São Paulo ganha três espaços restaurados para eventos com vista para a pista",
+      "excerpt": "Enquanto mantém a programação aberta ao público aos sábados, o complexo Art Déco na Cidade Jardim amplia sua estrutura de restauro com novos ambientes para festas, desfiles e ensaios",
+      "image": "https://s2-vogue.glbimg.com/qvSZPkJVA3LVjOmMl-UkDAy_3o8=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/N/S/aBceHLQmWPaAmpQ61LXA/jockey-garden-2-.jpg",
+      "link": "https://vogue.globo.com/lifestyle/noticia/2026/11/jockey-club-de-sao-paulo-ganha-tres-espacos-restaurados-para-eventos-com-vista-para-a-pista.ghtml",
+      "mentions": [],
+      "pubDate": "2026-11-29T11:47:44+00:00"
+    },
+    {
+      "id": "ede65f045afd",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Elle Brasil",
+      "title": "6 maneiras de usar bandanas no cabelo para elevar seus penteados de verão",
+      "excerpt": "Dos penteados clássicos aos truques atualizados, veja como as bandanas no cabelo podem transformar seu visual na temporada mais quente do ano.",
+      "image": "https://images.elle.com.br/2026/11/bandanas-no-cabelo-3-620x840.png",
+      "link": "https://elle.com.br/beleza/penteados-com-bandanas-no-cabelo",
+      "mentions": [],
+      "pubDate": "2026-11-29T11:19:29+00:00"
+    },
+    {
+      "id": "50c663d79e4b",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "Petite Fashion People Are Using This Top Trend To Elevate Blazers and Trousers",
+      "excerpt": "Natalie Munro is Who What Wear UK’s news writer. Having worked in the fashion industry since her time at university—where she obtained a BA in Journalism from University of the Arts London…",
+      "image": "https://cdn.mos.cms.futurecdn.net/sELdTkP8zyxYUXuGicWir8-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/petite-winter-outfit-formula-nicola-coughlan-2026",
+      "mentions": [],
+      "pubDate": "2026-11-29T11:18:49+00:00"
+    },
+    {
+      "id": "821ecc1a50df",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Selena Gomez Has a Manicure for Every Kind of Holiday Mood",
+      "excerpt": "From molten silver to a smoky take on the classic Christmas red, Selena Gomez is working her way through winter’s biggest nail trends.",
+      "image": "https://assets.vogue.com/photos/6b0c07862b18b554439f0497/master/pass/SnapInsta.to_936271160_18753584917019724_4515288504037017441_n.jpg",
+      "link": "https://www.vogue.com/article/selena-gomez-has-a-manicure-for-every-kind-of-holiday-mood-2026-11-29",
+      "mentions": [],
+      "pubDate": "2026-11-29T11:11:23+00:00"
+    },
+    {
+      "id": "e17f48004459",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Steal the Look",
+      "title": "7 dias, 7 looks: inspirações leves e atuais para acertar no visual a semana inteira",
+      "excerpt": "Sua curadoria especial de looks chegou! Vem conferir mais 7 inspirações de visuais estilosos para a semana.",
+      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/11/looks-para-semana-inspiracao-moda-capa-1024x1024.png",
+      "link": "https://stealthelook.com.br/7-dias-7-looks-inspiracoes-leves-e-atuais-para-acertar-no-visual-a-semana-inteira/",
+      "mentions": [],
+      "pubDate": "2026-11-29T11:00:00+00:00"
+    },
+    {
+      "id": "d9b702cad59e",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "I'm a Senior Fashion Editor—These Are My Top Beauty Gift Picks of 2026",
+      "excerpt": "Allyson is a senior editor for Who What Wear. She joined the company in 2014 as co-founder Katherine Power's executive assistant and over the years has written hundreds of stories for Who What Wear…",
+      "image": "https://cdn.mos.cms.futurecdn.net/bgDJLdE3beod764mfYggB4-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/beauty/fashion-editor-approved-beauty-gifts",
+      "mentions": [],
+      "pubDate": "2026-11-29T11:00:00+00:00"
+    },
+    {
+      "id": "5a3a94e11209",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Highsnobiety",
+      "title": "The Grinch Isn't Ready for These Nike Dunks",
+      "excerpt": "Keep the holiday spirit loud and unapologetic with the Nike Dunk Low Christmas.",
+      "image": null,
+      "link": "https://www.highsnobiety.com/p/nike-dunk-low-christmas/",
+      "mentions": [],
+      "pubDate": "2026-11-29T10:20:00+00:00"
+    },
+    {
+      "id": "66577be5e052",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "The Cut",
+      "title": "Weekly Horoscopes by Madame Clairevoyant: November 29–December 5",
+      "excerpt": "Don’t try to hide your feelings as Venus enters Scorpio this week.",
+      "image": "https://pyxis.nymag.com/v1/imgs/888/68c/eb4712528a957f6f1d3b7de44587809fcb-week-2--sag.1x.rsocial.w1200.jpg",
+      "link": "http://www.thecut.com/article/weekly-horoscopes-madame-clairevoyant-week-of-november-29-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+      "mentions": [],
+      "pubDate": "2026-11-29T10:00:07+00:00"
+    },
+    {
+      "id": "c50bf9b2b5b0",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Steal the Look",
+      "title": "Conceição Evaristo, a escritora que revolucionou a literatura brasileira",
+      "excerpt": "elebrando os 80 anos de Conceição Evaristo, nosso Raio-X mergulha na história, nos livros indispensáveis e no conceito de escrevivência da autora.",
+      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/11/raio-x-conceicao-evaristo-escritoras-brasileiras-capa-1024x1024.png",
+      "link": "https://stealthelook.com.br/conceicao-evaristo-a-escritora-que-revolucionou-a-literatura-brasileira/",
+      "mentions": [],
+      "pubDate": "2026-11-29T10:00:00+00:00"
+    },
+    {
+      "id": "895f1766424b",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Wallpaper*",
+      "title": "Discover Christopher Dresser, Britain's first industrial designer",
+      "excerpt": "Clare Dowdy is a London-based freelance design and architecture journalist who has written for titles including Wallpaper*, BBC, Monocle and the Financial Times. She’s the author of ‘Made In London…",
+      "image": "https://cdn.mos.cms.futurecdn.net/dsMKZ9hNatiYAYCkrFbCra-1920-80.png",
+      "link": "https://www.wallpaper.com/design-interiors/christopher-dresser-guide",
+      "mentions": [],
+      "pubDate": "2026-11-29T10:00:00+00:00"
+    },
     {
       "id": "0a37a6c8a72a",
       "editorial": "cultura",
@@ -14,280 +892,306 @@
       "pubDate": "2026-11-29T09:50:00+00:00"
     },
     {
-      "id": "ec99f5a35f60",
+      "id": "89fc9beccefa",
       "editorial": "moda",
       "scope": "nacional",
-      "source": "Exame",
-      "title": "Parada de Ação de Graças da Macy’s celebra centenário com edição histórica em Nova York",
-      "excerpt": "Pela primeira vez em 100 anos, o tradicional desfile precisou ser adiado por causa das condições climáticas. Realizado neste sábado 28, o evento reuniu balões, carros alegóricos e apresentações…",
-      "image": null,
-      "link": "https://exame.com/casual/parada-de-acao-de-gracas-da-macys-celebra-centenario-com-edicao-historica-em-nova-york/",
+      "source": "Elle Brasil",
+      "title": "6 tendências de acessórios que atualizam o visual sem esforço",
+      "excerpt": "De colares de miçangas aos broches de pluma: estas seis tendências de acessórios mostram como transformar qualquer look.",
+      "image": "https://images.elle.com.br/2026/11/tendencias-de-acessorios-para-o-verao-00-1-620x840.jpg",
+      "link": "https://elle.com.br/moda/tendencias-de-acessorios-atualizam-visual",
       "mentions": [],
-      "pubDate": "2026-11-29T06:49:08.622524+00:00"
+      "pubDate": "2026-11-29T09:10:51+00:00"
     },
     {
-      "id": "f1b9f678cbb7",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Sallve recebe Ikesaki para dia de cocriação e treinamento",
-      "excerpt": "Dermoconsultores da rede de perfumaria estiveram na Casa Sallve, em São Paulo Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/sallve-recebe-ikesaki-para-dia-de-cocriacao-e-treinamento",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.821698+00:00"
-    },
-    {
-      "id": "f93ddaff12a6",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Protetor Solar Antioleosidade: por dentro da fórmula",
-      "excerpt": "Conheça os ativos que garantem alta proteção e controle de oleosidade o dia todo Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/protetor-solar-antioleosidade-por-dentro-da-formula",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.821415+00:00"
-    },
-    {
-      "id": "283ce354bb7c",
+      "id": "99c76f92d2b0",
       "editorial": "em-pauta",
       "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Como usar o Protetor Solar Antioleosidade?",
-      "excerpt": "Vem tirar as principais dúvidas aqui Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/como-usar-o-protetor-solar-antioleosidade",
+      "source": "Marie Claire Brasil",
+      "title": "O batom matte está de volta — e nunca foi tão cool: 7 produtos para apostar na tendência",
+      "excerpt": "Depois de temporadas dominadas por glosses e lip oils, o acabamento opaco recupera espaço com fórmulas mais confortáveis e novas maneiras de usar. Reunimos 10 batons para atualizar o nécessaire",
+      "image": "https://s2-marieclaire.glbimg.com/bK92mymxOwheH3wQ2E8d-RDp3Lw=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/y/z/CmxM0VRAiEJEanicMQkQ/batom-matte-fotor-20261127161016.png",
+      "link": "https://revistamarieclaire.globo.com/beleza/noticia/2026/11/o-batom-matte-esta-de-volta-e-nunca-foi-tao-cool-7-produtos-para-apostar-na-tendencia.ghtml",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.821141+00:00"
+      "pubDate": "2026-11-29T09:03:00+00:00"
     },
     {
-      "id": "9e9202d28a54",
+      "id": "277c9bd7397d",
       "editorial": "beleza",
       "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Protetor Solar Antioleosidade: conheça 5 benefícios para pele oleosa",
-      "excerpt": "Pele sequinha e protegida o tempo todo Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/protetor-solar-antioleosidade-conheca-5-beneficios-para-pele-oleosa",
+      "source": "Marie Claire Brasil",
+      "title": "Procurando o corretivo ideal? Veja 6 opções que dão conta das olheiras",
+      "excerpt": "Entre versões líquidas, cremosas e com ativos de tratamento, reunimos alternativas para cada tipo de pele e gosto pessoal",
+      "image": "https://s2-marieclaire.glbimg.com/6qWwNDSqR-pslVBEfeCeXZTMHDU=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/w/u/M1ppIWQ1ysEKbMMRnGWg/destaque-materia-16-.jpg",
+      "link": "https://revistamarieclaire.globo.com/beleza/noticia/2026/11/procurando-o-corretivo-ideal-veja-6-opcoes-que-dao-conta-das-olheiras.ghtml",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.820997+00:00"
+      "pubDate": "2026-11-29T09:02:00+00:00"
     },
     {
-      "id": "69d7423c5925",
+      "id": "b6a599cd61c4",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Marie Claire Brasil",
+      "title": "7 finalizadores que blindam o cabelo contra o frizz e a umidade do verão",
+      "excerpt": "Eles alinham os fios e mantêm o brilho natural sem pesar",
+      "image": "https://s2-marieclaire.glbimg.com/CFkqQ50OZRXHEHhSn_bUjYNDIMM=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/p/P/0zct7URQOk6RXXWA4xwQ/saveclip.app-878239000-18651334381014387-7524899495249948908-n-2.jpg",
+      "link": "https://revistamarieclaire.globo.com/beleza/noticia/2026/11/7-finalizadores-que-blindam-o-cabelo-contra-o-frizz-e-a-umidade-do-verao.ghtml",
+      "mentions": [],
+      "pubDate": "2026-11-29T09:02:00+00:00"
+    },
+    {
+      "id": "9fa17a35acf2",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Marie Claire Brasil",
+      "title": "Cabelos ralos após os 50 anos: veja com que frequência você deve lavá-los para manter o volume",
+      "excerpt": "Durante a menopausa, é comum notar que a textura do cabelo muda e ele fica mais fino. Para lidar com essas mudanças sem danificar ainda mais os fios, um dermatologista recomenda ajustar a frequência…",
+      "image": "https://s2-marieclaire.glbimg.com/-451ovWJDXJTyCBB2STBWpuYT7g=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/a/C/ZGEf2WSzSAwYsavu3AOA/nicolekidman-1788748632-3980634049809592642-1637269350-fotor-20261127191132.png",
+      "link": "https://revistamarieclaire.globo.com/beleza/noticia/2026/11/cabelos-ralos-apos-os-50-anos-veja-com-que-frequencia-voce-deve-lava-los-para-manter-o-volume-1.ghtml",
+      "mentions": [],
+      "pubDate": "2026-11-29T09:01:00+00:00"
+    },
+    {
+      "id": "824b7d399dfe",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Temperatura Máxima hoje: Qual filme a Globo exibe neste domingo (29/11/2026)",
+      "excerpt": "Aventura de ficção científica estrelada por John Boyega e Cailee Spaeny coloca robôs gigantes em batalhas de alto impacto na tarde de domingo.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/11/Circulo-de-Fogo-A-Revolta.png",
+      "link": "https://capricho.abril.com.br/entretenimento/temperatura-maxima-hoje-qual-filme-a-globo-exibe-neste-domingo-29-11-2026/",
+      "mentions": [],
+      "pubDate": "2026-11-29T09:00:39+00:00"
+    },
+    {
+      "id": "9d6d16acd688",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Qual a fase da Lua neste domingo (29/11/2026)? Veja o calendário lunar do mês de novembro",
+      "excerpt": "Cinco dias após o auge da Lua Cheia, o satélite natural exibe cerca de 71% de iluminação no céu noturno e segue ditando o ritmo das marés no litoral.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2018/06/lua-de-cada-signo-4.jpg",
+      "link": "https://capricho.abril.com.br/comportamento/qual-a-fase-da-lua-neste-domingo-29-11-2026-veja-o-calendario-lunar-do-mes-de-novembro/",
+      "mentions": [],
+      "pubDate": "2026-11-29T09:00:36+00:00"
+    },
+    {
+      "id": "c7f610c30368",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Look do dia: Cate Blanchett brilha em Paris com casaco e couro",
+      "excerpt": "A atriz inaugurou as luzes de Natal da Champs-Élysées apostando no color blocking outonal com muito estilo, mesmo sob a chuva.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2025/07/Squid_Game_n_S3_E6_00_47_36_04R.jpg",
+      "link": "https://capricho.abril.com.br/moda/look-do-dia-cate-blanchett-brilha-em-paris-com-casaco-e-couro/",
+      "mentions": [],
+      "pubDate": "2026-11-29T09:00:20+00:00"
+    },
+    {
+      "id": "3bfd86e730fa",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "Not Sure What to Wear to an NBA Game? Devon Lee Carlson's Solution is So Chic",
+      "excerpt": "Eliza Huber is currently the Associate Editorial Director at Who What Wear. She joined the company in 2021 as a fashion editor after spending four years as a writer at Refinery29. At WWW, she…",
+      "image": "https://cdn.mos.cms.futurecdn.net/VtjFbFySfTd2bf95DiUUz6-1920-80.png",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/devon-lee-carlson-nba-los-angeles-lakers-matching-shoes",
+      "mentions": [],
+      "pubDate": "2026-11-29T09:00:00+00:00"
+    },
+    {
+      "id": "57558851e960",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Wallpaper*",
+      "title": "‘What I love about the Playboy pictures is how much fun she seems to be having’: Leonard Baby paints Anna Nicole Smith",
+      "excerpt": "Hannah Silver is Head of Art &amp; Culture at Wallpaper*. A writer, editor and author with over 20 years of experience in journalism, spanning national newspapers and independent magazines, she has…",
+      "image": "https://cdn.mos.cms.futurecdn.net/dNRKsVkGcwpLnGAreCzC7o-1920-80.png",
+      "link": "https://www.wallpaper.com/art/exhibitions-shows/leonard-baby-paints-anna-nicole-smith-miami-art-week",
+      "mentions": [],
+      "pubDate": "2026-11-29T09:00:00+00:00"
+    },
+    {
+      "id": "91dd6b078ca0",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Hypebeast",
+      "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
+      "excerpt": "Summary Timberland and Aimé Leon Dore return for the fifth installment of their partnership with a reworked take on the 6-Inch Waterproof BootThe upper uses premium waterproof C. F. Stead leather…",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F28%2Ftimberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "link": "https://hypebeast.com/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
+      "mentions": [],
+      "pubDate": "2026-11-29T08:00:39+00:00"
+    },
+    {
+      "id": "4a323319ce83",
       "editorial": "em-pauta",
-      "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Vitamina C Pura x Derivada: Quais as Diferenças?",
-      "excerpt": "Entenda cada tipo de vitamina C e descubra a melhor para sua rotina Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/vitamina-c-pura-x-derivadas-quais-as-diferencas",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.820727+00:00"
+      "scope": "internacional",
+      "source": "Vogue Paris",
+      "title": "J-5 avant le défilé Dior : pourquoi tous les chemins mènent en Irlande ?",
+      "excerpt": "À cinq jours du défilé Dior automne 2027 de Jonathan Anderson, cap sur l’Irlande, terre natale du créateur. L’occasion de revenir aux sources de son univers singulier et de décrypter le phénomène qui…",
+      "image": "https://media.vogue.fr/photos/6b099701e7269c6aa9d5a867/master/pass/1499530476",
+      "link": "https://www.vogue.fr/article/pourquoi-le-monde-adore-irlande",
+      "mentions": [
+        "Dior"
+      ],
+      "pubDate": "2026-11-29T08:00:00+00:00"
     },
     {
-      "id": "a7ae6836c7ca",
+      "id": "0d8f67c496f5",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Vogue Paris",
+      "title": "Jane Austen : les meilleures adaptations de son œuvre",
+      "excerpt": "Ses romans passionnés, réalistes et ironiques sur la société britannique de la fin du XVIIIe siècle sont aujourd'hui lus dans le monde entier et inspirent toujours et encore le cinéma. Voici les…",
+      "image": "https://media.vogue.fr/photos/5c2f444bec4de7ab369b5efc/master/pass/010_a7a08b31_231_jpg_980.jpg",
+      "link": "https://www.vogue.fr/culture/a-voir/story/jane-austen-adaptations-films-livres",
+      "mentions": [],
+      "pubDate": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "id": "32fbfe253679",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Hypebeast",
+      "title": "LE LABO Introduces a Hand Cream Featuring the Tokyo-Exclusive Scent GAIAC 10",
+      "excerpt": "Fragrance brand Le Labo is launching a hand cream that allows you to enjoy the scent of its Tokyo-exclusive fragrance, GAIAC 10. GAIAC 10 is a woody musk fragrance that features guaiac wood as its…",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Fle-labo-gaiac-10-perfuming-hand-cream-tokyo-limited-info00.jpg?w=800&cbr=1&q=90&fit=max",
+      "link": "https://hypebeast.com/2026/11/le-labo-gaiac-10-perfuming-hand-cream-tokyo-limited-info",
+      "mentions": [],
+      "pubDate": "2026-11-29T07:30:24+00:00"
+    },
+    {
+      "id": "e2f4160633a4",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Marie Claire Brasil",
+      "title": "Aos 73 anos, Deize Silva desmonta casas de pessoas que morreram: 'Tenho medo da morte, mas penso na dificuldade da família'",
+      "excerpt": "À frente de uma empresa de mudanças, Deize Silva passou a organizar também os pertences de pessoas que morreram. À Marie Claire, ela conta sobre a rotina da profissão e os desafios de lidar com…",
+      "image": "https://s2-marieclaire.glbimg.com/09t-04YDp9S56exudRUoSjpFVNY=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/6/r/EmzDM6TO2tsBHrbXWwOQ/memorias-em-uma-xicara-de-cha.png",
+      "link": "https://revistamarieclaire.globo.com/carreira/noticia/2026/11/aos-73-anos-deize-silva-desmonta-casas-de-pessoas-que-morreram-tenho-medo-da-morte-mas-penso-na-dificuldade-da-familia.ghtml",
+      "mentions": [],
+      "pubDate": "2026-11-29T07:30:00+00:00"
+    },
+    {
+      "id": "857cf5c82d2a",
       "editorial": "beleza",
       "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Bastão Vitamina C Pura: conheça a fórmula",
-      "excerpt": "Um tratamento antioxidante que devolve o viço, firmeza e reduz linhas Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-conheca-a-formula",
+      "source": "Vogue Brasil",
+      "title": "Refresh facial: quatro novas tecnologias para renovar a pele até o Natal",
+      "excerpt": "Com resultados perceptíveis já na primeira sessão, conheça os tratamentos aprovados por dermatologistas que prometem melhorar viço, textura e firmeza sem downtime",
+      "image": "https://s2-vogue.glbimg.com/3wSXsxKSFyTLKHeD9VVXRAFHRfs=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/w/9/K3KTG2STizmWl7cCSjqw/2022-04-11-brilho-interior-7.jpg",
+      "link": "https://vogue.globo.com/beleza/noticia/2026/11/refresh-facial-quatro-novas-tecnologias-para-renovar-a-pele-ate-o-natal.ghtml",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.820552+00:00"
+      "pubDate": "2026-11-29T07:06:00+00:00"
     },
     {
-      "id": "246f1129a0ec",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "6 motivos para você se apaixonar pelo Bastão Vitamina C Pura",
-      "excerpt": "Conheça todos os benefícios dessa fórmula inovadora e inteligente Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/6-motivos-para-voce-se-apaixonar-pelo-bastao-vitamina-c-pura",
+      "id": "4e51e484b298",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Pisces Daily Horoscope",
+      "excerpt": "(February 19 - March 20)",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/pisces-final-65c5440b949f5.jpg",
+      "link": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.820309+00:00"
+      "pubDate": "2026-11-29T07:00:09+00:00"
     },
     {
-      "id": "db5832e5ea42",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Bastão Vitamina C Pura: conheça a tecnologia de dupla camada",
-      "excerpt": "Fórmula inteligente que protege a potência da vitamina C pura Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-conheca-a-tecnologia-de-dupla-camada",
+      "id": "65912dbaff42",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "The Best Fashion Awards Looks Of All Time, According To Vogue Editors",
+      "excerpt": "The Vogue editors recall their favourite looks from The Fashion Awards over the years.",
+      "image": "https://media.vogue.co.uk/photos/65490936cf3bebccf9de7213/master/pass/dianabfa_89_GettyImages-459228082.jpg",
+      "link": "https://www.vogue.co.uk/gallery/vogue-favourite-fashion-awards-looks",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.820001+00:00"
+      "pubDate": "2026-11-29T07:00:00+00:00"
     },
     {
-      "id": "225607197097",
+      "id": "685d3817630e",
       "editorial": "em-pauta",
-      "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Bastão Vitamina C Pura: como usar e com o que combinar?",
-      "excerpt": "Pele mais luminosa, firme e linhas finas reduzidas Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-como-usar-e-com-o-que-combinar",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "A Red Light Shower Head Promises Better Skin And Deeper Sleep – Do They Actually Work?",
+      "excerpt": "I swapped my usual shower head for HigherDOSE’s Red Light Showerhead Filter for better skin and sleep. Here's what happened.",
+      "image": "https://media.vogue.co.uk/photos/6b0737c1c4b051696d11163a/master/pass/0008858R1008.jpg",
+      "link": "https://www.vogue.co.uk/article/red-light-therapy-shower-head",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.819711+00:00"
+      "pubDate": "2026-11-29T07:00:00+00:00"
     },
     {
-      "id": "967d2e85a897",
-      "editorial": "em-pauta",
-      "scope": "nacional",
-      "source": "Sallve Blog",
-      "title": "Elastina: o que é e o que faz na nossa pele?",
-      "excerpt": "Essa estrutura tem tudo a ver com a elasticidade, como próprio nome já diz Mais",
-      "image": null,
-      "link": "https://www.sallve.com.br/blogs/sallve/elastina-o-que-e-e-o-que-faz-na-nossa-pele",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:59.819529+00:00"
-    },
-    {
-      "id": "ca23d81bf379",
+      "id": "702eef1a6da2",
       "editorial": "moda",
       "scope": "internacional",
-      "source": "Dazed",
-      "title": "What we learned from the winner of the HM Design Award 2026, Macy Grimshaw",
-      "excerpt": "The French-British womenswear designer came out on top of an eight-person shortlist, chosen by a jury including Paloma Elsesser, IB Kamara, Emma Chopova and Laura Lowena",
-      "image": null,
-      "link": "https://www.dazeddigital.com/fashion/article/71407/1/what-we-learned-from-the-winner-of-the-hm-design-award-2026-macy-grimshaw?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-we-learned-from-the-winner-of-the-hm-design-award-2026-macy-grimshaw",
+      "source": "Vogue UK",
+      "title": "How Van Cleef & Arpels’s Butterfly Won Over Two Very Different Queens",
+      "excerpt": "Mariah Carey and Queen Camilla are both fans of the Parisian maison's century-old fluttering motif",
+      "image": "https://media.vogue.co.uk/photos/6b08509b5eb53435f3d7d228/master/pass/GettyImages-56604936.jpg",
+      "link": "https://www.vogue.co.uk/article/van-cleef-and-arpels-butterfly",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.725937+00:00"
+      "pubDate": "2026-11-29T07:00:00+00:00"
     },
     {
-      "id": "ebef02abf9f3",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Dazed",
-      "title": "Come Together: A new music photography auction to support Palestine",
-      "excerpt": "Organised in aid of Health Workers 4 Palestine, the auction features rare, one-of-a-kind portraits of Sinead O’Connor, Nirvana, Andre 3000, Bob Marley, and more",
-      "image": null,
-      "link": "https://www.dazeddigital.com/music/article/71406/1/come-together-a-new-music-photography-auction-to-support-palestine?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=come-together-a-new-music-photography-auction-to-support-palestine",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.724632+00:00"
-    },
-    {
-      "id": "564e7b5c9748",
+      "id": "2cefab0295f7",
       "editorial": "beleza",
       "scope": "internacional",
-      "source": "Dazed",
-      "title": "The Dazed beauty gift guide 2026",
-      "excerpt": "From skincare butches to whimsigoth witches, here’s our selection of the best beauty products to gift every archetype in your life this holiday season",
-      "image": null,
-      "link": "https://www.dazeddigital.com/beauty/article/71415/1/the-dazed-beauty-gift-guide-2026-christmas-presents-inspiration-archetypes?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-dazed-beauty-gift-guide-2026",
+      "source": "Vogue UK",
+      "title": "Why “Dry Scooping” Creatine Is To Be Avoided – And How To Take It Properly",
+      "excerpt": "Dry scooping, namely swallowing creatine powder without water, comes with serious health and digestive risks. So, why are so many people doing it online? Vogue’s Morgan Fargo unpicks the trend and…",
+      "image": "https://media.vogue.co.uk/photos/6a4bad0df27cf5cc365d291a/master/pass/MF_VOGUEUK_MALICK-BODIAN_97_02.jpg",
+      "link": "https://www.vogue.co.uk/article/how-to-take-creatine-tips",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.724476+00:00"
+      "pubDate": "2026-11-29T07:00:00+00:00"
     },
     {
-      "id": "30af1726465d",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Dazed",
-      "title": "Listen to Thaiboy Digital and Eurohead’s mix to cure your winter blues",
-      "excerpt": "Following the release of their new single, the duo smash together nostalgic club anthems, trance and early-2010s EDM on this exclusive Dazed Mix",
-      "image": null,
-      "link": "https://www.dazeddigital.com/music/article/71419/1/listen-to-thaiboy-digital-and-eurohead-s-mix-to-cure-the-winter-blues?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=listen-to-thaiboy-digital-and-eurohead-s-mix-to-cure-your-winter-blues",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.724276+00:00"
-    },
-    {
-      "id": "27d99ffae6a5",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Dazed",
-      "title": "2026: The year underscores, Ninajirachi and Jane Remover changed pop",
-      "excerpt": "From the wild, weird fringes of the internet to the world’s biggest stages, the trailblazing trio’s entry into the mainstream is a milestone moment for pop music",
-      "image": null,
-      "link": "https://www.dazeddigital.com/music/article/71358/1/underscores-ninajirachi-jane-remover-interview-coachella-2026-breakthrough-music?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=2026-the-year-underscores-ninajirachi-and-jane-remover-changed-pop",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.723952+00:00"
-    },
-    {
-      "id": "7b5fd609162a",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Dazed",
-      "title": "The 20 best albums of 2026, ranked",
-      "excerpt": "From Kiss Facility’s ethereal Khazna, to Underscores’ revolutionary U, we share our pick of the year’s greatest records",
-      "image": null,
-      "link": "https://www.dazeddigital.com/music/article/71423/1/the-20-best-albums-of-2026-ranked-underscores-charli-xcx-kelela-tinashe?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-20-best-albums-of-2026-ranked",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.723717+00:00"
-    },
-    {
-      "id": "ce8767bf5b3c",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Dazed",
-      "title": "The 20 best tracks of 2026, ranked",
-      "excerpt": "Featuring Adéla’s ‘Ain’t In LA’, fakemink’s ‘Blow The Speaker’, and Tinashe’s full-throttle ‘Melatonin’",
-      "image": null,
-      "link": "https://www.dazeddigital.com/music/article/71422/1/the-20-best-tracks-of-2026-ranked-tinashe-melatonin-fakemink-adela-madonna?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-20-best-tracks-of-2026-ranked",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.723515+00:00"
-    },
-    {
-      "id": "3f842878d36e",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Dazed",
-      "title": "‘This got deep so fast’: dexter in the newsagent meets Sampha",
-      "excerpt": "As two pioneers of a dreamy, soulful strain of RB, dexter in the newsagent and Sampha are natural kindred spirits. Here, the trailblazers come together to discuss the changing musical landscape…",
-      "image": null,
-      "link": "https://www.dazeddigital.com/music/article/71389/1/dexter-in-the-newsagent-meets-sampha-head-to-head-winter-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=this-got-deep-so-fast-dexter-in-the-newsagent-meets-sampha",
-      "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.723312+00:00"
-    },
-    {
-      "id": "fa527238ff36",
+      "id": "38505a518156",
       "editorial": "moda",
       "scope": "internacional",
-      "source": "Dazed",
-      "title": "Ningning in Shanghai: What went down at the Alo pop-up opening",
-      "excerpt": "As drinks flowed and the stars turned out, Dazed reported from Alo’s night of acrobats, crystals and athleisure",
-      "image": null,
-      "link": "https://www.dazeddigital.com/fashion/article/71426/1/ningning-in-shanghai-what-went-down-at-the-alo-pop-up-opening?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=ningning-in-shanghai-what-went-down-at-the-alo-pop-up-opening",
+      "source": "Vogue UK",
+      "title": "From Hunter Schafer To Jennifer Lawrence, All The Cool Girls Are Wearing Lii",
+      "excerpt": "With a trophy cabinet to rival that of a designer twice his age and a fanbase spanning Greta Lee to Alexa Chung, 25-year-old wunderkind Zane Lii sits down with Vogue.",
+      "image": "https://media.vogue.co.uk/photos/6b094fe07bf6c88dc5cc23bc/master/pass/OA_VOGUEUK_COOLGIRLSLII.jpg",
+      "link": "https://www.vogue.co.uk/article/zane-lii-interview",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.722547+00:00"
+      "pubDate": "2026-11-29T07:00:00+00:00"
     },
     {
-      "id": "506a02125ab4",
-      "editorial": "moda",
+      "id": "6212c67aa1a6",
+      "editorial": "lifestyle",
       "scope": "internacional",
-      "source": "Dazed",
-      "title": "Rico Akhtar is the TikTok baddie with a closet full of heat",
-      "excerpt": "We chat to the cult social media star about his style inspirations, gay awakening, and what everyone gets so wrong about 2016 fashion",
-      "image": null,
-      "link": "https://www.dazeddigital.com/fashion/article/71425/1/rico-akhtar-tiktok-baddie-with-a-closet-full-of-heat-dazed-fashion-network?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=rico-akhtar-is-the-tiktok-baddie-with-a-closet-full-of-heat",
+      "source": "Vogue UK",
+      "title": "Read Your Weekly Horoscope: 30 November - 6 December 2026",
+      "excerpt": "Read your full weekly horoscope, written by astrologer Annabel Gat, on Vogue.co.uk, for all star signs, and your weekly horoscope forecast for love, money, career, style and more.",
+      "image": "https://media.vogue.co.uk/photos/6b09549b1aee04dd41c1bf5a/master/pass/Julia%20Walck%20_%20Sagittarius%20_%20Web.jpg",
+      "link": "https://www.vogue.co.uk/miss-vogue/article/horoscope",
       "mentions": [],
-      "pubDate": "2026-11-29T06:48:53.722144+00:00"
+      "pubDate": "2026-11-29T07:00:00+00:00"
     },
     {
-      "id": "23fe2c723ef0",
-      "editorial": "moda",
+      "id": "b955d5d9f7b5",
+      "editorial": "beleza",
       "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Victoria Beckham Pre-Fall 2027",
-      "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b083211e4152c646ed98c60/master/pass/00001-victoria-beckham-pre-fall-2027-credit-brand.jpg",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/victoria-beckham",
+      "source": "Vogue UK",
+      "title": "7 Beauty Essentials The Experts Pack When Travelling In Winter",
+      "excerpt": "Since travel season is upon us, Vogue speaks to the experts to learn exactly how to create the ultimate travel-friendly skincare routine.",
+      "image": "https://media.vogue.co.uk/photos/6b081544177acfd81191e3ce/master/pass/VG-vogue-261126-credit-Sean-Thomas.jpg",
+      "link": "https://www.vogue.co.uk/beauty/article/travel-skincare",
       "mentions": [],
-      "pubDate": "2026-11-29T06:45:14+00:00"
+      "pubDate": "2026-11-29T07:00:00+00:00"
     },
     {
-      "id": "b6fc9976aee8",
-      "editorial": "moda",
+      "id": "6e27490b01e5",
+      "editorial": "lifestyle",
       "scope": "internacional",
-      "source": "Vogue US",
-      "title": "McQueen Pre-Fall 2027",
-      "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b0708d4d35b5afde2e68468/master/pass/00001-alexander-mcqueen-pre-fall-2027-credit-brand.jpg",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/alexander-mcqueen",
+      "source": "Vogue Paris",
+      "title": "20 green-flags à connaître pour savoir si vous êtes avec la bonne personne",
+      "excerpt": "Parce que les green flags ne sont plus de bonnes surprises, mais des prérequis…",
+      "image": "https://media.vogue.fr/photos/6b095d48e06057ee64cae776/master/pass/2267136397",
+      "link": "https://www.vogue.fr/article/20-green-flags-bon-partenaire",
       "mentions": [],
-      "pubDate": "2026-11-29T06:45:14+00:00"
+      "pubDate": "2026-11-29T07:00:00+00:00"
     },
     {
       "id": "a2b04f166f5e",
@@ -302,16 +1206,28 @@
       "pubDate": "2026-11-29T06:23:01+00:00"
     },
     {
-      "id": "afa1389fb67a",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "Fashion People in Their 50s Are Already Wearing These Elegant and Cool Party Trends",
-      "excerpt": "Melissa Epifano Varley is a writer and editor who covers fashion, home, and beauty. She has over seven years of experience and has written for Forbes, InStyle, People, The Zoe Report, and Byrdie. She…",
-      "image": "https://cdn.mos.cms.futurecdn.net/wTMMGpNCQbXSABrpPfTwtj-1920-80.png",
-      "link": "https://www.whowhatwear.com/fashion/party/party-outfits-over-50s",
+      "id": "2522e9b2b27e",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Vogue Brasil",
+      "title": "A antiga casa de Burle Marx no Rio vira galeria a céu aberto na sexta edição da ABERTO",
+      "excerpt": "Com abertura neste domingo (29.11) no Sítio Roberto Burle Marx, a mostra reúne cerca de 120 obras de nomes como Adriana Varejão, Beatriz Milhazes e Ernesto Neto até fevereiro de 2027",
+      "image": "https://s2-vogue.glbimg.com/MkL5mgqZ4mihOrYD6Qn8sKMyHk8=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/7/2/IA1xMHQdiLqN6aEKIvBA/copia-de-sitio-burle-marx-aberto-36.jpg",
+      "link": "https://vogue.globo.com/cultura/arte/noticia/2026/11/a-antiga-casa-de-burle-marx-no-rio-vira-galeria-a-ceu-aberto-na-nova-edicao-da-aberto.ghtml",
       "mentions": [],
-      "pubDate": "2026-11-29T06:20:00+00:00"
+      "pubDate": "2026-11-29T06:00:00+00:00"
+    },
+    {
+      "id": "5925996e22dd",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Vogue Brasil",
+      "title": "Roberta Rodrigues celebra primeira protagonista e relembra trajetória: \"Ficava imaginando quando eu poderia estar em cima de um palco\"",
+      "excerpt": "Aos 27 anos de carreira, atriz conquistou sua primeira protagonista em uma obra do início ao fim em \"Verônika com K\", série original do Globoplay",
+      "image": "https://s2-vogue.glbimg.com/9cVbqsjLGLA5phUj8ennQf9R7lc=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/h/4/6fThvQSoKtJMegrqcyEQ/captura-sem-titulo1880.jpg",
+      "link": "https://vogue.globo.com/cultura/noticia/2026/11/roberta-rodrigues-celebra-primeira-protagonista-e-relembra-trajetoria-ficava-imaginando-quando-eu-poderia-estar-em-cima-de-um-palco.ghtml",
+      "mentions": [],
+      "pubDate": "2026-11-29T06:00:00+00:00"
     },
     {
       "id": "50267ed09947",
@@ -326,16 +1242,16 @@
       "pubDate": "2026-11-29T06:00:00+00:00"
     },
     {
-      "id": "d60cb83512c6",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "Shop The Black Friday Clothing Deals Like A Vogue Editor",
-      "excerpt": "Shop the Black Friday clothing deals like a Vogue Editor. From designer pieces to high-street finds, explore current sales at Net-a-Porter, Reformation, Ugg, and more.",
-      "image": "https://media.vogue.co.uk/photos/6b09c767a7f2bf0de33c5bdb/master/pass/GettyImages-2298369147.jpg",
-      "link": "https://www.vogue.co.uk/fashion/gallery/black-friday-clothing-deals-28-11-2026",
+      "id": "7cc268a9d321",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "ArchDaily Brasil",
+      "title": "Electric Studio da Sony Music / Ewa Latoszek Architecture / Ewa Latoszek Architecture",
+      "excerpt": "Inaugurado oficialmente no início do ano, o Electric Studio da Sony Music é um estúdio de gravação multifuncional localizado em Varsóvia, no complexo Elektrownia Powiśle. Preenchendo uma lacuna de…",
+      "image": null,
+      "link": "https://www.archdaily.com.br/pt/1189333/electric-studio-da-sony-music-ewa-latoszek-architecture-ewa-latoszek-architecture",
       "mentions": [],
-      "pubDate": "2026-11-29T05:00:00+00:00"
+      "pubDate": "2026-11-29T06:00:00+00:00"
     },
     {
       "id": "e23b942d6e49",
@@ -362,20 +1278,6 @@
       "pubDate": "2026-11-29T04:09:46+00:00"
     },
     {
-      "id": "9dcec9bd6daf",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "I’m a Picky Sale Shopper, But I Folded for These Under-$100 Cyber Monday Deals at Sephora",
-      "excerpt": "These deals practically pay for themselves.",
-      "image": "https://cdn.mos.cms.futurecdn.net/Uab3TgpMF5jbjUEnTFH8CW-1920-80.png",
-      "link": "https://www.whowhatwear.com/beauty/best-sephora-cyber-monday-sale-2026",
-      "mentions": [
-        "Sephora"
-      ],
-      "pubDate": "2026-11-29T03:32:09+00:00"
-    },
-    {
       "id": "cb01c41c74b8",
       "editorial": "moda",
       "scope": "internacional",
@@ -388,30 +1290,6 @@
       "pubDate": "2026-11-29T03:30:37+00:00"
     },
     {
-      "id": "da21a9fd3b41",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "From Handbags to Jewellery: 25 Investment Pieces to Buy in 2026 That'll Still Be Stylish in a Decade",
-      "excerpt": "Remy Farrell is a London-based shopping editor with nearly 10 years of editorial experience covering fashion, beauty and lifestyle. After graduating with a journalism degree and working on the…",
-      "image": "https://cdn.mos.cms.futurecdn.net/uqkA4q7ivgPjhLDPu9agCF-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/luxury/classic-luxury-buys-winter-2026",
-      "mentions": [],
-      "pubDate": "2026-11-29T03:00:00+00:00"
-    },
-    {
-      "id": "754503b5870d",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "I Shop Full-Time—These Are the Nordstrom, Shopbop, and Revolve Cyber WeekFinds I’m Paying Attention To",
-      "excerpt": "Josephine Hadjiloucas is a New York–based writer. She first interned at Who What Wear UK in 2024 on the editorial team, where she worked on video production and social media content creation. After…",
-      "image": "https://cdn.mos.cms.futurecdn.net/fSq8qtC3aGvGjoRAym8rqN-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/shopping/nordstrom-shopbop-revolve-cyber-week-picks-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T23:13:07+00:00"
-    },
-    {
       "id": "8019304dd2ac",
       "editorial": "cultura",
       "scope": "nacional",
@@ -422,18 +1300,6 @@
       "link": "https://capricho.abril.com.br/comportamento/quem-e-malevola-alves-e-por-que-ela-da-tanto-o-que-falar-nas-redes/",
       "mentions": [],
       "pubDate": "2026-11-28T23:00:58+00:00"
-    },
-    {
-      "id": "463f6a20d6e9",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "I’m Shopping for Basics, Jeans, and Sneakers—These Nordstrom Cyber Week Deals Are Chic and Cheap",
-      "excerpt": "Josephine Hadjiloucas is a New York–based writer. She first interned at Who What Wear UK in 2024 on the editorial team, where she worked on video production and social media content creation. After…",
-      "image": "https://cdn.mos.cms.futurecdn.net/wy8SFd4uc9vRZZB5UVGGxN-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/shopping/nordstrom-cyber-week-picks-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T23:00:51+00:00"
     },
     {
       "id": "611a117af63b",
@@ -558,18 +1424,6 @@
       "pubDate": "2026-11-28T21:16:58+00:00"
     },
     {
-      "id": "970995cce173",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "I Just Made 5 Under-$350 Outfits On-Sale for Black Friday—You're Welcome",
-      "excerpt": "Ana Escalante is an award-winning journalist and Gen Z editor whose work ranges from dissecting size inclusivity at fashion week to discussing how American Girl Doll meme accounts are the the answer…",
-      "image": "https://cdn.mos.cms.futurecdn.net/dAeo6tmXLgPfeP46VcmxLS-1920-80.png",
-      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/black-friday-2026-affordable-outfit-ideas",
-      "mentions": [],
-      "pubDate": "2026-11-28T21:15:02+00:00"
-    },
-    {
       "id": "0a1c5eb5e189",
       "editorial": "moda",
       "scope": "internacional",
@@ -592,18 +1446,6 @@
       "link": "https://wwd.com/footwear-news/shoe-trends/claire-foy-curved-heels-london-ink-press-event-1239468156/",
       "mentions": [],
       "pubDate": "2026-11-28T20:55:39+00:00"
-    },
-    {
-      "id": "5910b7bfb2f7",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Quando e onde assistir: tudo sobre o documentário e o filme-concerto de Ariana Grande",
-      "excerpt": "Projetos sobre a turnê 'Eternal Sunshine' serão lançados, respectivamente, em 11 e 12 de dezembro na plataforma de streaming Peacock",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/06/Ariana-Grande-eternal-sunshine-tour.jpg",
-      "link": "https://capricho.abril.com.br/entretenimento/quando-e-onde-assistir-tudo-sobre-o-documentario-e-o-filme-concerto-de-ariana-grande/",
-      "mentions": [],
-      "pubDate": "2026-11-28T20:40:16+00:00"
     },
     {
       "id": "0bac68e14ac6",
@@ -642,18 +1484,6 @@
       "pubDate": "2026-11-28T20:08:00+00:00"
     },
     {
-      "id": "708cc083d544",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Jennifer Lopez Just Doesn’t Do Casual Holiday Dressing",
-      "excerpt": "Fur-trimmed eveningwear, decadent diamonds, champagne slips: even a Thanksgiving night on the couch calls for a little old Hollywood glamour for Jennifer Lopez.",
-      "image": "https://assets.vogue.com/photos/6b0b32f92b9319ecd86944f2/master/pass/SnapInsta.to_931658964_18683163607037720_3175522419256516462_n%20(1).jpg",
-      "link": "https://www.vogue.com/article/jennifer-lopez-doesnt-do-casual-holiday-dressing-2026-11-28",
-      "mentions": [],
-      "pubDate": "2026-11-28T20:06:46+00:00"
-    },
-    {
       "id": "f9bd6930cf48",
       "editorial": "beleza",
       "scope": "internacional",
@@ -678,18 +1508,6 @@
       "link": "http://www.thecut.com/article/best-quince-black-friday-sale-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "mentions": [],
       "pubDate": "2026-11-28T20:03:00+00:00"
-    },
-    {
-      "id": "ac266d2dae55",
-      "editorial": "em-pauta",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Por que a série ‘O Corpo’, da Netflix, virou minha nova obsessão?",
-      "excerpt": "Com romance sáfico, suspense e muita dança, a produção traz a estética dos anos 2000 e personagens que me conquistaram",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/11/Copia-de-THUMB-MATERIAS-3.jpg",
-      "link": "https://capricho.abril.com.br/coluna/blog-da-galera-capricho/por-que-a-serie-o-corpo-da-netflix-virou-minha-nova-obsessao/",
-      "mentions": [],
-      "pubDate": "2026-11-28T20:00:29+00:00"
     },
     {
       "id": "75e2e8a01369",
@@ -752,18 +1570,6 @@
       "pubDate": "2026-11-28T19:37:00+00:00"
     },
     {
-      "id": "1002c6237a3c",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "Hurry, These 17 Quince Black Friday Fashion Deals Won't Last",
-      "excerpt": "Chinazor \"Chichi\" Offor is a Georgia-born, Los Angeles–based Shopping editor who relocated from Brooklyn, New York, in 2022 and joined Who What Wear's West Coast offices. At WWW, she utilizes over 10…",
-      "image": "https://cdn.mos.cms.futurecdn.net/tfYfRBzPBZc4VhNEsf9XAG-1920-80.gif",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-quince-black-friday-sale-items-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T19:25:08+00:00"
-    },
-    {
       "id": "b93e45c11ad1",
       "editorial": "cultura",
       "scope": "internacional",
@@ -800,18 +1606,6 @@
       "pubDate": "2026-11-28T19:08:00+00:00"
     },
     {
-      "id": "07ef1781bf11",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Calça capri: 8 versões diferentes da peça para compor seus looks",
-      "excerpt": "Do xadrez vichy ao poá, passando pelo moletom e pela modelagem aladim, descubra modelos da tendência para experimentar no verão",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/11/Calca-capri-8-versoes-que-vao-te-fazer-olhar-para-a-peca-com-outros-olhos.png",
-      "link": "https://capricho.abril.com.br/moda/calca-capri-8-versoes-diferentes-da-peca-para-compor-seus-looks/",
-      "mentions": [],
-      "pubDate": "2026-11-28T19:00:42+00:00"
-    },
-    {
       "id": "631e59e632b9",
       "editorial": "moda",
       "scope": "nacional",
@@ -836,18 +1630,6 @@
       "pubDate": "2026-11-28T18:55:00+00:00"
     },
     {
-      "id": "ddd52aeba97b",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Even Meghan Markle Can’t Resist Winter’s Hottest Coat Trend",
-      "excerpt": "From sumptuous shearling to fireside cashmere, Meghan Markle is putting a considerably cozier spin on her signature style this holiday season.",
-      "image": "https://assets.vogue.com/photos/6b0b2255cacae8d94d87dc12/master/pass/meghan%20markle.jpeg",
-      "link": "https://www.vogue.com/article/even-meghan-markle-winters-hottest-coat-trend-2026-11-28",
-      "mentions": [],
-      "pubDate": "2026-11-28T18:51:45+00:00"
-    },
-    {
       "id": "5ed843a94cc6",
       "editorial": "moda",
       "scope": "internacional",
@@ -858,18 +1640,6 @@
       "link": "http://www.thecut.com/article/cut-fashion-closet.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "mentions": [],
       "pubDate": "2026-11-28T18:24:00+00:00"
-    },
-    {
-      "id": "dd89ae7aff05",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Beauty Marks: The Best Beauty Looks of the Week",
-      "excerpt": "From Gigi Hadid’s “high school curls” to Devon Lee Carlson’s gingersnap red and Julia Fox’s gravity-defying ponytail, this week was all about hair with character.",
-      "image": "https://assets.vogue.com/photos/6b0b0cca6e3263691d2d47a6/master/pass/Screenshot%202026-11-23%20at%2011.09.28%E2%80%AFAM.png",
-      "link": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-2026-11-28",
-      "mentions": [],
-      "pubDate": "2026-11-28T18:21:20+00:00"
     },
     {
       "id": "9a62e1eb0208",
@@ -894,18 +1664,6 @@
       "link": "https://www.harpersbazaar.com/beauty/health/a74548976/best-black-friday-cyber-monday-fragrance-sales-deals-2026/",
       "mentions": [],
       "pubDate": "2026-11-28T18:05:00+00:00"
-    },
-    {
-      "id": "676eeba3bbce",
-      "editorial": "em-pauta",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "‘Yellowjackets’: quem morreu e quem continua vivo na série?",
-      "excerpt": "Com a estreia da quarta e última temporada, relembre o destino das personagens e descubra quais mistérios ainda precisam ser resolvidos",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/08/Copia-de-THUMB-MATERIAS-21-1.jpg",
-      "link": "https://capricho.abril.com.br/entretenimento/yellowjackets-quem-morreu-e-quem-continua-vivo-na-serie/",
-      "mentions": [],
-      "pubDate": "2026-11-28T18:01:21+00:00"
     },
     {
       "id": "f9d5a56ae1a0",
@@ -956,18 +1714,6 @@
       "pubDate": "2026-11-28T17:37:00+00:00"
     },
     {
-      "id": "23908497b312",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Descubra qual referência de ‘Jogos Vorazes’ ficou de fora dos looks de Mckenna Grace em première",
-      "excerpt": "A stylist da atriz, Molly Dickson, revelou qual cena e personagem de 'Jogos Vorazes' ficaram de fora do method dressing e explicou o motivo",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/11/GettyImages-2302747632.jpg",
-      "link": "https://capricho.abril.com.br/moda/descubra-qual-referencia-de-jogos-vorazes-ficou-de-fora-dos-looks-de-mckenna-grace-em-premiere/",
-      "mentions": [],
-      "pubDate": "2026-11-28T17:36:58+00:00"
-    },
-    {
       "id": "fd1d069d55df",
       "editorial": "lifestyle",
       "scope": "nacional",
@@ -978,18 +1724,6 @@
       "link": "https://harpersbazaar.uol.com.br/escape/lisboa-em-estado-de-descoberta/",
       "mentions": [],
       "pubDate": "2026-11-28T17:26:10+00:00"
-    },
-    {
-      "id": "cf6a86186097",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "The Cut",
-      "title": "78 Black Friday Beauty Deals Our Beauty Editor Is Adding to Cart",
-      "excerpt": "Itching to splurge on an LED mask? Right this way.",
-      "image": "https://pyxis.nymag.com/v1/imgs/875/845/ef5409f028d7a2020ad73f98a42a215b3a-beauty-1.1x.rsocial.w1200.jpg",
-      "link": "http://www.thecut.com/article/black-friday-cyber-monday-beauty-deals-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "mentions": [],
-      "pubDate": "2026-11-28T17:15:00+00:00"
     },
     {
       "id": "b850381c01e7",
@@ -1004,30 +1738,6 @@
       "pubDate": "2026-11-28T17:10:00+00:00"
     },
     {
-      "id": "09ef6e5fbeaf",
-      "editorial": "em-pauta",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "16.5K Likes Later—Did This Just Become 2027's First Bikini Trend?",
-      "excerpt": "Eliza Huber is currently the Associate Editorial Director at Who What Wear. She joined the company in 2021 as a fashion editor after spending four years as a writer at Refinery29. At WWW, she…",
-      "image": "https://cdn.mos.cms.futurecdn.net/dv4rUn2wYFM8yBajTvzDzb-1920-80.png",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/metallic-bikini-trend-2027-hailey-bieber-bella-hadid",
-      "mentions": [],
-      "pubDate": "2026-11-28T17:06:03+00:00"
-    },
-    {
-      "id": "e871f4b28301",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "8 penteados para quem tem cabelo curto fazer nas festas de fim de ano",
-      "excerpt": "Da coroa de trança a desenhos estruturais, estes visuais provam que o cabelo curtinho também permite a criatividade com os fios",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/11/8-penteados-para-cabelos-curtos-arrasarem-nas-festas-de-fim-de-ano.png",
-      "link": "https://capricho.abril.com.br/beleza/8-penteados-para-quem-tem-cabelo-curto-fazer-nas-festas-de-fim-de-ano/",
-      "mentions": [],
-      "pubDate": "2026-11-28T17:00:06+00:00"
-    },
-    {
       "id": "e5e8a6490700",
       "editorial": "cultura",
       "scope": "internacional",
@@ -1038,32 +1748,6 @@
       "link": "https://www.harpersbazaar.com/celebrity/latest/a74554260/meghan-markle-holiday-dressing-brown-fur-coat-affordable-white-slip-skirt/",
       "mentions": [],
       "pubDate": "2026-11-28T16:58:59+00:00"
-    },
-    {
-      "id": "0088fe3b529c",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "Taylor Swift’s Black Lace Top Is on Sale Right Now",
-      "excerpt": "Shop it while you can.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/6f8a4ccb-2a9f-4a17-b5ee-322a57420c3b.jpg",
-      "link": "https://www.elle.com/fashion/shopping/a74554293/taylor-swift-staud-top-black-friday-cyber-monday-sale-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-28T16:54:42+00:00"
-    },
-    {
-      "id": "6a9c42467f83",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "Monica Bellucci Upgrades the LBD in Sparkling Slinky Off-The-Shoulder Fendi Gown at the 23rd Marrakech International Film Festival",
-      "excerpt": "The film festival is an annual event set in Morocco.",
-      "image": null,
-      "link": "https://wwd.com/pop-culture/celebrity-news/monica-bellucci-fendi-gown-marrakech-film-festival-1239468079/",
-      "mentions": [
-        "Fendi"
-      ],
-      "pubDate": "2026-11-28T16:25:57+00:00"
     },
     {
       "id": "9c177704aa1f",
@@ -1088,18 +1772,6 @@
       "link": "https://www.elle.com/culture/celebrities/a74554078/hailey-justin-bieber-son-jack-photo-golf-course-2026/",
       "mentions": [],
       "pubDate": "2026-11-28T16:01:04+00:00"
-    },
-    {
-      "id": "be85961eeeaa",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "‘Stop the Wedding!’: atitudes que nos fariam repensar o relacionamento",
-      "excerpt": "A CH resolveu entrar na trend que circula no TikTok e listou alguns comportamentos que não vale a pena tolerar em uma relação amorosa.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/11/Trend-_stop-the-Wedding_.png",
-      "link": "https://capricho.abril.com.br/comportamento/stop-the-wedding-atitudes-que-nos-fariam-repensar-o-relacionamento/",
-      "mentions": [],
-      "pubDate": "2026-11-28T16:00:48+00:00"
     },
     {
       "id": "f26d4b2a04b2",
@@ -1138,42 +1810,6 @@
       "pubDate": "2026-11-28T15:35:43+00:00"
     },
     {
-      "id": "a3ae9f684646",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "Kate Middleton Masters Layering in Oversized Barbour x Alexa Chung Coat & Cozy Cashmere Sweater While Visiting Scotland",
-      "excerpt": "The Princess of Wales visited the Hugo Burge Foundation.",
-      "image": null,
-      "link": "https://wwd.com/pop-culture/celebrity-news/kate-middleton-barbour-alexa-chung-cashmere-scotland-1239468073/",
-      "mentions": [],
-      "pubDate": "2026-11-28T15:24:26+00:00"
-    },
-    {
-      "id": "cfececa12892",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Ariana Grande defende clipe de ‘Petal’ e rebate críticas à sua aparência",
-      "excerpt": "A cantora afirma que não mudaria nada no projeto e questiona quando a discussão do público será sobre a arte e o trabalho, e não sobre sua aparência",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/07/Copia-de-THUMB-MATERIAS-84.png",
-      "link": "https://capricho.abril.com.br/entretenimento/ariana-grande-defende-clipe-de-petal-e-rebate-criticas-a-sua-aparencia/",
-      "mentions": [],
-      "pubDate": "2026-11-28T15:22:09+00:00"
-    },
-    {
-      "id": "e989b7723999",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "Lindsay Lohan Shares Her Top Gifting Picks From Marshalls",
-      "excerpt": "Chinazor \"Chichi\" Offor is a Georgia-born, Los Angeles–based Shopping editor who relocated from Brooklyn, New York, in 2022 and joined Who What Wear's West Coast offices. At WWW, she utilizes over 10…",
-      "image": "https://cdn.mos.cms.futurecdn.net/47vTFfd7GGc7Gkeaqp8LUk-1920-80.gif",
-      "link": "https://www.whowhatwear.com/fashion/shopping/lindsay-lohan-marshalls-gift-guide-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T15:03:01+00:00"
-    },
-    {
       "id": "28254f0b7f88",
       "editorial": "em-pauta",
       "scope": "nacional",
@@ -1210,42 +1846,6 @@
       "pubDate": "2026-11-28T15:00:00+00:00"
     },
     {
-      "id": "1bb71dcfa727",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "Kendall Jenner’s Under-$200 Bag Is on Sale for Cyber Weekend",
-      "excerpt": "Alix Earle, Camilla Cabello, and Becky G have also worn it.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/16438f33-a2d1-45f3-815b-14b0643923ce.jpg",
-      "link": "https://www.elle.com/fashion/shopping/a74442193/kendall-jenner-kate-spade-mini-duo-bag-black-friday-cyber-monday-sale-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-28T14:57:00+00:00"
-    },
-    {
-      "id": "fdf58e68a11f",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "The Best Thing to Buy This Cyber Weekend? Diamonds",
-      "excerpt": "Elizabeth Taylor would have loved this.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/143057d1-ec38-4d27-bc2a-34d0996b6b89.jpg",
-      "link": "https://www.elle.com/fashion/shopping/a74509329/brilliant-earth-black-friday-cyber-monday-sale-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-28T14:44:00+00:00"
-    },
-    {
-      "id": "c1377bcc8d24",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "Cut Through The Noise: Shop These 21 Anthropologie Black Friday Deals Before It's Too Late",
-      "excerpt": "Chinazor \"Chichi\" Offor is a Georgia-born, Los Angeles–based Shopping editor who relocated from Brooklyn, New York, in 2022 and joined Who What Wear's West Coast offices. At WWW, she utilizes over 10…",
-      "image": "https://cdn.mos.cms.futurecdn.net/VBqfjN7PfTJvSuG7rzjFTU-1920-80.gif",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-black-friday-deals-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T14:30:17+00:00"
-    },
-    {
       "id": "335d9702ba48",
       "editorial": "cultura",
       "scope": "nacional",
@@ -1270,18 +1870,6 @@
       "pubDate": "2026-11-28T14:00:00+00:00"
     },
     {
-      "id": "cde65396aef7",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "The Black Friday Perfume Deals To Shop This Weekend",
-      "excerpt": "The Black Friday perfume deals are some of the most noteworthy of the sales event. We’ve found some particularly good offers on the industry’s top scents.",
-      "image": "https://media.vogue.co.uk/photos/5dbc5b617bda4300083b2107/master/pass/Black%20tie%20dress%20code%20p284.jpg",
-      "link": "https://www.vogue.co.uk/article/best-black-friday-perfume-deals-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T13:48:55+00:00"
-    },
-    {
       "id": "ed81a525ed92",
       "editorial": "moda",
       "scope": "internacional",
@@ -1292,18 +1880,6 @@
       "link": "https://www.highsnobiety.com/p/somewhere-asics-gel-stratus-mc-chocolate-city/",
       "mentions": [],
       "pubDate": "2026-11-28T13:20:01+00:00"
-    },
-    {
-      "id": "e7a6ca8b3082",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "This Currentbody Black Friday Bundle Deal Has Caught Our Attention",
-      "excerpt": "CurrentBody is a leader in the LED space. But which of its red light devices are worth the investment? Vogue puts the best CurrentBody products to the test.",
-      "image": "https://media.vogue.co.uk/photos/68a30db1598026f23d042a3b/master/pass/currentbody2.jpg",
-      "link": "https://www.vogue.co.uk/article/best-currentbody-black-friday-28-11-26",
-      "mentions": [],
-      "pubDate": "2026-11-28T13:11:58+00:00"
     },
     {
       "id": "4e4f713cf9f7",
@@ -1330,30 +1906,6 @@
       "pubDate": "2026-11-28T13:00:00+00:00"
     },
     {
-      "id": "8fc3abf371ac",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Shannon Abloh Opens Up About Virgil Abloh’s Legacy, Five Years After His Death",
-      "excerpt": "An exhibition, \"Virgil Abloh: The Codes,\" comes to New York's The Shed in December.",
-      "image": "https://assets.vogue.com/photos/6aff183419c1774b180337ba/master/pass/VOGUE_SHANNON_ABLOH_SHOT_06_168.jpg",
-      "link": "https://www.vogue.com/article/shannon-abloh-on-virgil-ablohs-legacy-five-years-later",
-      "mentions": [],
-      "pubDate": "2026-11-28T13:00:00+00:00"
-    },
-    {
-      "id": "0f50eb484cbb",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "Why I’m Obsessed With Vintage Coats",
-      "excerpt": "My collection of vintage coats is key to my personal style.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/f4ea41e4-cd26-4353-b58d-fd0e0eff7cd3.jpeg",
-      "link": "https://www.elle.com/fashion/personal-style/a74527760/vintage-coats-obsession-essay-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-28T13:00:00+00:00"
-    },
-    {
       "id": "35dc24a477d4",
       "editorial": "moda",
       "scope": "nacional",
@@ -1364,18 +1916,6 @@
       "link": "https://elle.com.br/desfiles/casa-de-criadores-58-leandro-castro",
       "mentions": [],
       "pubDate": "2026-11-28T12:42:21+00:00"
-    },
-    {
-      "id": "16d1e176448b",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "Every Staple The Vogue Team Is Buying In Uniqlo’s Black Friday Sale",
-      "excerpt": "Vogue highlights the best buys from the Uniqlo Black Friday sale, featuring jeans, jackets and staple knitwear to see you through the winter.",
-      "image": "https://media.vogue.co.uk/photos/682f38410da304d7593c3609/master/pass/IMG_3078%20copy.jpg",
-      "link": "https://www.vogue.co.uk/article/uniqlo-black-friday-sale-28-11-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T11:34:54+00:00"
     },
     {
       "id": "fe7d44638604",
@@ -1402,30 +1942,6 @@
       "pubDate": "2026-11-28T11:01:11+00:00"
     },
     {
-      "id": "929a2fb59b24",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "The Street Style Way to Do Sunday Night Football",
-      "excerpt": "How to bring some fashion to the cheering section.",
-      "image": "https://assets.vogue.com/photos/5ba91ee8f781282f40487f5f/master/pass/18_Street_Style_Milan_Day_5.jpg",
-      "link": "https://www.vogue.com/article/the-street-style-way-to-do-sunday-night-football",
-      "mentions": [],
-      "pubDate": "2026-11-28T11:00:00+00:00"
-    },
-    {
-      "id": "b205dde0d02c",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Inside the Making of Dolly Alderton’s Lavish New ‘Pride and Prejudice’",
-      "excerpt": "As a generation awaits its own adaptation of “Pride and Prejudice,” screenwriter Dolly Alderton shares her funny, intimate, and illuminating day-to-day diary of making the television event of the…",
-      "image": "https://assets.vogue.com/photos/6ab686114c1edad2a1ed63b7/master/pass/WEB-TOL388_ST_VOUGE_ST260702_VOGUE_130726_SHOT_07_158_F5_sRGB.jpg",
-      "link": "https://www.vogue.com/article/inside-the-making-of-dolly-aldertons-pride-and-prejudice",
-      "mentions": [],
-      "pubDate": "2026-11-28T11:00:00+00:00"
-    },
-    {
       "id": "2d5f6b353233",
       "editorial": "lifestyle",
       "scope": "internacional",
@@ -1436,30 +1952,6 @@
       "link": "https://www.wallpaper.com/architecture/residential/fran-silvestre-arquitectos-roca-views-ibiza",
       "mentions": [],
       "pubDate": "2026-11-28T11:00:00+00:00"
-    },
-    {
-      "id": "8cabd45aab31",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "David Koma Steps Down at Blumarine",
-      "excerpt": "The designer will exit the label after two years.",
-      "image": "https://assets.vogue.com/photos/6b0ab0eaaecdc33d6ead3f9b/master/pass/WhatsApp%20Image%202026-11-28%20at%2010.21.44.jpeg",
-      "link": "https://www.vogue.com/article/david-koma-steps-down-at-blumarine",
-      "mentions": [],
-      "pubDate": "2026-11-28T10:52:49+00:00"
-    },
-    {
-      "id": "4771d884568f",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Elle Brasil",
-      "title": "5 tendências de calças largas femininas para quem ama volume",
-      "excerpt": "Das aladim às parachute, as calças largas femininas aparecem em diferentes versões e oferecem novas possibilidades para brincar com proporções, sobreposições e combinações de estilo.",
-      "image": "https://images.elle.com.br/2026/11/calcas-largas-femininas-00-620x840.jpg",
-      "link": "https://elle.com.br/moda/tendencias-de-calcas-largas-femininas",
-      "mentions": [],
-      "pubDate": "2026-11-28T10:47:04+00:00"
     },
     {
       "id": "291a30d954d2",
@@ -1522,30 +2014,6 @@
       "pubDate": "2026-11-28T09:01:01+00:00"
     },
     {
-      "id": "79924629cbdc",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Marie Claire Brasil",
-      "title": "Dry brushing: a técnica viral de escovação a seco realmente funciona?",
-      "excerpt": "Sucesso nas redes sociais, o ritual promete estimular a drenagem linfática e renovar a pele mas exige cautela",
-      "image": "https://s2-marieclaire.glbimg.com/bfuU9izJotg_oNnPAkBLCX7BPnA=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/w/p/7jtTPQSoKVUbI9c09djA/destaque-materia-19-.jpg",
-      "link": "https://revistamarieclaire.globo.com/beleza/noticia/2026/11/dry-brushing-a-tecnica-viral-de-escovacao-a-seco-realmente-funciona.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-28T09:01:01+00:00"
-    },
-    {
-      "id": "1d0e2c4f03bb",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Marie Claire Brasil",
-      "title": "Conhecemos o estabelecimento com o maior número de estrelas Michelin do mundo",
-      "excerpt": "Nos jardins da Champs-Élysées, em Paris, o histórico Pavillon Ledoyen reúne seis estrelas Michelin distribuídas entre três restaurantes do chef Yannick Alléno",
-      "image": "https://s2-marieclaire.glbimg.com/h7b7LtIWwBCFaY5gJBXhH-T8N1M=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/r/C/sKslsaRdGlDBsBgGfcQA/priorizar-2-1-.jpg",
-      "link": "https://revistamarieclaire.globo.com/lifestyle/noticia/2026/11/conhecemos-o-estabelecimento-com-o-maior-numero-de-estrelas-michelin-do-mundo.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-28T09:00:01+00:00"
-    },
-    {
       "id": "3a8cadaa4a65",
       "editorial": "moda",
       "scope": "internacional",
@@ -1558,78 +2026,6 @@
       "pubDate": "2026-11-28T09:00:00+00:00"
     },
     {
-      "id": "a3f53eaaaec1",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "32 Best Deals In The Net-A-Porter Black Friday Sale",
-      "excerpt": "Shop Vogue’s edit of the best deals in the Net-a-Porter sale. Click to see the best fashion deals, including designer boots, coats, trainers and more.",
-      "image": "https://media.vogue.co.uk/photos/6acdff07cc67177d0e79891f/master/pass/Paris%20str%20S27%203098.jpg",
-      "link": "https://www.vogue.co.uk/fashion/gallery/net-a-porter-black-friday-sale-28-11-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T08:08:00+00:00"
-    },
-    {
-      "id": "301d04aa9efb",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "28 Staples Still In Reformation’s Black Friday Sale",
-      "excerpt": "Vogue edits the standout dresses, jackets and skirts from Reformation’s Black Friday, which offers 25 per cent off across the site.",
-      "image": "https://media.vogue.co.uk/photos/6b097e0437ecfa7e3cd48bf7/master/pass/ref-sale-new-holder.jpg",
-      "link": "https://www.vogue.co.uk/article/reformation-black-friday-sale",
-      "mentions": [],
-      "pubDate": "2026-11-28T08:05:00+00:00"
-    },
-    {
-      "id": "de2dffedd19c",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Marie Claire Brasil",
-      "title": "Formatura à vista: 11 looks cheios de estilo para inspirar a produção de festa",
-      "excerpt": "Do brilho dos paetês à alfaiataria moderna, inspire-se nos looks de fashionistas como Hailey Bieber, Zoë Kravitz e Daisy Edgar-Jones",
-      "image": "https://s2-marieclaire.glbimg.com/0u6282ke0HIUEj1rTV4NunRpYMY=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/0/c/DghBGKQ0yRK1X02EQJWQ/hoskelsa-2025-07-01-19-27-50-3667405874814880501-28106568-6.jpg",
-      "link": "https://revistamarieclaire.globo.com/moda/noticia/2026/11/formatura-a-vista-11-looks-cheios-de-estilo-para-inspirar-a-producao-de-festa.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-28T08:03:00+00:00"
-    },
-    {
-      "id": "9f807cff35ad",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "Shop The DeMellier Black Friday Sale 2026",
-      "excerpt": "From the Siena to the Tokyo, these are the DeMellier bags we’re adding to basket this Black Friday. Plus, use Vogue’s exclusive discount code for 20 per cent off.",
-      "image": "https://media.vogue.co.uk/photos/692581f23eac5dd571ac00ce/master/pass/borse%20demellier%20black%20friday%20Emily%20Ratajkowski%20spotted%20in%20DeMellier%20New%20York%20bag%20(2).jpg",
-      "link": "https://www.vogue.co.uk/article/demellier-black-friday-sale",
-      "mentions": [],
-      "pubDate": "2026-11-28T08:03:00+00:00"
-    },
-    {
-      "id": "b800710f0d67",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "What Team Vogue Is Buying In The Mytheresa Black Friday Sale",
-      "excerpt": "Vogue highlights the hero fashion from the Mytheresa Black Friday sale, featuring boots, coats and jackets, and knitwear.",
-      "image": "https://media.vogue.co.uk/photos/6acceace84f34da09848d9bc/master/pass/LFW%20SS27%20day%201%20by%20Acielle%20STYLEDUMONDEIMG_9663FullRes.jpeg",
-      "link": "https://www.vogue.co.uk/article/mytheresa-black-friday-sale-28-11-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T08:02:00+00:00"
-    },
-    {
-      "id": "0eda49f38674",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "As A Beauty Editor, These Are The 38 Best Black Friday Deals I’ve Found",
-      "excerpt": "Black Friday is here, and the beauty deals span Vogue editor favourites. Shop for up-to-date insights on the best Black Friday beauty deals of 2026 here.",
-      "image": "https://media.vogue.co.uk/photos/6accf33f7469c9569e07d97f/master/pass/ED-121026-Shot_03_406_V5_CMYK.jpg",
-      "link": "https://www.vogue.co.uk/beauty/gallery/black-friday-beauty-deals-28-11-2026",
-      "mentions": [],
-      "pubDate": "2026-11-28T08:00:00+00:00"
-    },
-    {
       "id": "849c01d6ed07",
       "editorial": "lifestyle",
       "scope": "internacional",
@@ -1640,18 +2036,6 @@
       "link": "https://www.wallpaper.com/tech/gadgets-galore-in-our-guide-to-all-gifts-technological-innovative-and-offbeat",
       "mentions": [],
       "pubDate": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "id": "39cc49a2f7c6",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Marie Claire Brasil",
-      "title": "Diretora brasileira leva Shakespeare ao palco com elenco de drag queens: 'Brilho e festa do Brasil'",
-      "excerpt": "Depois do sucesso de Rei Lear, Ines Bushatsky leva Macbeth ao palco e aposta na combinação entre dramaturgia clássica e arte drag brasileira",
-      "image": "https://s2-marieclaire.glbimg.com/OzR5jT725tMCbrVjM6u4GF4BeMw=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/5/p/AEeeHnQrAFVK5BMcMD1A/foto-6-.png",
-      "link": "https://revistamarieclaire.globo.com/cultura/noticia/2026/11/diretora-brasileira-leva-shakespeare-ao-palco-com-elenco-de-drag-queens-brilho-e-festa-do-brasil.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-28T07:30:01+00:00"
     },
     {
       "id": "d65b9de39eb3",
@@ -1678,42 +2062,6 @@
       "link": "https://www.vogue.fr/article/7-couleurs-vernis-a-ongles",
       "mentions": [],
       "pubDate": "2026-11-28T07:30:00+00:00"
-    },
-    {
-      "id": "64cce8cbf916",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Marie Claire Brasil",
-      "title": "Tânia Maria aos 79 anos: ‘Estou bem novinha e ainda quero trabalhar muito’",
-      "excerpt": "Em Yellow Cake, filme nacional que estreou na última quinta-feira (26), Tânia Maria vive Rita, a matriarca de uma família de garimpeiros de Picuí, no interior da Paraíba. Aos 79 anos, a atriz celebra…",
-      "image": "https://s2-marieclaire.glbimg.com/WSbOXqGZLlLa_3qDcVy9-XoitXY=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/S/P/kP3DjXRGmlJdx3NbGcSg/befunky-collage-2026-11-26t153958.369.jpg",
-      "link": "https://revistamarieclaire.globo.com/cultura/noticia/2026/11/tania-maria-aos-79-anos-estou-bem-novinha-e-ainda-quero-trabalhar-muito.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-28T07:25:01+00:00"
-    },
-    {
-      "id": "8501e7d1bb6d",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "6 Chic Ways To Style Utility Jackets This Winter",
-      "excerpt": "Part barn jacket, part structured safari style, the utility jacket can add a nonchalant toughness to any look. Shop Vogue’s favourites – and how to style them.",
-      "image": "https://media.vogue.co.uk/photos/6814adb9df08217d8a0d7a43/master/pass/PARIS_SS25_STREETSTYLE_DAY5_PHILOH_15.jpg",
-      "link": "https://www.vogue.co.uk/article/how-to-wear-utility-jackets",
-      "mentions": [],
-      "pubDate": "2026-11-28T07:08:00+00:00"
-    },
-    {
-      "id": "4e51e484b298",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "Pisces Daily Horoscope",
-      "excerpt": "(February 19 - March 20)",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/pisces-final-65c5440b949f5.jpg",
-      "link": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
-      "mentions": [],
-      "pubDate": "2026-11-28T07:00:08+00:00"
     },
     {
       "id": "f50eb8c0df23",
@@ -1814,30 +2162,6 @@
       "pubDate": "2026-11-28T06:00:00+00:00"
     },
     {
-      "id": "418593b38081",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Marie Claire Brasil",
-      "title": "A descomplicada cozinha de amigos de Paula Passos",
-      "excerpt": "A chef de formação na clássica cozinha francesa, criou a Cuisine des Amis, em que dá aulas e conduz roteiros gastronômicos pelo mundo, levando ensinamentos que simplificam receitas que ela conhece a…",
-      "image": "https://s2-marieclaire.glbimg.com/pvwYMEdfCswAikvYdvqLpQO6XbU=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/6/P/DWPQIdSzakk19ifLxEHA/whatsapp-image-2026-11-26-at-22.04.07-1-.jpeg",
-      "link": "https://revistamarieclaire.globo.com/blogs/diario-da-cozinheira/blog/2026/11/a-descomplicada-cozinha-de-amigos-de-paula-passos.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-28T05:15:01+00:00"
-    },
-    {
-      "id": "f40b61a116bf",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Wallpaper*",
-      "title": "Inside London's Gingerbread City world, where architecture meets cake",
-      "excerpt": "Celebrating its tenth anniversary, Gingerbread City, the annual exhibition by the Museum of Architecture, explores topics ranging from climate-resilient urban design to the possibilities of life on…",
-      "image": "https://cdn.mos.cms.futurecdn.net/BetoYAXDyMAZuEW5wLEYZ-1920-80.jpg",
-      "link": "https://www.wallpaper.com/architecture/architecture-events/gingerbread-city-2026-london-uk",
-      "mentions": [],
-      "pubDate": "2026-11-28T05:00:00+00:00"
-    },
-    {
       "id": "df9752af0725",
       "editorial": "moda",
       "scope": "internacional",
@@ -1862,18 +2186,6 @@
       "pubDate": "2026-11-28T02:00:00+00:00"
     },
     {
-      "id": "39c810e9ef14",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "The Best Beauty Tools on Sale for Black Friday 2026",
-      "excerpt": "Glowing skin and sleek strands are just a few clicks away.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/a42a592a-92d0-4898-a6b6-3cba6731dd14.jpeg",
-      "link": "https://www.elle.com/beauty/makeup-skin-care/a74506893/black-friday-beauty-tool-deals-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-28T00:24:00+00:00"
-    },
-    {
       "id": "3357c51bba1c",
       "editorial": "cultura",
       "scope": "nacional",
@@ -1884,54 +2196,6 @@
       "link": "https://vogue.globo.com/atualidades/noticia/2026/11/as-9-revelacoes-mais-marcantes-de-kate-middleton-em-novo-documentario-dos-dias-sombrios-do-cancer-as-mensagens-emocionantes-dos-filhos.ghtml",
       "mentions": [],
       "pubDate": "2026-11-27T23:49:42+00:00"
-    },
-    {
-      "id": "e6bdb646b410",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Elle Brasil",
-      "title": "Tudo o que rolou na terceira edição do ELLE Talks – Beleza",
-      "excerpt": "Com três mesas, uma entrevista e uma masterclass, o evento abordou de inovações no mercado a discussões sobre autoestima. Vem conferir tudo!",
-      "image": "https://images.elle.com.br/2026/11/elle-talks-beleza-2027-620x840.gif",
-      "link": "https://elle.com.br/beleza/tudo-que-rolou-elle-talks-beleza-2026",
-      "mentions": [],
-      "pubDate": "2026-11-27T23:30:54+00:00"
-    },
-    {
-      "id": "53abc068895a",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Best Black Friday Clothing Deals 2026—Net-a-Porter, Nordstrom & More",
-      "excerpt": "Update your winter wardrobe with the best Black Friday clothing deals, as the main event rolls out.",
-      "image": "https://assets.vogue.com/photos/6b06472ad6a21eca3f57f800/master/pass/TOTEME_ECOM_SS26_SEASONAL_JACKET_262-WRO0292-FB0633-001_TECHNICAL_SCARF_JACKET_BLACK__0365_A.jpeg",
-      "link": "https://www.vogue.com/slideshow/best-black-friday-clothing-deals-11-27-2026",
-      "mentions": [],
-      "pubDate": "2026-11-27T22:01:00+00:00"
-    },
-    {
-      "id": "2d7314363aed",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Highsnobiety",
-      "title": "Vintage Patagonia Is Getting More Expensive. Blame Japan",
-      "excerpt": "Vintage Patagonia has always been hyped but you can thank Japan for supercharging the demand for top-tier Patagonia fleeces.",
-      "image": null,
-      "link": "https://www.highsnobiety.com/p/patagonia-vintage-hype/",
-      "mentions": [],
-      "pubDate": "2026-11-27T21:33:01+00:00"
-    },
-    {
-      "id": "94b286bff753",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Elle Brasil",
-      "title": "OPÇÕES DE VESTIDOS LONGOS FLUIDOS PARA ESQUECER O JEANS",
-      "excerpt": "Do minimalismo às estampas que não passam despercebidas, há vestidos longos fluidos para todos os humores.",
-      "image": "https://images.elle.com.br/2026/11/7LwJtZJB-vestidos-longos-fluidos-620x840.jpg",
-      "link": "https://elle.com.br/stories/opcoes-de-vestidos-longos-fluidos",
-      "mentions": [],
-      "pubDate": "2026-11-27T20:45:28+00:00"
     },
     {
       "id": "ca18cb2cefd5",
@@ -1982,45 +2246,6 @@
       "pubDate": "2026-11-27T20:02:46+00:00"
     },
     {
-      "id": "acb294d70354",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Harper's Bazaar US",
-      "title": "Liffner Kicks Off Its Black Friday Sale",
-      "excerpt": "Shop the brand’s signature belted totes and Pushlock bags",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/af6e36c4-27cb-426e-8316-bc0719f9bf5a.png",
-      "link": "https://www.harpersbazaar.com/fashion/trends/a74467622/liffner-black-friday-sale-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-27T20:01:31+00:00"
-    },
-    {
-      "id": "52eec1717cac",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Wallpaper*",
-      "title": "Designer decorations to adorn any fashion fan’s Christmas tree, from Loewe to Prada",
-      "excerpt": "Deck the fashion halls with Wallpaper’s pick of the season’s best designer baubles, ornaments and decorations",
-      "image": "https://cdn.mos.cms.futurecdn.net/c2oQvp6JsS42mvKLuDGpUC-1920-80.jpg",
-      "link": "https://www.wallpaper.com/fashion-beauty/best-designer-fashion-christmas-decorations-baubles",
-      "mentions": [
-        "Prada",
-        "Loewe"
-      ],
-      "pubDate": "2026-11-27T20:00:00+00:00"
-    },
-    {
-      "id": "e37c45ff41da",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Harper's Bazaar US",
-      "title": "The Most Stylish Sneakers to Shop This Black Friday",
-      "excerpt": "From Dries Van Noten to Toteme",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/bee4538d-8ad6-46a6-9034-d63ea542c61c.jpeg",
-      "link": "https://www.harpersbazaar.com/fashion/trends/a74491705/black-friday-sneaker-deals-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-27T19:57:00+00:00"
-    },
-    {
       "id": "0c66cc37c08c",
       "editorial": "cultura",
       "scope": "nacional",
@@ -2031,18 +2256,6 @@
       "link": "https://vogue.globo.com/cultura/filmes/noticia/2026/11/elizabeth-debicki-entrega-bastidores-de-cena-em-que-deu-tapas-em-brad-pitt-em-as-novas-desventuras-de-cliff-booth.ghtml",
       "mentions": [],
       "pubDate": "2026-11-27T19:25:31+00:00"
-    },
-    {
-      "id": "cd2e13b0d246",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Harper's Bazaar US",
-      "title": "Everything to Know About DeMellier’s Black Friday Sale",
-      "excerpt": "Shop the bags both royals and editors carry—at a fraction of the price",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/65146b93-36ad-4064-9f0b-b25abd56326a.jpeg",
-      "link": "https://www.harpersbazaar.com/fashion/trends/a74455502/demellier-black-friday-sale-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-27T19:13:16+00:00"
     },
     {
       "id": "f55a5e3355bc",
@@ -2081,18 +2294,6 @@
       "pubDate": "2026-11-27T18:35:08+00:00"
     },
     {
-      "id": "282738d8e0da",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue Paris",
-      "title": "Laetitia Casta illumine Paris avec une création spectaculaire sertie de plus de 1000 diamants",
-      "excerpt": "La Française a d’abord porté une première parure, suivie de cette masterpiece. Retour sur ces créations signées Pasquale Bruni.",
-      "image": "https://media.vogue.fr/photos/6b09c901a8b01af5fa24a35c/master/pass/Ravie%20d%E2%80%99avoir%20ce%CC%81le%CC%81bre%CC%81%20l%E2%80%99ouverture%20de%20la%20boutique%20Pasquale%20Bruni%20et%20d%E2%80%99avoir%20eu%20l%E2%80%99honneur%20de%20coupe.jpg",
-      "link": "https://www.vogue.fr/article/laetitia-casta-collier-haute-joaillerie-pasquale-bruni-paris",
-      "mentions": [],
-      "pubDate": "2026-11-27T18:29:26+00:00"
-    },
-    {
       "id": "3ac87a87c35b",
       "editorial": "cultura",
       "scope": "nacional",
@@ -2127,18 +2328,6 @@
       "link": "https://i-d.co/article/kai-isaiah-jamal-kissin-teef-phantom-interview/",
       "mentions": [],
       "pubDate": "2026-11-27T17:56:35+00:00"
-    },
-    {
-      "id": "b2906bc82475",
-      "editorial": "em-pauta",
-      "scope": "internacional",
-      "source": "Vogue Paris",
-      "title": "Doit-on forcément passer Noël avec ses parents ?",
-      "excerpt": "Autour de certaines tables de Noël les sourires de façade cachent des malaises. Doit-on pourtant continuer de passer les fêtes avec nos proches.",
-      "image": "https://media.vogue.fr/photos/60897a4b7aefaa72707aaf63/master/pass/ediecampbellbyalasdairmclellan.jpg",
-      "link": "https://www.vogue.fr/article/doit-on-forcement-passer-les-fetes-avec-ses-parents",
-      "mentions": [],
-      "pubDate": "2026-11-27T17:51:21+00:00"
     },
     {
       "id": "6e3bfde97d59",
@@ -2177,90 +2366,6 @@
       "pubDate": "2026-11-27T17:00:00+00:00"
     },
     {
-      "id": "72184327c318",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Steal the Look",
-      "title": "Nespresso e Swarovski inauguram café temporário em São Paulo",
-      "excerpt": "A Nespresso e a Swarovski se uniram para inaugurar um café temporário no JK Iguatemi, que estará aberto ao público entre 29 de novembro e 8 de dezembro.",
-      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/11/nescapa.jpg",
-      "link": "https://stealthelook.com.br/nespresso-e-swarovski-inauguram-cafe-temporario-em-sao-paulo/",
-      "mentions": [],
-      "pubDate": "2026-11-27T16:51:56+00:00"
-    },
-    {
-      "id": "f5bf4b2dbc2a",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Steal the Look",
-      "title": "16 enfeites de Natal baratos para comprar na Black Friday",
-      "excerpt": "Quer enfeitar a casa para o Natal sem gastar muito? Encontramos decorações baratas e bonitas para aproveitar.",
-      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/11/natal-1.jpg",
-      "link": "https://stealthelook.com.br/16-enfeites-de-natal-baratos-para-comprar-na-black-friday/",
-      "mentions": [],
-      "pubDate": "2026-11-27T16:42:47+00:00"
-    },
-    {
-      "id": "56ec47a7a64c",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue Paris",
-      "title": "Les meilleures brosses nettoyantes visage en 2025",
-      "excerpt": "Vogue vous donne toutes les clefs pour bien choisir votre brosse nettoyante pour le visage et obtenir des résultats cutanés vraiment efficaces.",
-      "image": "https://media.vogue.fr/photos/66428729b640e9237a0d3faf/master/pass/My%20morning%20skin%20prep%20before%20today%E2%80%99s%20work.%20First%20i%20used%20my%20ziip%20to%20lift%20my%20face%20and%20really%20wake%20it%20up.%20Next%20i%20added%20a%20soothing%20face%20oil,%20followed%20by%20a%20thicker%20moisturizer%20and%20last%20but%20not%20least%20SUNSCREEN!!%20Don%E2%80%99t%20ever%20forget%20to%20wear%20sunsc.jpg",
-      "link": "https://www.vogue.fr/article/brosses-nettoyantes-visage",
-      "mentions": [],
-      "pubDate": "2026-11-27T16:19:02+00:00"
-    },
-    {
-      "id": "e0e639ee0bc6",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Harper's Bazaar Brasil",
-      "title": "Museu do FIT apresenta exposição que investiga a relação entre bonecas e moda",
-      "excerpt": "Por Cris Peixoto A nova exposição do Museu do FIT explora a relação das bonecas com a moda, mostrando que se trata muito além de uma simples brincadeira infantil. A curadoria é da Dr Colleen Hill…",
-      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/11/Doll_01-768x512.jpg",
-      "link": "https://harpersbazaar.uol.com.br/moda/museu-do-fit-apresenta-exposicao-que-investiga-a-relacao-entre-bonecas-e-moda/",
-      "mentions": [],
-      "pubDate": "2026-11-27T16:12:05+00:00"
-    },
-    {
-      "id": "5975e602648d",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Vogue Brasil",
-      "title": "Venezuela em dois tempos: MASP abre retrospectiva de Jesús Soto e mostra rara sobre a noite queer de Caracas",
-      "excerpt": "Em cartaz até abril de 2027, \"Jesús Soto: Obra\" aberta reúne cerca de 40 trabalhos cinéticos do artista venezuelano, enquanto \"Mi nombre es Venezuela\" exibe o raro curta \"TRANS\" (1982) e 75…",
-      "image": "https://s2-vogue.glbimg.com/5GQ_h_UDmxs7nfSeiuezmc1x7NU=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/Z/z/qtliZyQCqCvGFHrrCQ7Q/jesus-soto-penetrable-bbl-jaune-1999.jpg",
-      "link": "https://vogue.globo.com/cultura/arte/noticia/2026/11/venezuela-em-dois-tempos-masp-abre-retrospectiva-de-jesus-soto-e-mostra-rara-sobre-a-noite-queer-de-caracas.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-27T15:47:06+00:00"
-    },
-    {
-      "id": "60624d3b11d4",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Harper's Bazaar Brasil",
-      "title": "O modernismo encontra vida contemporânea, apartamento no Rio de Janeiro recupera a arquitetura de Lucio Costa",
-      "excerpt": "Construído em 1950, o Bristol, no Parque Guinle, no Rio de Janeiro, carrega características importantes da arquitetura de Lucio Costa, como a relação entre estrutura e planta, os cobogós, os brises e…",
-      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/11/GaveaArq_ABJ_1-1-scaled-768x512.jpg",
-      "link": "https://harpersbazaar.uol.com.br/bazaar-interiors/o-modernismo-encontra-vida-contemporanea-apartamento-no-rio-de-janeiro-recupera-a-arquitetura-de-lucio-costa/",
-      "mentions": [],
-      "pubDate": "2026-11-27T15:33:34+00:00"
-    },
-    {
-      "id": "d398f5c30f14",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Steal the Look",
-      "title": "Ideias simples e bonitas de maquiagem para o Natal 2026",
-      "excerpt": "Procurando inspiração para as festas? Confira 7 ideias simples e bonitas de maquiagem para o Natal 2026 — do visual pele glow ao brilho delicado nos olhos.",
-      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/11/maquiagem-faceis-bonitas-para-o-natal-beleza-capa-1024x1024.png",
-      "link": "https://stealthelook.com.br/ideias-simples-e-bonitas-de-maquiagem-para-o-natal-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-27T15:29:10+00:00"
-    },
-    {
       "id": "3df59ca937a6",
       "editorial": "moda",
       "scope": "internacional",
@@ -2271,18 +2376,6 @@
       "link": "https://hypebeast.com/2026/11/new-arrivals-from-hbx-hellstar-4",
       "mentions": [],
       "pubDate": "2026-11-27T14:54:11+00:00"
-    },
-    {
-      "id": "6f231df0f567",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Elle Brasil",
-      "title": "Cabelos cacheados no calor e umidade: 12 fórmulas para controlar o frizz",
-      "excerpt": "De leave-ins a géis modeladores, selecionamos produtos para cabelos cacheados no calor e umidade que ajudam a preservar a curvatura natural, combater o arrepiado e prolongar a finalização nos dias…",
-      "image": "https://images.elle.com.br/2026/11/cabelos-cacheados-no-calor-e-umidade-12-620x840.png",
-      "link": "https://elle.com.br/beleza/formulas-para-cabelos-cacheados-no-calor-e-umidade",
-      "mentions": [],
-      "pubDate": "2026-11-27T14:21:23+00:00"
     },
     {
       "id": "12e9e0b26bb9",
@@ -2333,30 +2426,6 @@
       "pubDate": "2026-11-27T12:00:53+00:00"
     },
     {
-      "id": "a533a51810f8",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Vogue Brasil",
-      "title": "Fashion News: as novidades mais quentes da semana na moda",
-      "excerpt": "Bvlgari, Riachuelo, Nannacay, C&A e mais estão entre as novidades do mercado nesta semana",
-      "image": "https://s2-vogue.glbimg.com/Vj97Svr_mgXB9NhbgIuU_s0CwoU=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/r/O/d5YteMQByz6vQazXxPoA/2630-20260527-bvlgariholiday26-002-0465-v8-rgb-1-.jpeg",
-      "link": "https://vogue.globo.com/moda/noticia/2026/11/fashion-news-as-novidades-mais-quentes-da-semana-na-moda-1.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-27T11:57:03+00:00"
-    },
-    {
-      "id": "0e4060d28558",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Vogue Brasil",
-      "title": "Poá, renda e vestido slip: as tendências do verão 2027 para garimpar na Black Friday",
-      "excerpt": "Listamos algumas apostas que devem ditar o clima veraneio, acompanhadas com um guia de compras com descontos",
-      "image": "https://s2-vogue.glbimg.com/8IEzCK1BOUXL4xzgNQtM_TKAJ18=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/S/P/BpK41mR9KzlKBOii9WNQ/53d69e1c-dd1e-43d1-8b0f-f0c3656a1314.jpg",
-      "link": "https://vogue.globo.com/shopping/noticia/2026/11/black-friday-tendencias-verao-2027.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-27T11:23:49+00:00"
-    },
-    {
       "id": "60cadcc5abfc",
       "editorial": "cultura",
       "scope": "internacional",
@@ -2379,18 +2448,6 @@
       "link": "https://www.dezeen.com/2026/11/27/trees-on-buildings-chipotle-hoodie-shanghai-opera-house-dezeen-weekly/",
       "mentions": [],
       "pubDate": "2026-11-27T10:00:00+00:00"
-    },
-    {
-      "id": "4f7c9c6ad990",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Hypebeast",
-      "title": "Innioasis Launches the Y2, a $79.99 USD Music Player That Brings Back iPod-Style Scrolling",
-      "excerpt": "Summary The Innioasis Y2 Music Player revives classic tactile navigation with an iPod-style touch-sensitive scroll ringThe offline-only device skips streaming apps in favor of user-loaded MP3s…",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Finnioasis-y2-music-player-debuts-with-touch-scroll-ring-000.jpg?w=800&cbr=1&q=90&fit=max",
-      "link": "https://hypebeast.com/2026/11/innioasis-y2-music-player-debuts-with-touch-scroll-ring",
-      "mentions": [],
-      "pubDate": "2026-11-27T09:30:06+00:00"
     },
     {
       "id": "8a30758532c3",
@@ -2427,32 +2484,6 @@
       "link": "https://www.meioemensagem.com.br/marketing/3-coracoes-apresenta-cappuccinos-em-collab-com-harry-potter",
       "mentions": [],
       "pubDate": "2026-11-27T09:02:16+00:00"
-    },
-    {
-      "id": "6a1a33a7f8d7",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Vogue Brasil",
-      "title": "Achados da Black Friday: 11 produtos de skincare que realmente valem a compra",
-      "excerpt": "Uma seleção de testados e aprovados que estão com desconto",
-      "image": "https://s2-vogue.glbimg.com/XaJN6xOJRSIKCZkUoP1U_9MEkuQ=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2025/R/9/Nh70jZQ0AD1DJdJLA8gQ/vg553-imagensdigitais8.jpg",
-      "link": "https://vogue.globo.com/shopping/noticia/2026/11/achados-da-black-friday-11-produtos-de-skincare-que-realmente-valem-a-compra.ghtml",
-      "mentions": [],
-      "pubDate": "2026-11-27T07:00:01+00:00"
-    },
-    {
-      "id": "16f82b6522cf",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Harper's Bazaar Brasil",
-      "title": "C&A e Nannacay lançam coleção inspirada no verão brasileiro",
-      "excerpt": "Da praia à cidade, o verão carioca dá o tom da primeira colaboração entre C&A e Nannacay. Com lançamento marcado para 1º de dezembro, a coleção inaugura um novo capítulo na estratégia de moda da…",
-      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-27-as-01.16.53-768x1037.png",
-      "link": "https://harpersbazaar.uol.com.br/moda/ca-e-nannacay-lancam-colecao-inspirada-no-verao-brasileiro/",
-      "mentions": [
-        "C&A"
-      ],
-      "pubDate": "2026-11-27T04:19:23+00:00"
     },
     {
       "id": "ed226e3042a1",
@@ -2755,66 +2786,6 @@
       "link": "https://www.nylon.com/fashion/alex-consani-grand-theft-auto-vi-style-emerging-designers",
       "mentions": [],
       "pubDate": "2026-11-23T17:28:26+00:00"
-    },
-    {
-      "id": "0bc029627eaa",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Nylon",
-      "title": "On Tour With Devon Again",
-      "excerpt": "NYLON goes backstage at Olivia Rodrigo's Unraveled tour with Devon Again, plus a stop at Gatorland in Orlando, Florida.",
-      "image": "https://imgix.bustle.com/uploads/image/2026/11/19/260f5a9c/photo-2.jpg?w=1200&fit=max",
-      "link": "https://www.nylon.com/entertainment/on-tour-with-devon-again",
-      "mentions": [],
-      "pubDate": "2026-11-23T16:06:27+00:00"
-    },
-    {
-      "id": "e6a319b20eea",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Nylon",
-      "title": "Coconut Cake & Free Shots With Chxrry",
-      "excerpt": "Canadian R&B singer Chxrry talks to NYLON about the deluxe edition of her debut album 'U, Me & My Ego' and how she find validation in being an artist.",
-      "image": "https://imgix.bustle.com/uploads/image/2026/11/13/028f25a7/11-11-2026-10.jpg?w=1200&fit=max",
-      "link": "https://www.nylon.com/entertainment/chxrry-u-me-and-my-ego-deluxe-interview",
-      "mentions": [],
-      "pubDate": "2026-11-23T14:00:24+00:00"
-    },
-    {
-      "id": "77b561f1b5f6",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "i-D",
-      "title": "Mortiis Fans, Face-Up!",
-      "excerpt": "What happens when Norwegian industrial music legends Mortiis arrive in Mexico City? Photographer Julian Burgueño captures the faces in the crowd at their show at Circo Volador, proving death metal…",
-      "image": "https://media.i-d.co/cdn-cgi/image/format=auto,quality=85/wp-content/uploads/2026/11/JULIAN636044715-R1-090.jpg",
-      "link": "https://i-d.co/article/mortiis-fans-mexico-julian-burgueno/",
-      "mentions": [],
-      "pubDate": "2026-11-23T11:54:04+00:00"
-    },
-    {
-      "id": "4ba8ebee3d04",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Dezeen",
-      "title": "HTA Design unveils \"UK's largest council housing development\"",
-      "excerpt": "A collection of brick-clad buildings containing over 450 homes forms Kidbrooke Park Road in London, which architecture studio HTA Design claims is the largest council housing development in the UK…",
-      "image": "https://static-2026.dezeen.com/uploads/2026/11/kidbrooke-park-road-hta-design-council-housing_dezeen_2364_sq-1024x1024.jpg",
-      "link": "https://www.dezeen.com/2026/11/23/kidbrooke-park-road-hta-design/",
-      "mentions": [],
-      "pubDate": "2026-11-23T11:30:00+00:00"
-    },
-    {
-      "id": "fe4e8b70a86e",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "i-D",
-      "title": "The Coat Is the Outfit",
-      "excerpt": "COS design director Karin Gustafsson on rethinking winter classics, the power of a great coat, and why personal style doesn’t need to be complicated.",
-      "image": "https://media.i-d.co/cdn-cgi/image/format=auto,quality=85/wp-content/uploads/2026/11/COS_WINTER-2026_PIERRICK-GREGOIRE_08.jpg",
-      "link": "https://i-d.co/article/cos-karin-gustafsson-festive-collection-2026/",
-      "mentions": [],
-      "pubDate": "2026-11-23T09:13:44+00:00"
     }
   ]
 }
