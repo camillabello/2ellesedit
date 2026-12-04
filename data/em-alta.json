@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-04T08:54:58.306230+00:00",
+  "generatedAt": "2026-12-04T18:52:43.528467+00:00",
   "items": [
+    {
+      "id": "fc0cf27e2c85",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Christian Dior Pre-Fall 2027",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b12ecd5696d37787f0aa46f/master/pass/ISI00015.jpg",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/christian-dior",
+      "mentions": [
+        "Dior"
+      ],
+      "pubDate": "2026-12-04T18:50:37+00:00",
+      "trendingReason": "Repercutindo em 3 veículos"
+    },
+    {
+      "id": "f57c767badbd",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Ulla Johnson Pre-Fall 2027",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b1291646bf9a0c33aae6a51/master/pass/00001-ulla-johnson-pre-fall-2027-credit-brand.jpg",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/ulla-johnson",
+      "mentions": [],
+      "pubDate": "2026-12-04T18:50:37+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "aba155d3dbf9",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Partow Pre-Fall 2027",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b1294ad74484212a4861198/master/pass/00001-partow-pre-fall-2027-credit-brand.jpg",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/nellie-partow",
+      "mentions": [],
+      "pubDate": "2026-12-04T18:50:37+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "e72fa0cbf997",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "A.L.C. Pre-Fall 2027",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b129689bb0c9ada42da2373/master/pass/00001-alc-pre-fall-2027-credit-brand.jpg",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/a-l-c",
+      "mentions": [],
+      "pubDate": "2026-12-04T18:50:37+00:00",
+      "trendingReason": null
+    },
     {
       "id": "383c9d0e8dd6",
       "editorial": "moda",
@@ -11,7 +65,7 @@
       "image": "https://assets.vogue.com/photos/6b1170260c0fa351f9f3bccb/master/pass/00001-roberto-cavalli-pre-fall-2027-credit-brand.jpg",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/roberto-cavalli",
       "mentions": [],
-      "pubDate": "2026-12-04T08:53:15+00:00",
+      "pubDate": "2026-12-04T18:50:37+00:00",
       "trendingReason": null
     },
     {
@@ -24,90 +78,38 @@
       "image": "https://assets.vogue.com/photos/6b1172fcfe7a80c98f2f0846/master/pass/00001-dolce-and-gabbana-pre-fall-2027-credit-brand.jpg",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/dolce-gabbana",
       "mentions": [],
-      "pubDate": "2026-12-04T08:53:15+00:00",
+      "pubDate": "2026-12-04T18:50:37+00:00",
       "trendingReason": null
     },
     {
-      "id": "c89ebb61fe58",
-      "editorial": "moda",
+      "id": "a6a544b7f295",
+      "editorial": "cultura",
       "scope": "internacional",
-      "source": "Vogue US",
-      "title": "LaPointe Pre-Fall 2027",
+      "source": "Elle US",
+      "title": "A Complete Timeline of Zendaya and Tom Holland’s Romantic Relationship",
       "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b104bc9a25be26cdcd55901/master/pass/00001-lapointe-pre-fall-2027-credit-brand.jpg",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/sally-lapointe",
-      "mentions": [],
-      "pubDate": "2026-12-04T08:53:15+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "170beb10fabf",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Frederick Anderson Pre-Fall 2027",
-      "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b11864b6741cf44c15ebdf2/master/pass/00001-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/frederick-anderson",
-      "mentions": [],
-      "pubDate": "2026-12-04T08:53:15+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "06b83dfa4908",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Veronica Beard Pre-Fall 2027",
-      "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b1140772fe8401c7b8f5732/master/pass/00001-veronica-beard-pre-fall-2027-credit-brand.jpg",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/veronica-beard",
-      "mentions": [],
-      "pubDate": "2026-12-04T08:53:15+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "7587141c7197",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Cinq à Sept Pre-Fall 2027",
-      "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b118cf7f5a7f355b11086b3/master/pass/00001-cinq-a-sept-pre-fall-2027-credit-brand.jpg",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/cinq-a-sept",
-      "mentions": [],
-      "pubDate": "2026-12-04T08:53:15+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "2f9943a1e524",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue Paris",
-      "title": "Lily-Rose Depp, en Chanel, éblouit Rome à l'avant-première de Werwulf",
-      "excerpt": "Le method dressing n'a visiblement pas encore dit son dernier mot sur le tapis rouge.",
-      "image": "https://media.vogue.fr/photos/6b1269f4452aeb6122723b2b/master/pass/2308131243",
-      "link": "https://www.vogue.fr/article/lily-rose-depp-werwulf-avant-premiere",
-      "mentions": [
-        "Chanel"
-      ],
-      "pubDate": "2026-12-04T07:32:13+00:00",
-      "trendingReason": "Repercutindo em 8 veículos"
-    },
-    {
-      "id": "66cba210fd34",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Harper's Bazaar US",
-      "title": "Zendaya Debuts Her Take on a Mullet, the “Mixie”: How to Recreate It",
-      "excerpt": "As the queen of premiere dressing, is there a look Zendaya can’t pull off?",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/bf262c7b-6573-492f-971d-0ba2c5da1f03.jpeg",
-      "link": "https://www.harpersbazaar.com/beauty/hair/a74600994/zendaya-mixie-mullet-hairstyle/",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/f78ae0d9-65b2-4d83-b59e-96bce8edf2e7.jpeg",
+      "link": "https://www.elle.com/culture/celebrities/a38545313/zendaya-tom-holland-full-relationship-timeline/",
       "mentions": [
         "Zendaya"
       ],
-      "pubDate": "2026-12-03T19:21:51+00:00",
-      "trendingReason": "Repercutindo em 6 veículos"
+      "pubDate": "2026-12-04T18:50:00+00:00",
+      "trendingReason": "Repercutindo em 5 veículos"
+    },
+    {
+      "id": "1738ef41b07f",
+      "editorial": "em-pauta",
+      "scope": "internacional",
+      "source": "Vogue Paris",
+      "title": "Qui est Gloria Ascolese, la mannequin italienne qui a marqué le dernier défilé Chanel ?",
+      "excerpt": "Repérée par Matthieu Blazy dans un café à Rome, Gloria Ascolese a vu son destin basculer jusqu'à fouler le podium de Chanel. Portrait d'une jeune italienne à l'allure singulière.",
+      "image": "https://media.vogue.fr/photos/6b128f0330f9310820456b49/master/pass/GettyImages-2307882604.jpg",
+      "link": "https://www.vogue.fr/article/portrait-gloria-ascolese-chanel",
+      "mentions": [
+        "Chanel"
+      ],
+      "pubDate": "2026-12-04T12:51:37+00:00",
+      "trendingReason": "Repercutindo em 3 veículos"
     }
   ]
 }
