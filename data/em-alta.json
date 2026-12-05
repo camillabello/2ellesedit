@@ -1,36 +1,6 @@
 {
-  "generatedAt": "2026-12-05T13:08:40.320492+00:00",
+  "generatedAt": "2026-12-05T21:49:37.007270+00:00",
   "items": [
-    {
-      "id": "52eb77804f4b",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Dazed",
-      "title": "Zendaya has turned Dune into the Met Gala of movie premieres",
-      "excerpt": "The actor and her stylist Law Roach first raised the bar with a Mugler robo suit, and now the entire cast have been forced to follow suit",
-      "image": null,
-      "link": "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=zendaya-has-turned-dune-into-the-met-gala-of-movie-premieres",
-      "mentions": [
-        "Zendaya"
-      ],
-      "pubDate": "2026-12-05T13:08:22.431854+00:00",
-      "trendingReason": "Repercutindo em 3 veículos"
-    },
-    {
-      "id": "fc0cf27e2c85",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Christian Dior Pre-Fall 2027",
-      "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b131e32a935ac8d3b0864e7/master/pass/00001-christian-dior-pre-fall-2027-credit-gorunway.jpg",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/christian-dior",
-      "mentions": [
-        "Dior"
-      ],
-      "pubDate": "2026-12-05T13:04:27+00:00",
-      "trendingReason": "Repercutindo em 10 veículos"
-    },
     {
       "id": "c6d20dd28c72",
       "editorial": "moda",
@@ -41,7 +11,7 @@
       "image": "https://assets.vogue.com/photos/6b1320588f2487885c23337c/master/pass/00004a-kallmeyer-pre-fall-2027-details-credit-brand.jpg",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/kallmeyer",
       "mentions": [],
-      "pubDate": "2026-12-05T13:04:27+00:00",
+      "pubDate": "2026-12-05T21:43:37+00:00",
       "trendingReason": null
     },
     {
@@ -54,7 +24,7 @@
       "image": "https://assets.vogue.com/photos/6b12c4debb0c9ada42da23a4/master/pass/00001-jamie-haller-pre-fall-2027-credit-brand.jpg",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/jamiehaller",
       "mentions": [],
-      "pubDate": "2026-12-05T13:04:27+00:00",
+      "pubDate": "2026-12-05T21:43:37+00:00",
       "trendingReason": null
     },
     {
@@ -67,7 +37,7 @@
       "image": "https://assets.vogue.com/photos/6b11739022550ff9b5dccdc3/master/pass/00001-co-resort-2027-credit-brand.jpg",
       "link": "https://www.vogue.com/fashion-shows/resort-2027/co",
       "mentions": [],
-      "pubDate": "2026-12-05T13:04:27+00:00",
+      "pubDate": "2026-12-05T21:43:37+00:00",
       "trendingReason": null
     },
     {
@@ -80,7 +50,7 @@
       "image": "https://assets.vogue.com/photos/6b0fea1162777e20d5c64e25/master/pass/00001-sea-pre-fall-2027-credit-brand.jpg",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/sea",
       "mentions": [],
-      "pubDate": "2026-12-05T13:04:27+00:00",
+      "pubDate": "2026-12-05T21:43:37+00:00",
       "trendingReason": null
     },
     {
@@ -93,8 +63,38 @@
       "image": "https://assets.vogue.com/photos/6b12930705cc7740a29f2826/master/pass/00001-yigal-azrouel-pre-fall-2027-credit-brand.jpg",
       "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/yigal-azrouel",
       "mentions": [],
-      "pubDate": "2026-12-05T13:04:27+00:00",
+      "pubDate": "2026-12-05T21:43:37+00:00",
       "trendingReason": null
+    },
+    {
+      "id": "8f68058f709f",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Zendaya’s Latest ‘Dune’ Look Imagines Cher Lost in the Desert",
+      "excerpt": "What if Bob Mackie and Cher found themselves on Arrakis? Mugler creative director Miguel Castro Freitas tells Vogue exclusively about the making of Zendaya’s Berlin “Dune” premiere look.",
+      "image": "https://assets.vogue.com/photos/6b147b4269fd6aa6f0319e37/master/pass/2308438564",
+      "link": "https://www.vogue.com/article/zendaya-dune-part-three-berlin-custom-mugler-2026-12-05",
+      "mentions": [
+        "Zendaya"
+      ],
+      "pubDate": "2026-12-05T21:20:14+00:00",
+      "trendingReason": "Repercutindo em 5 veículos"
+    },
+    {
+      "id": "6d31448574db",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Greta Lee Channeled ‘Sexy Librarian Chic’ at Dior’s Dublin Show",
+      "excerpt": "The actress talks front-row style, Jonathan Anderson, and returning to Broadway.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/da48ffc6-559d-4db8-bfa6-f0e10f8693fe.jpg",
+      "link": "https://www.elle.com/fashion/celebrity-style/a74613869/greta-lee-dior-fall-2027/",
+      "mentions": [
+        "Dior"
+      ],
+      "pubDate": "2026-12-05T18:16:15+00:00",
+      "trendingReason": "Repercutindo em 10 veículos"
     },
     {
       "id": "00f55ed59375",
