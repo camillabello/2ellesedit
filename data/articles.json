@@ -1,41 +1,65 @@
 {
-  "generatedAt": "2026-12-26T05:24:48.602282+00:00",
+  "generatedAt": "2026-12-26T12:44:56.013087+00:00",
   "articles": [
     {
-      "id": "97a58096b3fe",
+      "id": "7d3a1a984724",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Exame",
+      "title": "Como envelhecer com saúde mental em meio às transformações que chegam com a idade",
+      "excerpt": "Manter vínculos, cultivar atividades prazerosas e buscar novos interesses são estratégias para preservar a qualidade de vida com o envelhecimento",
+      "image": null,
+      "link": "https://exame.com/esg/como-envelhecer-com-saude-mental-em-meio-as-transformacoes-que-chegam-com-a-idade/",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:44:49.920218+00:00"
+    },
+    {
+      "id": "01dc4fe31074",
       "editorial": "moda",
       "scope": "nacional",
       "source": "Exame",
-      "title": "Você anda mais rápido que todo mundo na rua? Esse hábito virou tendência no TikTok",
-      "excerpt": "Criadores filmam o caminho por estações lotadas de Nova York, Londres e Singapura com narração de transmissão esportiva, e a brincadeira se espalhou pelo TikTok em poucos dias",
+      "title": "O que a moda ensina ao móvel",
+      "excerpt": "Anny Meisler defende que conhecer a história e a autoria dos móveis brasileiros, como já fazemos com a moda, amplia a escolha e valoriza o nosso design",
       "image": null,
-      "link": "https://exame.com/casual/voce-anda-mais-rapido-que-todo-mundo-na-rua-esse-habito-virou-tendencia-no-tiktok/",
+      "link": "https://exame.com/casual/o-que-a-moda-ensina-ao-movel/",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:44.857931+00:00"
+      "pubDate": "2026-12-26T12:44:49.918289+00:00"
     },
     {
-      "id": "9f62cee95899",
+      "id": "4c5414d9bd64",
       "editorial": "cultura",
       "scope": "nacional",
       "source": "Exame",
-      "title": "'Rauls': série brasileira entra na lista das melhores produções internacionais de 2026 da Variety",
-      "excerpt": "Lançada há menos de um mês, a produção já teve uma segunda temporada confirmada e alcançou o primeiro lugar no ranking mundial de séries em língua não inglesa da Netflix",
+      "title": "Nova série de 'Harry Potter' divide a crítica; veja avaliações da estreia",
+      "excerpt": "Adaptação da HBO recebe elogios pela fidelidade aos livros, mas também críticas ao ritmo e à necessidade de recontar a história",
       "image": null,
-      "link": "https://exame.com/pop/rauls-serie-brasileira-entra-na-lista-das-melhores-producoes-internacionais-de-2026-da-variety/",
+      "link": "https://exame.com/pop/harry-potter-serie-hbo-criticas-estreia/",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:44.856978+00:00"
+      "pubDate": "2026-12-26T12:44:49.918150+00:00"
     },
     {
-      "id": "e90f8f28c95a",
+      "id": "b83da462d3f2",
       "editorial": "cultura",
       "scope": "nacional",
       "source": "Exame",
-      "title": "Checklist de fim de ano: o que resolver na carreira antes que 2026 termine",
-      "excerpt": "Registro de resultados, feedback e revisão de competências ajudam a encerrar 2026 e organizar os próximos passos profissionais",
+      "title": "J.K. Rowling celebra série de Harry Potter: 'Desta vez, fizemos certo'",
+      "excerpt": "Autora relata quatro notas 10 e uma nota 12 da família e elogia o novo Snape, interpretado por Paapa Essiedu",
       "image": null,
-      "link": "https://exame.com/carreira/checklist-de-fim-de-ano-o-que-resolver-na-carreira-antes-que-2026-termine/",
+      "link": "https://exame.com/pop/jk-rowling-harry-potter-serie-hbo-snape/",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:44.854748+00:00"
+      "pubDate": "2026-12-26T12:44:49.917438+00:00"
+    },
+    {
+      "id": "e11fd221a841",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Exame",
+      "title": "Muse, IA da Meta, chega a 9,2 milhões de usuários diários em três meses",
+      "excerpt": "Gráficos com dados da Sensor Tower mostram média de 16 minutos de uso por dia nos EUA, atrás dos 20 minutos do ChatGPT",
+      "image": null,
+      "link": "https://exame.com/inteligencia-artificial/muse-meta-usuarios-diarios-citi/",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:44:49.916930+00:00"
     },
     {
       "id": "f1b9f678cbb7",
@@ -47,7 +71,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/sallve-recebe-ikesaki-para-dia-de-cocriacao-e-treinamento",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.180993+00:00"
+      "pubDate": "2026-12-26T12:44:42.753596+00:00"
     },
     {
       "id": "f93ddaff12a6",
@@ -59,7 +83,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/protetor-solar-antioleosidade-por-dentro-da-formula",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.180694+00:00"
+      "pubDate": "2026-12-26T12:44:42.753438+00:00"
     },
     {
       "id": "283ce354bb7c",
@@ -71,7 +95,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/como-usar-o-protetor-solar-antioleosidade",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.180424+00:00"
+      "pubDate": "2026-12-26T12:44:42.753286+00:00"
     },
     {
       "id": "9e9202d28a54",
@@ -83,7 +107,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/protetor-solar-antioleosidade-conheca-5-beneficios-para-pele-oleosa",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.180290+00:00"
+      "pubDate": "2026-12-26T12:44:42.753213+00:00"
     },
     {
       "id": "69d7423c5925",
@@ -95,7 +119,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/vitamina-c-pura-x-derivadas-quais-as-diferencas",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.180017+00:00"
+      "pubDate": "2026-12-26T12:44:42.753061+00:00"
     },
     {
       "id": "a7ae6836c7ca",
@@ -107,7 +131,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-conheca-a-formula",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.179830+00:00"
+      "pubDate": "2026-12-26T12:44:42.752965+00:00"
     },
     {
       "id": "246f1129a0ec",
@@ -119,7 +143,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/6-motivos-para-voce-se-apaixonar-pelo-bastao-vitamina-c-pura",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.179588+00:00"
+      "pubDate": "2026-12-26T12:44:42.752831+00:00"
     },
     {
       "id": "db5832e5ea42",
@@ -131,7 +155,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-conheca-a-tecnologia-de-dupla-camada",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.179291+00:00"
+      "pubDate": "2026-12-26T12:44:42.752653+00:00"
     },
     {
       "id": "225607197097",
@@ -143,7 +167,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-como-usar-e-com-o-que-combinar",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.178996+00:00"
+      "pubDate": "2026-12-26T12:44:42.752490+00:00"
     },
     {
       "id": "967d2e85a897",
@@ -155,19 +179,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/elastina-o-que-e-e-o-que-faz-na-nossa-pele",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:40.178805+00:00"
-    },
-    {
-      "id": "64bb4b0698c5",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Dazed",
-      "title": "‘Effort signalling’: In the age of AI, craft is the new clout",
-      "excerpt": "As Loewe, Chanel and Prada and more tapped talented craftspeople for marketing in 2026, it seemed like fashion’s tide was turning against AI – but does that really reflect what’s going on behind the…",
-      "image": null,
-      "link": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=effort-signalling-in-the-age-of-ai-craft-is-the-new-clout",
-      "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.500745+00:00"
+      "pubDate": "2026-12-26T12:44:42.752388+00:00"
     },
     {
       "id": "e6cf2aaba507",
@@ -179,7 +191,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/beauty/article/71581/1/so-you-want-to-smell-like-arsenal-midfielder-eberechi-eze-maison-crivelli?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=arsenal-midfielder-eberechi-eze-shares-his-fragrance-secrets",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.498754+00:00"
+      "pubDate": "2026-12-26T12:44:33.437399+00:00"
     },
     {
       "id": "fff7ebb6b710",
@@ -191,7 +203,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/beauty/article/71475/1/20-important-celebrity-beauty-looks-2026-ranked-doechii-zendaya-alysa-liu?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-20-most-important-celebrity-beauty-looks-of-2026-ranked",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.498128+00:00"
+      "pubDate": "2026-12-26T12:44:33.437015+00:00"
     },
     {
       "id": "a7eeb7f340c8",
@@ -203,7 +215,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/art-photography/article/71592/1/kaws-on-skate-culture-the-escapism-of-painting-and-his-new-absolut-collab?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=kaws-on-skate-culture-the-escapism-of-painting-and-his-new-absolut-collab",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.497972+00:00"
+      "pubDate": "2026-12-26T12:44:33.436934+00:00"
     },
     {
       "id": "22ab2fde1646",
@@ -215,7 +227,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=pigs-in-blankets-matieres-fecales-holiday-campaign-has-some-porky-guests",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.497503+00:00"
+      "pubDate": "2026-12-26T12:44:33.436643+00:00"
     },
     {
       "id": "dbf1fdfb1550",
@@ -227,7 +239,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/music/article/71572/1/inside-2026-apple-music-hall-charli-xcx-jorja-smith?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=exclusive-photos-of-charli-xcx-jorja-smith-and-more-at-apple-music-hall",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.497070+00:00"
+      "pubDate": "2026-12-26T12:44:33.436377+00:00"
     },
     {
       "id": "767554fccbc5",
@@ -239,7 +251,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.496858+00:00"
+      "pubDate": "2026-12-26T12:44:33.436273+00:00"
     },
     {
       "id": "56c9cc420a88",
@@ -251,7 +263,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-10-most-read-fashion-stories-of-2026",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.496379+00:00"
+      "pubDate": "2026-12-26T12:44:33.435981+00:00"
     },
     {
       "id": "4b11a4b8214c",
@@ -263,7 +275,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/beauty/article/71584/1/ranking-looksmaxxing-hacks-by-how-ridiculous-they-are-clavicular?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=rating-looksmaxxing-hacks-by-how-ridiculous-they-are",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.496094+00:00"
+      "pubDate": "2026-12-26T12:44:33.435826+00:00"
     },
     {
       "id": "38fdd6fbe78d",
@@ -275,7 +287,33 @@
       "image": null,
       "link": "https://www.dazeddigital.com/art-photography/article/71582/1/serendipity-arts-festival-india-goa-science-museum-gaming-warfare-photography?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=serendipity-highlights-from-india-s-monumental-arts-festival",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:33.495830+00:00"
+      "pubDate": "2026-12-26T12:44:33.435708+00:00"
+    },
+    {
+      "id": "91a3a88d289e",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Dazed",
+      "title": "For SS27, iets frans... explores the creative lives of the surf community",
+      "excerpt": "The Urban Outfitters-exclusive brand’s latest campaign sees surfers talk about what gets them in a flow state, both on and off the water",
+      "image": null,
+      "link": "https://www.dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:44:33.435559+00:00"
+    },
+    {
+      "id": "7fe3516b4cc5",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Atelier Versace Fall 1995 Couture",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/master/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg",
+      "link": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
+      "mentions": [
+        "Versace"
+      ],
+      "pubDate": "2026-12-26T12:40:53+00:00"
     },
     {
       "id": "3d263b43a147",
@@ -287,19 +325,611 @@
       "image": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg",
       "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:01+00:00"
+      "pubDate": "2026-12-26T12:40:53+00:00"
     },
     {
-      "id": "dd9c471df59e",
+      "id": "d62151b4f7b2",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Harper's Bazaar Brasil",
+      "title": "Quem decide o que é bonito ou feio? Artista afegã questiona os padrões de beleza em livro",
+      "excerpt": "Por Paula Jacob Para alguns, olhar-se no espelho pode ser um ato de violência contra si próprio. Em uma sociedade em que a beleza padronizada, branca, europeia e magra é tida como o ápice do…",
+      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/12/CAPA_Feiura-768x1123.jpg",
+      "link": "https://harpersbazaar.uol.com.br/cultura/quem-decide-o-que-e-bonito-ou-feio-artista-afega-questiona-os-padroes-de-beleza-em-livro/",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:29:00+00:00"
+    },
+    {
+      "id": "43ee8c069dfb",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "Laranja por fora, amarela por dentro: casa surpreende com o uso de cor nos interiores",
+      "excerpt": "Com 155 m², residência, à venda por R$ 1,9 milhão, tem três quartos e dois banheiros",
+      "image": "https://s2-casavogue.glbimg.com/OXpL60vHvc8JQB3-C9YIedl1B4U=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/m/P/scKZCHS2Cu1437HBBD1g/amarela-laranja.jpg",
+      "link": "https://casavogue.globo.com/casa-vogue-estate/noticia/2026/12/laranja-por-fora-amarela-por-dentro-casa-surpreende-com-o-uso-de-cor-nos-interiores.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:26:09+00:00"
+    },
+    {
+      "id": "1c9dd0fb45be",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "I've Tested Over $1000 of Dior Makeup—If I Could Buy Only One Product, It Would Be This",
+      "excerpt": "Jamie Chevron is Who What Wear’s senior beauty editor based in New York City. She specializes in trend forecasting, having tested countless beauty products and treatments to inform her discerning…",
+      "image": "https://cdn.mos.cms.futurecdn.net/zSH5RetJmhArQx9fovRLXR-1920-80.png",
+      "link": "https://www.whowhatwear.com/beauty/makeup/dior-addict-lip-maximizer-tint-in-gloss-review",
+      "mentions": [
+        "Dior"
+      ],
+      "pubDate": "2026-12-26T12:25:40+00:00"
+    },
+    {
+      "id": "9f161a99a1fe",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Romance de Francesca e Michaela é destaque do teaser da quinta temporada de 'Bridgerton'",
+      "excerpt": "Série de romance retorna com novos episódios em maio",
+      "image": "https://s2-glamour.glbimg.com/NKcs5QUB35vC5h2DcTIweK6QL98=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2026/p/H/32UdmJT4iF6LzrUtvyeg/colagem-1798287277823.jpg",
+      "link": "https://glamour.globo.com/entretenimento/filmes-e-series/noticia/2026/12/romance-de-francesca-e-michaela-e-destaque-do-teaser-da-quinta-temporada-de-bridgerton.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:21:51+00:00"
+    },
+    {
+      "id": "292a31fffdd6",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Conheça os 15 melhores K-dramas de 2026 para assistir no streaming",
+      "excerpt": "De comédia romântica a suspense e história de época, confira os dramas coreanos que foram destaque na Netflix, Disney+, Prime Video e Viki ao longo do ano.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/melhores-kdramas-2026-capricho.jpg",
+      "link": "https://capricho.abril.com.br/entretenimento/conheca-os-15-melhores-k-dramas-de-2026-para-assistir-no-streaming/",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:00:46+00:00"
+    },
+    {
+      "id": "e88b591cee7a",
       "editorial": "moda",
       "scope": "internacional",
       "source": "Vogue US",
-      "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
-      "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/master/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg",
-      "link": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
+      "title": "How Much to Spend on a Wedding Gift, According to Experts",
+      "excerpt": "Wondering how much to spend on a wedding gift? Before you start shopping find out the proper wedding gift amount based on various scenarios and budgets.",
+      "image": "https://assets.vogue.com/photos/5891797cce34fb453af7b083/master/pass/how-much-to-spend-on-a-wedding-gift.jpg",
+      "link": "https://www.vogue.com/article/weddings-wedding-gift-buying-spending-giving-rules",
       "mentions": [],
-      "pubDate": "2026-12-26T05:24:01+00:00"
+      "pubDate": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "id": "6bce665b7d4c",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "I'm a Beauty Editor Who Splurges on Fashion—15 Things I Bought This Year With Zero Regrets",
+      "excerpt": "The pieces I reached for on repeat and would happily buy all over again.",
+      "image": "https://cdn.mos.cms.futurecdn.net/bQeWUrbd96mkEH8FHzHjR7-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/shopping/beauty-editor-fashion-splurges",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "id": "dd57e2f4c8ac",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "If I See You With One of These 5 Haircuts in 2027, I'll Assume You Have a Celeb Hairstylist on Speed Dial",
+      "excerpt": "Alyssa Brascia is an associate beauty editor at Who What Wear specializing in makeup, nail, and fragrance content. As a self-taught makeup artist and perfume savant, Brascia has personally tested…",
+      "image": "https://cdn.mos.cms.futurecdn.net/pDSCvxkbHt5CG5VUrmdu7E-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/beauty/hair/haircut-trends-2027",
+      "mentions": [],
+      "pubDate": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "id": "35ee597b7a8c",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Hypebeast",
+      "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
+      "excerpt": "Summary Nike’s Air Max 95 “Comet” topped men’s sales at atmos, while the Air Jordan 1 Triple Stack led at atmos pinkmita sneakers named its own three-way collaboration with MAGIC STICK and Mizuno as…",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fjapan-sneaker-shop-bestsellers-2026-00.jpg?w=800&cbr=1&q=90&fit=max",
+      "link": "https://hypebeast.com/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:48:51+00:00"
+    },
+    {
+      "id": "35bbe5833a82",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Ideias de maquiagem para celebrar o Ano Novo de um jeito ainda mais especial",
+      "excerpt": "Receba a chegada do Réveillon com muito brilho e iluminação dos olhos às maçãs do rosto",
+      "image": "https://s2-glamour.glbimg.com/EOvoFqooj3nTBfaIrWjLlpdqpdE=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2026/A/j/YkEKFeQXaNpczdH4ObeA/anok-yai.jpg",
+      "link": "https://glamour.globo.com/beleza/maquiagem/noticia/2026/12/ideias-de-maquiagem-faceis-para-celebrar-o-ano-novo.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:32:08+00:00"
+    },
+    {
+      "id": "334b463a06f5",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Harper's Bazaar Brasil",
+      "title": "Os hits que marcaram 2026",
+      "excerpt": "Ao longo de 2026, lançamentos chegaram às plataformas e ganharam as redes sociais. De Lady Gaga, Madonna e Bruno Mars a Anitta, Charli XCX, Olivia Rodrigo e Tame Impala, o ano trouxe novidades de…",
+      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/12/adela-nicole-kidman-768x447.jpg",
+      "link": "https://harpersbazaar.uol.com.br/cultura/os-hits-que-marcaram-2026/",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:26:07+00:00"
+    },
+    {
+      "id": "bff95c0495b1",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Elle Brasil",
+      "title": "4 estilos de protetores solares que você pode aplicar sobre a maquiagem",
+      "excerpt": "Conheça diferentes estilos de protetores solares que facilitam a reaplicação da proteção solar ao longo do dia, mesmo com a pele maquiada.",
+      "image": "https://images.elle.com.br/2026/12/estilos-de-protetores-solares-7-620x840.png",
+      "link": "https://elle.com.br/beleza/estilos-de-protetores-solares-para-aplicar-sobre-a-make",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:08:18+00:00"
+    },
+    {
+      "id": "53fc8e1db28c",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Previsões 2027 para cada signo: amor, autoestima e carreira",
+      "excerpt": "Novos amores, desafios profissionais e oportunidades de crescimento pessoal estão no horizonte. De Áries a Peixes, descubra o que os astros reservam para cada signo no amor, na autoestima e na…",
+      "image": "https://s2-glamour.glbimg.com/KF5lRBJhcNdZG2LyuYPtIj3X_ew=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2022/M/r/k9nhuDSKqRKcyxk1OWQw/gettyimages-1211731420.jpg",
+      "link": "https://glamour.globo.com/bem-estar/horoscopo/noticia/2026/12/previsoes-2027-para-cada-signo-amor-autoestima-e-carreira.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:04:12+00:00"
+    },
+    {
+      "id": "d0932f4b44f7",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Relembre os looks das famosas que subiram ao altar em 2026",
+      "excerpt": "E viveram fashion para sempre!",
+      "image": "https://s2-glamour.glbimg.com/WBVIfIeg9zAb4EzdnCOZXn7vi6U=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2026/K/Q/0aJFheQhuhg54gHgTU8g/headers-montagem-2-.png",
+      "link": "https://glamour.globo.com/moda/noticia/2026/12/relembre-os-looks-das-famosas-que-subiram-ao-altar-em-2026.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:04:01+00:00"
+    },
+    {
+      "id": "7410409f8fef",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "O que comer no Brasil? Picanha lidera preferência de viajantes; veja lista completa",
+      "excerpt": "Costela, pão de queijo, queijo canastra e bife à parmegiana também aparecem em ranking",
+      "image": "https://s2-casavogue.glbimg.com/WNW07VmFmKIv6ybzNEFuZALxnPc=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2024/g/A/MSBzyfTtmPnPyYZ9vb3g/picanha.jpg",
+      "link": "https://casavogue.globo.com/lazer-e-cultura/comida-bebida/noticia/2026/12/o-que-comer-no-brasil-picanha-lidera-preferencia-de-viajantes-veja-lista-completa.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:01:38+00:00"
+    },
+    {
+      "id": "a865999b21db",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspire Your New Year’s Eve Outfit",
+      "excerpt": "How to be the brightest star in the room this NYE? Wear something that glitters.",
+      "image": "https://assets.vogue.com/photos/679ba92f35ce7c93e5511142/master/pass/PARIS%20COUTURE_FW25_Streetstyle_DAY3phil%20oh30.jpg",
+      "link": "https://www.vogue.com/article/street-styles-most-sparkling-looks-to-inspire-your-holiday-dressing",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "862e67afd09c",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "30+ Best After Christmas Sales of 2026 to Shop Right Now",
+      "excerpt": "Looking for the best after Christmas sales? With discounts up to 70% off, we curated the best fashion sales—from Net-a-Porter to Nordstrom, Shopbop, and more.",
+      "image": "https://assets.vogue.com/photos/6b294a8b43efbf26d79f7330/master/pass/TOTEME_ECOM_SEASONAL_BAGS_SS26_262-WAL0107-LE0206-136_ROAM_LEATHER_TOTE_GREEN__1925.jpg",
+      "link": "https://www.vogue.com/article/after-christmas-sales-2026",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "048931ac127b",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Robert Eggers’s Tragic Werwulf Ending Reveals Suffering as the Final Act of Love",
+      "excerpt": "",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/8e6327a8-06ec-44a0-a8b3-58bc6f7f41e3.jpg",
+      "link": "https://www.elle.com/culture/movies-tv/a74733913/robert-eggers-werwulf-ending/",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "ee7c33d557c8",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "Fact: Waiting to Buy These Nordstrom Winter Items Will Only Lead to Regret",
+      "excerpt": "Future sellouts ahead.",
+      "image": "https://cdn.mos.cms.futurecdn.net/tHzb3MxtGWta4dvXcW6mPb-1920-80.png",
+      "link": "https://www.whowhatwear.com/fashion/shopping/winter-sell-out-nordstrom-items-2026",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "7e9846032e47",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "The Unexpected Micro-Trend That Will Revamp Your Shoe Collection",
+      "excerpt": "They're runway-approved, too.",
+      "image": "https://cdn.mos.cms.futurecdn.net/GxXptiULdxvqf9vaG7x4NC-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/shoes/cone-shoe-trend",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "8b3b8204bb66",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "White Jeans Are Objectively the Chicest Winter Denim Trend—These Are the 2027 Shoe Trends to Pair Them With",
+      "excerpt": "Yusra Siddiqui is a freelance fashion writer and previous editor at Who What Wear. She&#39;s also written for publications like Fashionista, Coveteur , Nylon, and Allure. When she&#39;s working…",
+      "image": "https://cdn.mos.cms.futurecdn.net/igNLYqun8nLSfPEsjMRfyh-1920-80.png",
+      "link": "https://www.whowhatwear.com/fashion/trends/best-2027-shoe-trends-to-wear-with-white-jeans",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "1f26d1c136f7",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "Sarah Pidgeon Just Wore the Spring 2027 Ralph Lauren Top We Haven't Stopped Thinking About",
+      "excerpt": "Nikki Chwatt is an associate fashion editor based in New York City. She joined Who What Wear in 2024 after writing fashion, beauty, and lifestyle content for WWD, Well+Good, Editorialist, and more…",
+      "image": "https://cdn.mos.cms.futurecdn.net/GCSmZLVeKiS6szdFPNUqJF-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/ralph-lauren-spring-2027-gold-top-sarah-pidgeon",
+      "mentions": [],
+      "pubDate": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "1055abb8b7ef",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Elle Brasil",
+      "title": "5 tendências de moda que deixam o look de verão mais fresco",
+      "excerpt": "Dos short esportivo às transparências: conheça as tendências de moda que atualizam o visual para enfrentar os dias quentes com estilo.",
+      "image": "https://images.elle.com.br/2026/12/tendencias-de-moda-02-620x840.jpg",
+      "link": "https://elle.com.br/moda/tendencias-de-moda-look-de-verao-fresco",
+      "mentions": [],
+      "pubDate": "2026-12-26T10:27:17+00:00"
+    },
+    {
+      "id": "7d03ae06912c",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Elle Brasil",
+      "title": "O vestido amarelo manteiga é o novo branco do Réveillon? Veja 8 opções",
+      "excerpt": "Da contagem regressiva aos dias de férias, sobram motivos para investir no vestido amarelo manteiga.",
+      "image": "https://images.elle.com.br/2026/12/vestido-amarelo-manteiga_21dez26_GettyImages-2284941974-620x840.jpg",
+      "link": "https://elle.com.br/lookbook/vestido-amarelo-manteiga-tendencia-verao27",
+      "mentions": [],
+      "pubDate": "2026-12-26T10:00:10+00:00"
+    },
+    {
+      "id": "2688ad362e23",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Highsnobiety",
+      "title": "This Vomero Is Wearing a New CORDURA Winter Coat",
+      "excerpt": "Marking the silhouette’s first CORDURA® build, the Nike Zoom Vomero 5 CORDURA® brings the year to an emphatic close.",
+      "image": null,
+      "link": "https://www.highsnobiety.com/p/nike-zoom-vomero-5-cordura/",
+      "mentions": [],
+      "pubDate": "2026-12-26T10:00:01+00:00"
+    },
+    {
+      "id": "b740c5602970",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Steal the Look",
+      "title": "Lentilha, canela e sete ondas: como viver as tradições da virada com intenção",
+      "excerpt": "Todo Réveillon tem os seus gestos de sorte, e a gente adora! Vem descobrir mais sobre as quais são as tradições do Ano Novo.",
+      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/12/ano-novo-rituais-comportamento-personare-capa-1024x1024.png",
+      "link": "https://stealthelook.com.br/lentilha-canela-e-sete-ondas-como-viver-as-tradicoes-da-virada-com-intencao/",
+      "mentions": [],
+      "pubDate": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "id": "1532f625e245",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "27 Heavenly Old Images of Stage and Screen Icon Judi Dench",
+      "excerpt": "Her pixie crop has been almost as permanent a fixture as her trademark twinkle.",
+      "image": "https://assets.vogue.com/photos/6b2def43a3a81e38bb5ac7d8/master/pass/2195308625",
+      "link": "https://www.vogue.com/slideshow/judi-dench-heavenly-old-images",
+      "mentions": [],
+      "pubDate": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "id": "34be5c58e702",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "BTW, Gen Z Are Wearing Skinny Jeans Again—With These Specific Jackets and Shoes",
+      "excerpt": "Natalie Munro is Who What Wear UK’s news writer. Having worked in the fashion industry since her time at university—where she obtained a BA in Journalism from University of the Arts London…",
+      "image": "https://cdn.mos.cms.futurecdn.net/Lu7KkCwN7A4b9RQSK9bV26-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/black-skinny-jeans-outfit-iris-law-2026",
+      "mentions": [],
+      "pubDate": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "id": "b4f174b3d0e8",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Dezeen",
+      "title": "The best hotels of 2026",
+      "excerpt": "The latest in our series of 2026 reviews looks at the most popular and striking hotels we published this year, from a hotel embedded into a Greek cliffside to rammed-earth villas on a remote Japanese…",
+      "image": "https://static-2026.dezeen.com/uploads/2026/04/not-a-hotel-setouchi-big-architecture-hotels-villas-japan-rammed-earth_dezeen_2364_sq2-411x411.jpg",
+      "link": "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
+      "mentions": [],
+      "pubDate": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "id": "9d9205c39c23",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "This Is What the Golden Globes Red Carpet Looked Like in 2007",
+      "excerpt": "See what Reese Witherspoon, Beyoncé, and Sienna Miller wore.",
+      "image": "https://cdn.mos.cms.futurecdn.net/9BRYkoJCUWkqWbw22qRLyL-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/red-carpet/golden-globes-red-carpet-retrospective-2007",
+      "mentions": [],
+      "pubDate": "2026-12-26T09:40:00+00:00"
+    },
+    {
+      "id": "a617cf7b011d",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Supercine hoje: Qual filme a Globo exibe neste sábado (26/12/2026)",
+      "excerpt": "Cinebiografia premiada com o Oscar e estrelada por Rami Malek revisita a ascensão do Queen e os bastidores do icônico show no Live Aid.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/Bohemian-Rhapsody.png",
+      "link": "https://capricho.abril.com.br/entretenimento/supercine-hoje-qual-filme-a-globo-exibe-neste-sabado-26-12-2026/",
+      "mentions": [],
+      "pubDate": "2026-12-26T09:00:56+00:00"
+    },
+    {
+      "id": "59b85c2e584b",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Qual a fase da Lua nesta sábado (26/12/2026)? Veja o calendário",
+      "excerpt": "Passado o Natal, o céu ainda guarda o clima da Lua Cheia com o disco bem brilhante no início do verão, mas já em transição gradual para a próxima virada.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2020/08/previsao-horoscopo-diario-capricho-signos-21.jpg",
+      "link": "https://capricho.abril.com.br/comportamento/qual-a-fase-da-lua-nesta-sabado-26-12-2026-veja-o-calendario/",
+      "mentions": [],
+      "pubDate": "2026-12-26T09:00:48+00:00"
+    },
+    {
+      "id": "3a29f66997ad",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "Centro de reabilitação para idosos na China integra arquitetura e natureza",
+      "excerpt": "Com duas edificações curvilíneas, o centro de reabilitação de idosos conta com jardim central, permtindo que a natureza seja colocada no centro do tratamento dos pacientes",
+      "image": "https://s2-casavogue.glbimg.com/07m83g47hnGfY0Ycd3DH67Usies=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/g/D/5rNQOlSbAGTlOwCuVRtg/centro-de-reabilitacao-para-idosos-na-china-10-.jpg",
+      "link": "https://casavogue.globo.com/arquitetura/noticia/2026/12/centro-de-reabilitacao-para-idosos-na-china-integra-arquitetura-e-natureza.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-26T09:00:01+00:00"
+    },
+    {
+      "id": "02ba52b06a3b",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "Crewnecks, Count Your Days—This Even More Elegant Sweater Trend Is About to Take Over",
+      "excerpt": "A nostalgic knitwear staple gets a sophisticated makeover.",
+      "image": "https://cdn.mos.cms.futurecdn.net/DTJ6JgNvgjxobNpeZJqyDK-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/trends/belted-cardigan-trend",
+      "mentions": [],
+      "pubDate": "2026-12-26T09:00:00+00:00"
+    },
+    {
+      "id": "2620691a1f9e",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Hypebeast",
+      "title": "Barbour and EDWIN Revisit Three Decades of Vintage Denim",
+      "excerpt": "Summary Barbour and EDWIN debut 505 Series denim sewn in Tohoku. Shuttle-loom selvedge features minimal processing, green accents, and cowhide patches. Wide, Loose, and Regular cuts launch December…",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fbarbour-x-edwin-denim-jeans-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "link": "https://hypebeast.com/2026/12/barbour-x-edwin-denim-jeans-collab-release-info",
+      "mentions": [],
+      "pubDate": "2026-12-26T08:00:51+00:00"
+    },
+    {
+      "id": "d12c4aba5158",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Wallpaper*",
+      "title": "Unmissable fashion exhibitions to add to your calendar in 2027",
+      "excerpt": "From reimagining the ‘ordinary’ at The Met to a fashion character study at the Barbican – alongside displays on Azzedine Alaïa, Vivienne Westwood and Viktor&Rolf – these are ten style exhibitions to…",
+      "image": "https://cdn.mos.cms.futurecdn.net/9H4o6s6W7S4f6e2TfmnPTe-1920-80.jpg",
+      "link": "https://www.wallpaper.com/fashion-beauty/best-fashion-exhibitions-2027",
+      "mentions": [],
+      "pubDate": "2026-12-26T08:00:00+00:00"
+    },
+    {
+      "id": "4e51e484b298",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Pisces Daily Horoscope",
+      "excerpt": "(February 19 - March 20)",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/pisces-final-65c5440b949f5.jpg",
+      "link": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
+      "mentions": [],
+      "pubDate": "2026-12-26T07:00:03+00:00"
+    },
+    {
+      "id": "6732b0e5bed1",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "16 Best (& Most Elegant) Period Dramas To Watch Now",
+      "excerpt": "Sumptuous period dramas can provide a much-needed escape in troubling times. From ‘Marie Antoinette’ and ‘The Favourite’ to ‘Little Women’ and ‘Colette’ – here are 16 of the best period dramas on…",
+      "image": "https://media.vogue.co.uk/photos/6accc15bb01de1a7e0c842ac/master/pass/4258_D010_00449_R.jpg",
+      "link": "https://www.vogue.co.uk/arts-and-lifestyle/article/best-period-dramas",
+      "mentions": [],
+      "pubDate": "2026-12-26T07:00:00+00:00"
+    },
+    {
+      "id": "c0cf0f866dfe",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "How To Use Lip Scrub The Right Way, According to The Professionals",
+      "excerpt": "The dos and don’ts of how to use lip scrubs, according to skincare experts. And why lips might benefit from a gentle exfoliation in your lip care routine.",
+      "image": "https://media.vogue.co.uk/photos/693c35b028c4b807acd5261f/master/pass/Lips-Vogue-121225-Carin-Backoff.jpg",
+      "link": "https://www.vogue.co.uk/article/how-to-use-lip-scrub",
+      "mentions": [],
+      "pubDate": "2026-12-26T07:00:00+00:00"
+    },
+    {
+      "id": "9ad700aaa01a",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "Everything Team Vogue Is Bookmarking In The Uniqlo Winter Sale",
+      "excerpt": "Vogue highlights the best buys from the Uniqlo winter sale, featuring jeans, jackets and staple knitwear. Shop Vogue's top picks",
+      "image": "https://media.vogue.co.uk/photos/682f38410da304d7593c3609/master/pass/IMG_3078%20copy.jpg",
+      "link": "https://www.vogue.co.uk/article/uniqlo-boxing-day-sale",
+      "mentions": [],
+      "pubDate": "2026-12-26T07:00:00+00:00"
+    },
+    {
+      "id": "6c2c7bfc24d5",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "Feeling Fried? 7 Strategies To Help You Feel Restored",
+      "excerpt": "Modern life is more stressful than ever, so how to slow down and regain control? Start with these seven strategies of rest, says Georgia Day.",
+      "image": "https://media.vogue.co.uk/photos/6b1fce2a263b1cd82c1e51c0/master/pass/WEB-jack_vogue_20072017_02.jpg",
+      "link": "https://www.vogue.co.uk/article/types-of-rest",
+      "mentions": [],
+      "pubDate": "2026-12-26T07:00:00+00:00"
+    },
+    {
+      "id": "215cea4b1c18",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "From Prada Skirts To Art Deco, The Vintage Trends Set To Define 2027",
+      "excerpt": "As the fashion set looks to under-the-radar finds to stand out from the crowd, we asked the experts to share the vintage trends to know for 2027.",
+      "image": "https://media.vogue.co.uk/photos/6b1828ad1195acb9251f5eef/master/pass/GettyImages-2307862954.jpg",
+      "link": "https://www.vogue.co.uk/article/vintage-trends-2027",
+      "mentions": [
+        "Prada"
+      ],
+      "pubDate": "2026-12-26T07:00:00+00:00"
+    },
+    {
+      "id": "8ead643415a2",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "Olivia Wilde’s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her ‘House’ Days",
+      "excerpt": "The two-time 2027 Golden Globe nominee has brought designs by Gucci, Marchesa, Michael Kors Collection and more to the awards ceremony.",
+      "image": null,
+      "link": "https://wwd.com/pop-culture/celebrity-news/olivia-wilde-golden-globes-red-carpet-style-1239509146/",
+      "mentions": [],
+      "pubDate": "2026-12-26T07:00:00+00:00"
+    },
+    {
+      "id": "a6d02684ec3d",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "The Best TV Shows of 2026, According to Vogue Editors",
+      "excerpt": "From the minting of new favorites to the return—or the swan song—of old faithfuls, we got a little of everything on TV in 2026.",
+      "image": "https://assets.vogue.com/photos/6b29b49dfd3bd65f20eab7a5/master/pass/hannah-einbinder_2.jpg",
+      "link": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue",
+      "mentions": [],
+      "pubDate": "2026-12-26T06:46:49+00:00"
+    },
+    {
+      "id": "45f23a109f01",
+      "editorial": "em-pauta",
+      "scope": "internacional",
+      "source": "Vogue Paris",
+      "title": "Pourquoi faut-il boire de l’eau chaude en journée selon la médecine orientale ?",
+      "excerpt": "L’action banale de boire de l’eau chaude comporterait plus de quinze avantages, d'après la médecine orientale. Quels sont-ils ?",
+      "image": "https://media.vogue.fr/photos/679746b6027c9125cab23291/master/pass/684043442",
+      "link": "https://www.vogue.fr/article/bienfaits-eau-chaude",
+      "mentions": [],
+      "pubDate": "2026-12-26T06:30:00+00:00"
+    },
+    {
+      "id": "e9f98e18a341",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Vogue UK",
+      "title": "Everything 2027 Has In Store For Your Love Life, According To An Astrologer",
+      "excerpt": "From a major Mars retrograde to plenty of eclipses, our resident astrologer Annabel Gat breaks down your love horoscopes for the year ahead.",
+      "image": "https://media.vogue.co.uk/photos/62095449be227be7f67d5ff9/master/pass/CNSTMMGLPICT000002579796.jpg",
+      "link": "https://www.vogue.co.uk/article/2027-love-horoscopes",
+      "mentions": [],
+      "pubDate": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "id": "7171db4cc21d",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue Paris",
+      "title": "Taille Asscher : l'éternel retour de la bague de fiançailles Art déco",
+      "excerpt": "D’Elizabeth Taylor à Elle Fanning, la bague de fiançailles à diamant taille Asscher a toujours été prisée des futures mariées.",
+      "image": "https://media.vogue.fr/photos/6b2258889fce9fb0c3561bfe/master/pass/GettyImages-2974538.jpg",
+      "link": "https://www.vogue.fr/article/bague-fiancailles-diamant-taille-asscher",
+      "mentions": [],
+      "pubDate": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "id": "a88478e68ede",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Vogue Paris",
+      "title": "Costumes : les 14 films et séries qui ont marqué la mode en 2026",
+      "excerpt": "Préparez-vous à être surpris : derrière ces pièces se cachent des histoires fascinantes, un travail d'orfèvre et une palette de couleurs pensée au millimètre.",
+      "image": "https://media.vogue.fr/photos/6b2cfe26ce75e2abc227da4e/master/pass/Photo-%20Macall%20Polay:Courtesy%20of%2020th%20Century%20Studios.jpg",
+      "link": "https://www.vogue.fr/article/costumes-14-films-et-series-2026",
+      "mentions": [],
+      "pubDate": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "id": "493cf94f39c0",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Wallpaper*",
+      "title": "Atelier Igor Zigor brings an instinctive quality to furniture design",
+      "excerpt": "Aditi Sharma is a content specialist with 14 years of experience in the design and lifestyle space. She specialises in producing content that resonates with diverse audiences, bridging global trends…",
+      "image": "https://cdn.mos.cms.futurecdn.net/4FK9WzETdpp6vaCaafNuCT-1920-80.png",
+      "link": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile",
+      "mentions": [],
+      "pubDate": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "id": "779e49b516a9",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Dezeen",
+      "title": "Scott Brownrigg transforms Singapore cinema into \"library-plex\"",
+      "excerpt": "A spiralling tower of books sits at the heart of Ang Mo Kio Library in Singapore, created by architecture studio Scott Brownrigg within a shopping mall's old cinema. The post Scott Brownrigg…",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/scott-brownrigg-ang-mo-kio-library-plex_dezeen_2364_col_0-1024x1024.jpg",
+      "link": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+      "mentions": [],
+      "pubDate": "2026-12-26T06:00:00+00:00"
     },
     {
       "id": "db57a3b4478f",
@@ -324,6 +954,18 @@
       "link": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture",
       "mentions": [],
       "pubDate": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "3f8ab0b7f6df",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Horóscopo do dia: a previsão para os signos de hoje, sábado (26/12/2026)",
+      "excerpt": "Confira o que os astros reservaram para o sábado",
+      "image": "https://s2-glamour.glbimg.com/W4dB4JPRzHxQ5D3CgFhqlyFrQv0=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2025/t/4/9lIrqAR7CD6wJYWBUBvw/dario-bronnimann-fqtlfn85n-8-unsplash.jpg",
+      "link": "https://glamour.globo.com/bem-estar/horoscopo/horoscopo-do-dia/noticia/2026/12/horoscopo-do-dia-a-previsao-para-os-signos-de-hoje-sabado-26-12-2026.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-26T03:01:00+00:00"
     },
     {
       "id": "e2b87a552919",
@@ -376,16 +1018,16 @@
       "pubDate": "2026-12-26T00:01:00+00:00"
     },
     {
-      "id": "3524b5adaa6d",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "Starting in 2027, Cool Girls Will Wear This Accessory to Make All-Black Outfits More Interesting",
-      "excerpt": "Ruby Ford-Dunker (formerly Ruby McAuliffe) is a fashion, beauty, and lifestyle journalist featured in InStyle , the New York Post , Brides , Teen Vogue , Page Six , Shape , and more. When she’s not…",
-      "image": "https://cdn.mos.cms.futurecdn.net/Tb69fNAdz6Fd6vnmYayFT3-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/street-style/colorful-sweater-styling",
+      "id": "9a8acf776bf3",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Shawn Mendes posta foto em clima de romance com Bruna Marquezine no Natal",
+      "excerpt": "Cantor compartilhou registro em que aparece abraçado à atriz nesta sexta-feira (25/12)",
+      "image": "https://s2-glamour.glbimg.com/uLwmOpSb1BvwkeKHZXEWhESACDI=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2026/w/V/dfeY3NSm6wOsjpAQs2AQ/saveclip.app-975742828-2635326300276264-7808806311304936869-n.png",
+      "link": "https://glamour.globo.com/lifestyle/noticia/2026/12/shawn-mendes-posta-foto-em-clima-de-romance-com-bruna-marquezine-no-natal.ghtml",
       "mentions": [],
-      "pubDate": "2026-12-25T21:00:00+00:00"
+      "pubDate": "2026-12-25T20:21:10+00:00"
     },
     {
       "id": "f0a28aa87e39",
@@ -592,6 +1234,30 @@
       "pubDate": "2026-12-25T14:36:01+00:00"
     },
     {
+      "id": "cd5c227e215b",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "GQ Brasil",
+      "title": "Da hospedagem em castelos aos mercados de Natal: uma viagem pelos cenários de contos de fadas da Alemanha",
+      "excerpt": "A GQ viajou à Alemanha para conhecer um pouco das tradições natalinas do país",
+      "image": "https://s2-gq.glbimg.com/nHhZ4-VYXQqlpb4oWqNR3I9Riic=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/J/y/cxzzwNQzSWIHSAMpD7yQ/whatsapp-image-2026-12-24-at-11.48.08.jpeg",
+      "link": "https://gq.globo.com/lifestyle/turismo/noticia/2026/12/da-hospedagem-em-castelos-aos-mercados-de-natal-uma-viagem-pelos-cenarios-de-contos-de-fadas-da-alemanha.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-25T14:23:06+00:00"
+    },
+    {
+      "id": "094db85227c9",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "Maracanã terá museu interativo em 2027; saiba detalhes do projeto",
+      "excerpt": "Inauguração está prevista para junho, mês de abertura da Copa do Mundo Feminina da FIFA; Brasil será a sede da competição esportiva",
+      "image": "https://s2-casavogue.glbimg.com/XNUuqnU9fQq5q866Eysjtz7ArTY=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/N/f/eo2lLGR66L5HEbZeFAqA/museu-maracana.jpg",
+      "link": "https://casavogue.globo.com/lazer-e-cultura/noticia/2026/12/maracana-tera-museu-interativo-em-2027-saiba-detalhes-do-projeto.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-25T14:09:40+00:00"
+    },
+    {
       "id": "aff4faa67f69",
       "editorial": "beleza",
       "scope": "internacional",
@@ -600,18 +1266,6 @@
       "excerpt": "A warm soak can do more than help you unwind—if you know how to protect your skin barrier.",
       "image": "https://hips.hearstapps.com/hmg-prod/images/a1e30a97-f585-4654-bfa9-7c9750103ed9.jpeg",
       "link": "https://www.elle.com/beauty/a74764022/health-benefits-of-bathing/",
-      "mentions": [],
-      "pubDate": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "id": "7e58601748c9",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "These Suede Pieces Will Instantly Upgrade Your Winter Wardrobe",
-      "excerpt": "Consider this your guide to the chicest suede bags, shoes, outerwear, and accessories to wear all season.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/f06e9085-8ac5-45aa-bf53-20a3d15854e4.jpg",
-      "link": "https://www.elle.com/fashion/shopping/a74761577/suede-fashion-trend-winter-2026-2027/",
       "mentions": [],
       "pubDate": "2026-12-25T14:00:00+00:00"
     },
@@ -626,6 +1280,18 @@
       "link": "https://capricho.abril.com.br/moda/marcas-brasileiras-que-conquistaram-maisa-em-seus-looks-de-verao/",
       "mentions": [],
       "pubDate": "2026-12-25T14:00:00+00:00"
+    },
+    {
+      "id": "bfbfe43f6abc",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "Hotel de 'Esqueceram de Mim 2', filme clássico de Natal, vai fechar para reforma de quatro anos",
+      "excerpt": "Inaugurado em 1907, complexo de 282 quartos tem reabertura prevista para 2031",
+      "image": "https://s2-casavogue.glbimg.com/NtgxtYf54-GB5mMFy7PUAClNWwk=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/r/5/nAempXTaKnSTkrWz91Pw/macaulay-culkin-donald-trump.jpg",
+      "link": "https://casavogue.globo.com/lazer-e-cultura/hoteis/noticia/2026/12/hotel-de-esqueceram-de-mim-2-filme-classico-de-natal-vai-fechar-para-reforma-de-quatro-anos.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-25T13:54:07+00:00"
     },
     {
       "id": "5ddf11363956",
@@ -688,18 +1354,6 @@
       "pubDate": "2026-12-25T13:00:00+00:00"
     },
     {
-      "id": "a72a8c920391",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "These In-Shower Body Lotions Are a Busy-Morning Shortcut for Softer Skin",
-      "excerpt": "For busy mornings, dry skin, and anyone who always forgets body lotion.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/616dcbc9-5705-451d-80cd-56b47657f489.jpg",
-      "link": "https://www.elle.com/beauty/makeup-skin-care/a74761503/best-in-shower-body-lotions/",
-      "mentions": [],
-      "pubDate": "2026-12-25T13:00:00+00:00"
-    },
-    {
       "id": "4b9d3d0fc3d4",
       "editorial": "lifestyle",
       "scope": "internacional",
@@ -736,28 +1390,16 @@
       "pubDate": "2026-12-25T12:00:31+00:00"
     },
     {
-      "id": "a89b30e2975d",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "I Spent 5 Days at Art Basel Miami, Here's Every Outfit and Beauty Product I Packed",
-      "excerpt": "Five days, a lot of art, and even more outfit changes.",
-      "image": "https://cdn.mos.cms.futurecdn.net/8UisfHDW92Trpec52QCeVA-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/beauty/miami-art-basel-beauty-routine",
+      "id": "899c412340a5",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "Mesa posta e Papai Noel: como foi o Natal nas casas dos famosos",
+      "excerpt": "Angélica, Luciano Huck, Virginia Fonseca e Zé Felipe compartilharam registros da ceia",
+      "image": "https://s2-casavogue.glbimg.com/Ok7YIfaiPft1PrFO7FHId47wagQ=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/8/d/1N2wx0SJCgbXw5ljUKzg/angelica.jpg",
+      "link": "https://casavogue.globo.com/interiores/casas-de-famosos/noticia/2026/12/mesa-posta-como-foi-o-natal-nas-casas-dos-famosos.ghtml",
       "mentions": [],
-      "pubDate": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "id": "da51e0fed9be",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "Burgundy Nails Are Lovely, But This Subtle Tweak Makes Your Manicure So Much Chicer",
-      "excerpt": "Jamie Chevron is Who What Wear’s senior beauty editor based in New York City. She specializes in trend forecasting, having tested countless beauty products and treatments to inform her discerning…",
-      "image": "https://cdn.mos.cms.futurecdn.net/ZD3eAgzrBQPyaENS4eBKKQ-1920-80.png",
-      "link": "https://www.whowhatwear.com/beauty/nails/cranberry-nails-trend",
-      "mentions": [],
-      "pubDate": "2026-12-25T12:00:00+00:00"
+      "pubDate": "2026-12-25T11:49:27+00:00"
     },
     {
       "id": "08aff1020900",
@@ -784,40 +1426,16 @@
       "pubDate": "2026-12-25T11:33:27+00:00"
     },
     {
-      "id": "4b14b9688be4",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Hypebeast",
-      "title": "INNERRAUM Wraps the Nike Air Force 1 Low in Black Armor",
-      "excerpt": "Summary New images show the INNERRAUM x Nike Air Force 1 Low in black with an open framework around the heel and toe. Sneaker Market reports a January 19, 2027 release at $200 USD. Nike has yet to…",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Finnerraum-nike-af1-ir2889-black-00.jpg?w=800&cbr=1&q=90&fit=max",
-      "link": "https://hypebeast.com/2026/12/innerraum-nike-air-force-1-low-black-ir2889-001-first-look",
+      "id": "cf27ba03aea7",
+      "editorial": "em-pauta",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Ame ou odeie: qual foi o item de moda mais polêmico do ano?",
+      "excerpt": "O que seria da moda sem uma boa polêmica?",
+      "image": "https://s2-glamour.glbimg.com/02rYv_TlN3Fq4VV8OGQXUaneeKk=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2026/k/W/pGcy1aSb20ncTV0gXcjA/13.thirteen.treze-1784223818-3942676005045703697-1391287371.jpg",
+      "link": "https://glamour.globo.com/moda/noticia/2026/12/ame-ou-odeie-qual-foi-o-item-de-moda-mais-polemico-do-ano.ghtml",
       "mentions": [],
-      "pubDate": "2026-12-25T11:18:02+00:00"
-    },
-    {
-      "id": "6aa9f8f25404",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Hypebeast",
-      "title": "HUMAN MADE Turns Its Heart Logo Into a Japanese New Year Offering",
-      "excerpt": "Summary HUMAN MADE’s A-KE-O MADE collection includes a wooden kagami mochi, a Daruma Otoshi game and hinoki cypress cups. All seven pieces go on sale December 26 at 11 a.m. JST, or December 25 at 9…",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fhuman-made-kagami-mochi-2027-00.jpg?w=800&cbr=1&q=90&fit=max",
-      "link": "https://hypebeast.com/2026/12/human-made-a-ke-o-made-2027-kagami-mochi-daruma-otoshi-release",
-      "mentions": [],
-      "pubDate": "2026-12-25T11:17:57+00:00"
-    },
-    {
-      "id": "e7ca5238adbf",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
-      "excerpt": "From her burgundy Catherine Walker coat dress to her plaid Miu Miu coat, Kate Middleton, the Princess of Wales, never fails to nail the Christmas Day dress code. See all of Kate Middleton’s Christmas…",
-      "image": "https://assets.vogue.com/photos/658467081b84bf1439e16a32/master/pass/CCHRISTMAS-ECHAN-HOLDER.jpg",
-      "link": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
-      "mentions": [],
-      "pubDate": "2026-12-25T11:13:43+00:00"
+      "pubDate": "2026-12-25T11:18:44+00:00"
     },
     {
       "id": "095d71357354",
@@ -844,90 +1462,16 @@
       "pubDate": "2026-12-25T11:01:27+00:00"
     },
     {
-      "id": "9a6066201570",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "The Best Activewear Brands to Know and Shop in 2027",
-      "excerpt": "Whether’s it’s yoga, running, or pilates, the brands on our best activewear list—Lululemon, Vuori, Adidas, and Nike—push the limits of performance wear.",
-      "image": "https://assets.vogue.com/photos/6b22db0a4a1636ebd03c3fbb/master/pass/01c365e863a174c631824cd207e98f06735a485e-2000x3000.jpg",
-      "link": "https://www.vogue.com/article/best-activewear",
-      "mentions": [],
-      "pubDate": "2026-12-25T11:00:00+00:00"
-    },
-    {
-      "id": "de4c6a63f559",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "The Most-Saved Vogue Runway Images of 2026",
-      "excerpt": "These were the most-saved images of 2026 on the Vogue app.",
-      "image": "https://assets.vogue.com/photos/69ab25b5e452a143d3a973d5/master/pass/00046-givenchy-fall-2026-ready-to-wear-credit-brand.jpg",
-      "link": "https://www.vogue.com/slideshow/the-most-saved-images-of-2026",
-      "mentions": [],
-      "pubDate": "2026-12-25T11:00:00+00:00"
-    },
-    {
-      "id": "576461207320",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "The 43 Best Celebrity Front Row Moments of the Year",
-      "excerpt": "From A$AP Rocky at Chanel to Madonna at YSL, this year was a great year for stargazing.",
-      "image": "https://assets.vogue.com/photos/6b2445284dd138ec40e0012c/master/pass/9L1021189%20(1)-1-1.jpg",
-      "link": "https://www.vogue.com/slideshow/best-front-row-fashion-moments-of-2026",
-      "mentions": [],
-      "pubDate": "2026-12-25T11:00:00+00:00"
-    },
-    {
-      "id": "c262dd8f27ba",
+      "id": "9d8081e8f762",
       "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "How the Costumes of ‘Coward’ Transformed Military Supplies Into Dresses",
-      "excerpt": "Costume designer Isabel Van Renterghem reveals how a vintage parachute, sandbags, and military supplies became theatrical costumes in Lukas Dhont’s new World War I film “Coward.”",
-      "image": "https://assets.vogue.com/photos/6b1e165425f2f370dd95c465/master/pass/COWARD%20VW%204.jpeg",
-      "link": "https://www.vogue.com/article/how-coward-turned-the-materials-of-war-into-ingenious-costumes",
+      "scope": "nacional",
+      "source": "GQ Brasil",
+      "title": "Como estão hoje as crianças do elenco principal de \"Harry Potter e a Pedra Filosofal\"? Veja",
+      "excerpt": "Do trio de protagonistas aos colegas de Hogwarts, veja como estão os atores que conquistaram o público no primeiro filme da franquia e o que fizeram desde então",
+      "image": "https://s2-gq.glbimg.com/sjtpTUQw0D_6VlEQSGRwd97bLQs=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2025/K/K/Cph2c5QHCiPANMx1OVHg/harry-potter.jpg",
+      "link": "https://gq.globo.com/artes-e-cultura/noticia/2026/12/como-estao-hoje-as-criancas-do-elenco-principal-de-harry-potter-e-a-pedra-filosofal-veja.ghtml",
       "mentions": [],
       "pubDate": "2026-12-25T11:00:00+00:00"
-    },
-    {
-      "id": "298485de53a9",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Hypebeast",
-      "title": "WTAPS Puts Eric Haze’s Handstyle Across a Black Varsity Jacket",
-      "excerpt": "Summary WTAPS is releasing a varsity jacket, T-shirt and sweatshirt featuring graphics Eric Haze drew for his 2024 RE. HAZE exhibition. The collection launches online at noon JST on January 2, 2027…",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fwtaps-eric-haze-re-haze-varsity-00.jpg?w=800&cbr=1&q=90&fit=max",
-      "link": "https://hypebeast.com/2026/12/wtaps-eric-haze-varsity-jacket-re-haze-january-2027-release",
-      "mentions": [],
-      "pubDate": "2026-12-25T10:39:09+00:00"
-    },
-    {
-      "id": "a449a06bbfd5",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Hypebeast",
-      "title": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces",
-      "excerpt": "Summary An unboxing video shows a camouflage Prada America’s Cup with Homer branding on the box and insole. Neither label has announced a retail release for the pair. The first sign of Frank Ocean’s…",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Ffrank-ocean-prada-for-homer-archive-2021-00.jpg?w=800&cbr=1&q=90&fit=max",
-      "link": "https://hypebeast.com/2026/12/frank-ocean-homer-prada-americas-cup-camo-sneaker-first-look",
-      "mentions": [
-        "Prada"
-      ],
-      "pubDate": "2026-12-25T10:38:55+00:00"
-    },
-    {
-      "id": "8d98043ed1aa",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Hypebeast",
-      "title": "Sofia Coppola Takes Her Important Flowers Planner to UNIQLO UT",
-      "excerpt": "Summary UNIQLO has previewed four graphic tees with Important Flowers, Sofia Coppola’s publishing imprint. The women’s UT collection is due in Japan in March 2027. One of the prints in Sofia…",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fsofia-coppola-uniqlo-ut-important-flowers-00.jpg?w=800&cbr=1&q=90&fit=max",
-      "link": "https://hypebeast.com/2026/12/sofia-coppola-uniqlo-ut-important-flowers-t-shirts-japan-release",
-      "mentions": [],
-      "pubDate": "2026-12-25T10:38:09+00:00"
     },
     {
       "id": "2855df916087",
@@ -978,18 +1522,6 @@
       "pubDate": "2026-12-25T09:44:13+00:00"
     },
     {
-      "id": "b903f4117737",
-      "editorial": "em-pauta",
-      "scope": "internacional",
-      "source": "Hypebeast",
-      "title": "The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split?",
-      "excerpt": "Suiting up for the Houston Rockets on Wednesday night, Kevin Durant steps onto an NBA floor in unfamiliar territory: for the first time since his 2007 rookie debut, the 19-year veteran is playing…",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fbreakup-of-a-lifetime-whats-next-for-kevin-durant-after-his-sudden-nike-split-feature-000.jpg?w=800&cbr=1&q=90&fit=max",
-      "link": "https://hypebeast.com/2026/12/breakup-of-a-lifetime-whats-next-for-kevin-durant-after-his-sudden-nike-split-feature",
-      "mentions": [],
-      "pubDate": "2026-12-25T09:35:34+00:00"
-    },
-    {
       "id": "3f86a23770bc",
       "editorial": "cultura",
       "scope": "nacional",
@@ -1002,114 +1534,26 @@
       "pubDate": "2026-12-25T09:00:42+00:00"
     },
     {
-      "id": "d98d4188bc28",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Look do dia: Rihanna aposta em blazer estruturado e hot pants de couro",
-      "excerpt": "Com estética 'no-pants' repaginada, cantora curte festa da AWGE ao lado de A$AP Rocky em Los Angeles com look total black e alfaiataria poderosa.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2025/07/teste-rihanna-looks-terceira-gravidez.jpg",
-      "link": "https://capricho.abril.com.br/moda/look-do-dia-rihanna-aposta-em-blazer-estruturado-e-hot-pants-de-couro/",
-      "mentions": [
-        "Rihanna"
-      ],
-      "pubDate": "2026-12-25T09:00:22+00:00"
-    },
-    {
-      "id": "e6fbead76308",
+      "id": "e4e30cd79352",
       "editorial": "cultura",
       "scope": "nacional",
-      "source": "Capricho",
-      "title": "Qual a fase da Lua nesta sexta-feira (25/12/2026)? Veja o calendário",
-      "excerpt": "No dia de Natal, o céu segue sob o brilho da Lua Cheia, fechando a semana festiva com clima de verão e atenção ao radar.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2020/08/horoscopo-dia-previsoes-signos-capricho-15.jpg",
-      "link": "https://capricho.abril.com.br/comportamento/qual-a-fase-da-lua-nesta-sexta-feira-25-12-2026-veja-o-calendario/",
+      "source": "Casa Vogue",
+      "title": "'Tudo Pode Ser Visto': o que as casas de Elizabeth Holmes revelam sobre a maior fraude do Vale do Silício",
+      "excerpt": "Entre mansões históricas, propriedades milionárias e endereços emblemáticos da Califórnia, conheça as residências que fizeram parte da trajetória de Elizabeth Holmes, da ascensão à queda da fundadora…",
+      "image": "https://s2-casavogue.glbimg.com/iQUFXPWc3TlYvhx7a3mbyepOjsU=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/A/2/CoTPEDTqy510cqgBdaiA/ycse-np-1.webp",
+      "link": "https://casavogue.globo.com/lazer-e-cultura/filmes/noticia/2026/12/tudo-pode-ser-visto-casas-de-elizabeth-holmes-vale-do-silicio.ghtml",
       "mentions": [],
-      "pubDate": "2026-12-25T09:00:19+00:00"
+      "pubDate": "2026-12-25T09:00:00+00:00"
     },
     {
-      "id": "a9f24240bd76",
-      "editorial": "cultura",
+      "id": "303b4a8c24d6",
+      "editorial": "lifestyle",
       "scope": "nacional",
-      "source": "Capricho",
-      "title": "Resumo de ‘Por Você’: Capítulo de sexta-feira (25/12/2026)",
-      "excerpt": "Uma pergunta de Samuca sobre Lucas faz Bela repensar o namoro com Gabriel, e Pérola manda Vanessa sair de casa depois da ceia.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/08/novela-por-voce.png",
-      "link": "https://capricho.abril.com.br/entretenimento/resumo-de-por-voce-capitulo-de-sexta-feira-25-12-2026/",
-      "mentions": [],
-      "pubDate": "2026-12-25T09:00:11+00:00"
-    },
-    {
-      "id": "e22d89eec693",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "5 Ways It Girls Are Making Denim-and-Sweater Outfits Look Revolutionary",
-      "excerpt": "Yusra Siddiqui is a freelance fashion writer and previous editor at Who What Wear. She&#39;s also written for publications like Fashionista, Coveteur , Nylon, and Allure. When she&#39;s working…",
-      "image": "https://cdn.mos.cms.futurecdn.net/XMa524VF9SncvsbMxHyPnb-1920-80.png",
-      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/new-jean-and-sweater-outfit-ideas",
-      "mentions": [],
-      "pubDate": "2026-12-25T09:00:00+00:00"
-    },
-    {
-      "id": "d7ee7ab040d1",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "The 31 Most Elegant Going-Out Tops From Ref, Zara, and Revolve",
-      "excerpt": "Consider your evening look sorted.",
-      "image": "https://cdn.mos.cms.futurecdn.net/GFzXfyduz3xLAuucgC4hY9-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/tops/best-evening-tops-reformation-zara-revolve",
-      "mentions": [
-        "Zara"
-      ],
-      "pubDate": "2026-12-25T09:00:00+00:00"
-    },
-    {
-      "id": "d9d9cd250ad3",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "Spotted in Studio City: The Jeans-and-Flats Uniform Chic Women Are Bringing Into 2027",
-      "excerpt": "Eliza Huber is currently the Associate Editorial Director at Who What Wear. She joined the company in 2021 as a fashion editor after spending four years as a writer at Refinery29. At WWW, she…",
-      "image": "https://cdn.mos.cms.futurecdn.net/rKCbNCANZhNTNjm7rxGgGn-1920-80.png",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/dark-wash-jeans-high-vamp-flats-outfit-kirsten-dunst",
-      "mentions": [],
-      "pubDate": "2026-12-25T09:00:00+00:00"
-    },
-    {
-      "id": "6ab925afd7cc",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "The Boots, Coats, and Sweaters Fashion Girls Are Shopping for 2027",
-      "excerpt": "It's looking like a seriously stylish new year.",
-      "image": "https://cdn.mos.cms.futurecdn.net/J6qiRRaZGhkkgV4cB878BP-1920-80.png",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-boots-coats-sweaters-2027",
-      "mentions": [],
-      "pubDate": "2026-12-25T09:00:00+00:00"
-    },
-    {
-      "id": "68212e5c90c6",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "My Sézane Cart Just Went From Full to Empty—34 Pieces I'm Putting Straight in My Suitcase for Paris",
-      "excerpt": "I may have to check a third bag.",
-      "image": "https://cdn.mos.cms.futurecdn.net/DwCSqbQDPeHio7xmfT2f4V-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/shopping/french-girl-sezane-shopping",
-      "mentions": [],
-      "pubDate": "2026-12-25T09:00:00+00:00"
-    },
-    {
-      "id": "84bc8cad4041",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "I Live In L.A. and These Are the 5 Popular Shoe Trends It-Girls Are Wearing This Winter",
-      "excerpt": "East Coasters will be tempted to wear them, too.",
-      "image": "https://cdn.mos.cms.futurecdn.net/JHgZyW54Udx8pjESY4YkNc-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/shoes/shoe-trends-los-angeles-2026",
+      "source": "Casa Vogue",
+      "title": "Casa de campo equilibra arquitetura brasileira e essência japonesa",
+      "excerpt": "De uma decisão sábia e de certa inspiração japonesa nasce esta casa assinada pelo AR Arquitetos no interior paulista",
+      "image": "https://s2-casavogue.glbimg.com/UaetP18h9NfJ62jINqV5Fk4unwI=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/P/M/l6u1DMTjyoWAAt7TB1LA/ar-arquitetos-casa-vogue-2-.jpg",
+      "link": "https://casavogue.globo.com/interiores/casas/noticia/2026/12/casa-de-campo-equilibra-arquitetura-brasileira-e-essencia-japonesa.ghtml",
       "mentions": [],
       "pubDate": "2026-12-25T09:00:00+00:00"
     },
@@ -1162,42 +1606,6 @@
       "pubDate": "2026-12-25T07:00:00+00:00"
     },
     {
-      "id": "cf2e0f184ba0",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "What Your Christmas Day Outfit Says About You",
-      "excerpt": "Whether you’re making your entrance in tartan pyjamas and a bouncy blowout or a Prada-inspired Velcro skirt with room for seconds, what you wear downstairs to Christmas lunch speaks volumes.",
-      "image": "https://media.vogue.co.uk/photos/6b23dc2a34dd9a97f3d137ea/master/pass/260_960_F4_cmyk-production_digital.jpg",
-      "link": "https://www.vogue.co.uk/article/what-your-christmas-day-outfit-says-about-you",
-      "mentions": [],
-      "pubDate": "2026-12-25T07:00:00+00:00"
-    },
-    {
-      "id": "c17b334cc56a",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "The 13 Biggest Fashion Moments Of The Year",
-      "excerpt": "See every power move that simultaneously shook up British and Irish fashion and solidified their places in the global industry – these are the biggest British and Irish fashion moments of 2026.",
-      "image": "https://media.vogue.co.uk/photos/6afc68cc3169abd15dd0f0f5/master/pass/AN-vogue-171126-2.gif",
-      "link": "https://www.vogue.co.uk/article/british-irish-fashion-moments-of-2026",
-      "mentions": [],
-      "pubDate": "2026-12-25T07:00:00+00:00"
-    },
-    {
-      "id": "17aa85cbb4b5",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "24 Of The Best Christmas Movies To Get You Into The Festive Spirit",
-      "excerpt": "Searching for the best Christmas movies to watch? Here, Vogue shares its list of the very best Christmas movies of all time. From Love Actually to Miracle On 34th Street, there’s a festive film for…",
-      "image": "https://media.vogue.co.uk/photos/618bc9b8e2001ec1d0b8e6f5/master/pass/P4KKF5.jpg",
-      "link": "https://www.vogue.co.uk/gallery/best-christmas-films",
-      "mentions": [],
-      "pubDate": "2026-12-25T07:00:00+00:00"
-    },
-    {
       "id": "7dfaff788a90",
       "editorial": "moda",
       "scope": "internacional",
@@ -1246,32 +1654,6 @@
       "pubDate": "2026-12-25T06:30:00+00:00"
     },
     {
-      "id": "9907d871bdd0",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "My Friend Asked Me to Update Her 2027 Wardrobe on a Budget—9 Chic Zara, COS and H&M Pieces I Chose",
-      "excerpt": "Florrie embarked on her fashion journey while studying French and History at university. Whilst studying in Aix-en-Provence, she began to write her dissertation on the history of fashion and the…",
-      "image": "https://cdn.mos.cms.futurecdn.net/UoAS9QchZa4uPrGyPqGexE-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/shopping/hm-zara-cos-budget-buys-2027",
-      "mentions": [
-        "Zara"
-      ],
-      "pubDate": "2026-12-25T06:15:00+00:00"
-    },
-    {
-      "id": "d5bfe3da2f72",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "31 Nostalgic Photos Of The Royal Family At Christmas",
-      "excerpt": "From Princess Diana’s red coat and veil look from 1993, to World War II-era snapshots, take a look at these throwback photos of the royals at Christmas.",
-      "image": "https://media.vogue.co.uk/photos/6af2f47e5f3d595b44bdd54b/master/pass/GettyImages-1190827263.jpg",
-      "link": "https://www.vogue.co.uk/gallery/photos-of-the-royal-family-at-christmas",
-      "mentions": [],
-      "pubDate": "2026-12-25T06:00:00+00:00"
-    },
-    {
       "id": "3a9e00e4e5f4",
       "editorial": "moda",
       "scope": "internacional",
@@ -1296,18 +1678,6 @@
       "pubDate": "2026-12-25T06:00:00+00:00"
     },
     {
-      "id": "8ff15c235630",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue Paris",
-      "title": "Ongles carrés : exit les ongles en amande, cette forme de manucure sera la plus demandée en 2027",
-      "excerpt": "Boudée depuis les années 2010, cette forme d'ongle séduit de nouveau les férues de beauté.",
-      "image": "https://media.vogue.fr/photos/695ee27612db973b9a6fa720/master/pass/BtS%20%E2%80%98Nail%20Look%E2%80%99%204%20gorgeous%20@lirisaw%20@ysl%20@the_gelbottle_inc%20Hair%20@rio_hair%20MUA%20@annesophiecosta%20.jpg",
-      "link": "https://www.vogue.fr/article/ongles-carres-tendance-manucure-2026",
-      "mentions": [],
-      "pubDate": "2026-12-25T06:00:00+00:00"
-    },
-    {
       "id": "69d39ffacbf5",
       "editorial": "lifestyle",
       "scope": "internacional",
@@ -1318,30 +1688,6 @@
       "link": "https://www.wallpaper.com/design-interiors/madeline-covens-emerging-designer-profile",
       "mentions": [],
       "pubDate": "2026-12-25T06:00:00+00:00"
-    },
-    {
-      "id": "45e65625d5f3",
-      "editorial": "em-pauta",
-      "scope": "internacional",
-      "source": "Vogue Paris",
-      "title": "Retour à Poudlard : que nous réserve la nouvelle série Harry Potter ?",
-      "excerpt": "Les fans trépignent d’impatience depuis cette annonce de la Warner Bros : la saga Harry Potter fait son retour sous la forme d’une série, disponible dès ce 25 décembre.",
-      "image": "https://media.vogue.fr/photos/6b2d25b09a2102efecd6f5fd/master/pass/Harry_Potter_-_HBO_Max%20(1).jpg",
-      "link": "https://www.vogue.fr/article/harry-potter-serie-reboot-hbo",
-      "mentions": [],
-      "pubDate": "2026-12-25T05:30:00+00:00"
-    },
-    {
-      "id": "e73dd04e8cb5",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Vogue Paris",
-      "title": "Les 16 duos d’acteurs les plus mémorables du cinéma",
-      "excerpt": "De Kate Winslet et Leonardo DiCaprio à Emma Stone et Ryan Gosling, Vogue passe en revue les duos d’acteurs les plus populaires du grand écran de ces dernières années.",
-      "image": "https://media.vogue.fr/photos/5c5866623b3b2925f0fabc76/master/pass/EmmaStoneRyanGosling-TheGangsterSquad-vogueint-23jan19-RexFeatures.jpg",
-      "link": "https://www.vogue.fr/culture/article/emma-stone-and-ryan-gosling-jennifer-lawrence-and-bradley-cooper-les-16-duos-dacteurs-les-plus-memorables-du-cinema",
-      "mentions": [],
-      "pubDate": "2026-12-25T05:30:00+00:00"
     },
     {
       "id": "9a714c023429",
@@ -1378,6 +1724,18 @@
       "link": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
       "mentions": [],
       "pubDate": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "0de40c1642e6",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Horóscopo do dia: a previsão para os signos de hoje, sexta (25/12/2026)",
+      "excerpt": "Confira o que os astros reservaram para a sexta",
+      "image": "https://s2-glamour.glbimg.com/Bq8U1rMUCmFLjFBzWW8HklV5SEg=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2025/L/O/J2u0CFRniaD8SMSKA1FA/adrian-newell-fpxavifcoei-unsplash-1-.jpg",
+      "link": "https://glamour.globo.com/bem-estar/horoscopo/horoscopo-do-dia/noticia/2026/12/horoscopo-do-dia-a-previsao-para-os-signos-de-hoje-sexta-25-12-2026.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-25T03:01:00+00:00"
     },
     {
       "id": "0574e8b97252",
@@ -1466,18 +1824,6 @@
       "pubDate": "2026-12-24T17:36:53+00:00"
     },
     {
-      "id": "d24a70c9d6f3",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "Gizzi Erskine’s Winter Solstice Wedding Was A “Witchy” Mixture Of Goth And Christmas",
-      "excerpt": "The Scottish chef and TV personality’s London wedding to her post-punk band frontman husband was “part wedding, part rock concert.”",
-      "image": "https://media.vogue.co.uk/photos/6b2c9b4ab17fa07d03737b53/master/pass/r_coupleshots_7N7A2839.jpg",
-      "link": "https://www.vogue.co.uk/gallery/gizzi-erskine-matt-turner-wedding",
-      "mentions": [],
-      "pubDate": "2026-12-24T17:26:08+00:00"
-    },
-    {
       "id": "66b02aa6647e",
       "editorial": "cultura",
       "scope": "internacional",
@@ -1562,6 +1908,30 @@
       "pubDate": "2026-12-24T15:00:00+00:00"
     },
     {
+      "id": "0abbef19a91c",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "Adriane Galisteu mostra área externa de sua casa de veraneio",
+      "excerpt": "Apresentadora tem imóvel com piscina na cidade de Porto Feliz, no interior de São Paulo",
+      "image": "https://s2-casavogue.glbimg.com/KBq-BRlOEPiKy_7ZBtXTHQhrpIo=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/O/d/PbHV4wRrOIYVZhr7Nnrg/galisteu.jpg",
+      "link": "https://casavogue.globo.com/interiores/casas-de-famosos/noticia/2026/12/adriane-galisteu-mostra-area-externa-com-piscina-de-sua-casa-de-veraneio.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-24T14:21:38+00:00"
+    },
+    {
+      "id": "c302a7793b77",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "GQ Brasil",
+      "title": "Chester, peru e tender: qual a diferença entre eles? E qual é o mais saudável?",
+      "excerpt": "O que distingue os campeões da mesa de Natal",
+      "image": "https://s2-gq.glbimg.com/zAPCCRQINgn_weCsBUIDebiNbj8=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2023/g/N/lE8s29Q8OBU2kDYgEbbw/chester-peru-tender-gq.jpg",
+      "link": "https://gq.globo.com/lifestyle/gastronomia/noticia/2026/12/chester-peru-e-tender-qual-a-diferenca-entre-eles-e-qual-e-o-mais-saudavel.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-24T14:01:00+00:00"
+    },
+    {
       "id": "9137f46dfea6",
       "editorial": "cultura",
       "scope": "internacional",
@@ -1574,16 +1944,16 @@
       "pubDate": "2026-12-24T14:00:31+00:00"
     },
     {
-      "id": "6259983a0e1f",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "HBO’s New ‘Harry Potter’ Series Is Giving Us an Excuse to Revisit Our Potterhead Era (Stylishly, of Course)",
-      "excerpt": "Ahead of the Christmas Day premiere, we’re embracing our childhood nostalgia with fashion collaborations that speak to our adult tastes.",
-      "image": null,
-      "link": "https://wwd.com/shop/shop-fashion/harry-potter-tv-show-fashion-accessories-merchandise-online-1239511815/",
+      "id": "7dde385888c1",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "O que não dizer à mesa nas festas de fim de ano: 6 dicas de especialistas em recepção",
+      "excerpt": "Comentários sobre peso, status de relacionamento e sondagens sobre emprego são assuntos que costumam ser inconvenientes",
+      "image": "https://s2-casavogue.glbimg.com/gkIz_gs5zlZufIPYQNp1aBA0qIU=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/x/0/zwUsvbSaOqfn0wdKGogw/pexels-rdne-6517971.jpg",
+      "link": "https://casavogue.globo.com/smart/noticia/2026/12/o-que-nao-dizer-a-mesa-nas-festas-de-fim-de-ano-6-dicas-de-especialistas-em-recepcao.ghtml",
       "mentions": [],
-      "pubDate": "2026-12-24T14:00:00+00:00"
+      "pubDate": "2026-12-24T13:45:12+00:00"
     },
     {
       "id": "1ed92243ebe0",
@@ -1670,6 +2040,30 @@
       "pubDate": "2026-12-24T12:41:01+00:00"
     },
     {
+      "id": "8a235f350497",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Ashley Park fala sobre amizade com Lily Collins, triângulo amoroso e sucesso de 'Emily em Paris': 'Sinto muito orgulho'",
+      "excerpt": "À Glamour, a atriz dá detalhes do que o público pode esperar da temporada final da série e como interpretar Mindy mudou sua perspectiva de carreira",
+      "image": "https://s2-glamour.glbimg.com/PArU5aPnszE47sljbRkpMj01h5E=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2026/u/b/4J5vXkTSS4fZpO1NBfCA/emily-em-paris.jpg",
+      "link": "https://glamour.globo.com/entretenimento/filmes-e-series/noticia/2026/12/ashley-park-fala-sobre-amizade-com-lily-collins-triangulo-amoroso-e-sucesso-de-emily-em-paris-sinto-muito-orgulho.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-24T12:37:06+00:00"
+    },
+    {
+      "id": "9daaad580026",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Glamour Brasil",
+      "title": "Unhas de Ano Novo: Inspirações de nail arts para receber 2027 em grande estilo",
+      "excerpt": "Aposte em texturas, acabamentos e aplicações para adicionar um toque moderno à sua manicure do Réveillon",
+      "image": "https://s2-glamour.glbimg.com/If_fKk6HK_uVMGwLvtY6eN9tT7U=/i.s3.glbimg.com/v1/AUTH_ba3db981e6d14e54bb84be31c923b00c/internal_photos/bs/2026/2/G/J6DdcTQvGBmB7npvhMoQ/snapinsta.to-591049543-18542634829035043-5172288615914266947-n-1-.jpg",
+      "link": "https://glamour.globo.com/beleza/unhas/noticia/2026/12/unhas-de-reveillon-inspiracoes-de-nail-arts-clarinhas-para-a-virada-do-ano.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-24T12:35:39+00:00"
+    },
+    {
       "id": "f2dea7338229",
       "editorial": "beleza",
       "scope": "internacional",
@@ -1694,18 +2088,6 @@
       "pubDate": "2026-12-24T12:00:40+00:00"
     },
     {
-      "id": "def962799611",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Vogue UK",
-      "title": "The Story Behind Lily Collins’s Showstopping Final Look On ‘Emily In Paris’",
-      "excerpt": "Supremely romantic, avant-garde, but also surprisingly toned-down for an expat known for her retina-searing, mind-boggling ensembles – costume designer Marylin Fitoussi breaks down Emily Cooper’s…",
-      "image": "https://media.vogue.co.uk/photos/6b24148ca8c2378948e55fab/master/pass/Screenshot%202026-12-17%20at%2016.19.35.png",
-      "link": "https://www.vogue.co.uk/article/emily-in-paris-final-look",
-      "mentions": [],
-      "pubDate": "2026-12-24T12:00:00+00:00"
-    },
-    {
       "id": "73d4792e4ac6",
       "editorial": "beleza",
       "scope": "nacional",
@@ -1718,16 +2100,16 @@
       "pubDate": "2026-12-24T11:07:05+00:00"
     },
     {
-      "id": "66e4f8b0a289",
-      "editorial": "moda",
+      "id": "f20415a109fd",
+      "editorial": "lifestyle",
       "scope": "nacional",
-      "source": "Elle Brasil",
-      "title": "O street style comprova: o short de algodão é a saída para um look fresquinho",
-      "excerpt": "O short de algodão aparece em produções que vão do casual ao sofisticado, provando que a peça pode acompanhar diferentes momentos do verão.",
-      "image": "https://images.elle.com.br/2026/12/short-de-algodao-no-look-fresco-620x840.jpg",
-      "link": "https://elle.com.br/moda/short-de-algodao-no-look-fresquinho",
+      "source": "GQ Brasil",
+      "title": "Como incluir mais proteína nas ceias de Natal e Ano Novo",
+      "excerpt": "Nutricionistas explicam quais alimentos priorizar nas festas de fim de ano e como montar um prato equilibrado sem abrir mão das receitas tradicionais",
+      "image": "https://s2-gq.glbimg.com/HPKT5rhTDj7CbmehR4V_nxi-sJs=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2023/U/b/EduNDzRlmsZ8JUobT2kQ/captura-de-tela-2023-12-21-as-16.29.27.png",
+      "link": "https://gq.globo.com/bem-estar/saude/noticia/2026/12/como-incluir-mais-proteina-nas-ceias-de-natal-e-ano-novo.ghtml",
       "mentions": [],
-      "pubDate": "2026-12-24T10:28:36+00:00"
+      "pubDate": "2026-12-24T11:00:00+00:00"
     },
     {
       "id": "43ec0f5aa54c",
@@ -1766,18 +2148,6 @@
       "pubDate": "2026-12-24T08:00:00+00:00"
     },
     {
-      "id": "d55b9fc8a2a3",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Wallpaper*",
-      "title": "How designer Shaha Raphael's foraging instinct informs everything from delicate cutlery to large-scale stone installations",
-      "excerpt": "One of our emerging designers to watch in 2027, Beirut-based designer Shaha Raphael has already garnered international attention for a body of work that spans disciplines, materials and scales",
-      "image": "https://cdn.mos.cms.futurecdn.net/baYiVbZrmsU69k8TQwkmtc-1920-80.jpg",
-      "link": "https://www.wallpaper.com/design-interiors/shaha-raphael-emerging-designer-profile",
-      "mentions": [],
-      "pubDate": "2026-12-24T06:00:00+00:00"
-    },
-    {
       "id": "6630f97a8086",
       "editorial": "lifestyle",
       "scope": "internacional",
@@ -1788,18 +2158,6 @@
       "link": "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
       "mentions": [],
       "pubDate": "2026-12-24T06:00:00+00:00"
-    },
-    {
-      "id": "77bcf5f4b572",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Wallpaper*",
-      "title": "A Frank Lloyd Wright philosophy inspired this Toronto house",
-      "excerpt": "Tianna Williams is Wallpaper’s staff writer. When she isn’t writing extensively across varying content pillars, ranging from design and architecture to travel and art, she also helps put together the…",
-      "image": "https://cdn.mos.cms.futurecdn.net/GwHsXFR9YJ4yKsgM9xEHbC-1920-80.jpg",
-      "link": "https://www.wallpaper.com/architecture/residential/grove-residence-toronto-house-batay-csorba-architects",
-      "mentions": [],
-      "pubDate": "2026-12-24T05:00:00+00:00"
     },
     {
       "id": "8b3618a6e731",
@@ -1838,18 +2196,6 @@
       "pubDate": "2026-12-24T00:01:00+00:00"
     },
     {
-      "id": "7086bd23ec70",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Elle Brasil",
-      "title": "Mar à mesa: os sabores que são a cara do verão em Trancoso",
-      "excerpt": "Dos pescados frescos aos drinks preparados com ingredientes tropicais, descubra como aproveitar a gastronomia do litoral baiano ao estilo ELLE.",
-      "image": "https://images.elle.com.br/2026/12/Abre2-620x840.jpg",
-      "link": "https://elle.com.br/lifestyle/mar-a-mesa-verao-em-trancoso",
-      "mentions": [],
-      "pubDate": "2026-12-23T21:49:00+00:00"
-    },
-    {
       "id": "3512c4a636bb",
       "editorial": "beleza",
       "scope": "nacional",
@@ -1884,18 +2230,6 @@
       "link": "https://harpersbazaar.uol.com.br/bazaar-kids/beto-carrero-world-historia-atracoes-e-novidades-em-penha-santa-catarina/",
       "mentions": [],
       "pubDate": "2026-12-23T19:30:22+00:00"
-    },
-    {
-      "id": "d9ffe4744abc",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Harper's Bazaar Brasil",
-      "title": "Conheça as Árvores de Natal que parecem ter saído de um conto",
-      "excerpt": "Às vésperas do Natal, trazemos as árvores mais lindas da temporada. Mas nem toda árvore de Natal é feita apenas de galhos e enfeites: há uma que nasce de redes de dormir, outra que ilumina uma…",
-      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/12/natal-ceara-1-768x1236.jpg",
-      "link": "https://harpersbazaar.uol.com.br/bazaar-kids/conheca-as-arvores-de-natal-que-parecem-ter-saido-de-um-conto/",
-      "mentions": [],
-      "pubDate": "2026-12-23T19:16:37+00:00"
     },
     {
       "id": "8a17a5c7ba31",
@@ -2092,6 +2426,18 @@
       "pubDate": "2026-12-23T15:00:00+00:00"
     },
     {
+      "id": "1c7f63472c06",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "GQ Brasil",
+      "title": "7 hábitos recomendados por uma especialista para melhorar sua vida social, segundo a psicologia",
+      "excerpt": "A pesquisadora por trás de estudos pioneiros sobre conexão social e saúde recomenda deixar a automação de lado em favor dos encontros presenciais e procurar as pessoas antes mesmo de sentir vontade…",
+      "image": "https://s2-gq.glbimg.com/adIkFGXD8KJCof3bfWgEPrsFNvk=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2024/O/o/R8GSTeTKCgsJLIU3NH9w/uniao-estavel-amigos-gq.jpg",
+      "link": "https://gq.globo.com/bem-estar/noticia/2026/12/7-habitos-recomendados-por-uma-especialista-para-melhorar-sua-vida-social-segundo-a-psicologia.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-23T14:03:32+00:00"
+    },
+    {
       "id": "70a4338d4705",
       "editorial": "moda",
       "scope": "internacional",
@@ -2116,6 +2462,18 @@
       "link": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026",
       "mentions": [],
       "pubDate": "2026-12-23T13:45:00+00:00"
+    },
+    {
+      "id": "ef781cddab0d",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "GQ Brasil",
+      "title": "Os melhores filmes de Natal de todos os tempos, segundo a crítica",
+      "excerpt": "Entre clássicos do Papai Noel e dramas que usam o feriado como plano de fundo de suas histórias, conheça os filmes de Natal que conquistaram a crítica especializada",
+      "image": "https://s2-gq.glbimg.com/EjMV24whK8-QzYYBREoRGDHq7Ao=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/A/y/tq5bLgSyKqhFXyl9C0Mw/download.jpeg",
+      "link": "https://gq.globo.com/artes-e-cultura/noticia/2026/12/os-melhores-filmes-de-natal-de-todos-os-tempos-segundo-a-critica.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-23T13:39:57+00:00"
     },
     {
       "id": "aaaf2ea48d3f",
@@ -2176,6 +2534,18 @@
       "link": "https://stealthelook.com.br/vermelho-verde-ou-dourado-o-que-a-cor-do-seu-look-de-natal-diz-sobre-o-clima-da-ceia/",
       "mentions": [],
       "pubDate": "2026-12-22T20:00:00+00:00"
+    },
+    {
+      "id": "9c0ecb7f13e1",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "GQ Brasil",
+      "title": "Ingresso para ver \"A Última Ceia\", de Da Vinci, vai ficar 60% mais caro para turistas em 2027",
+      "excerpt": "A partir de 1º de janeiro de 2027, o ingresso paraa de € 15 para € 25 (de R$ 91 para R$ 151)",
+      "image": "https://s2-gq.glbimg.com/OwRiBuC9Zv8V4uVvBokYwS3P0_w=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/W/2/EPytsbTSAeiByymav1JQ/ultima-ceia-gq.webp",
+      "link": "https://gq.globo.com/artes-e-cultura/noticia/2026/12/ingresso-para-ver-a-ultima-ceia-de-da-vinci-vai-ficar-60percent-mais-caro-para-turistas-em-2027.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-22T17:31:49+00:00"
     },
     {
       "id": "d6b25f4ce1a9",
@@ -2300,16 +2670,16 @@
       "pubDate": "2026-12-22T13:15:00+00:00"
     },
     {
-      "id": "5b1dea8bcb0b",
-      "editorial": "beleza",
+      "id": "d3009c4b57b9",
+      "editorial": "cultura",
       "scope": "nacional",
-      "source": "Steal the Look",
-      "title": "8 penteados para as festas de fim de ano que são fáceis e sofisticados",
-      "excerpt": "Buscando ideias de penteados para as festas de fim de ano? Essas são algumas das nossas favoritas.",
-      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-13T230202.783.png",
-      "link": "https://stealthelook.com.br/8-penteados-para-as-festas-de-fim-de-ano-que-sao-faceis-e-sofisticados/",
+      "source": "GQ Brasil",
+      "title": "Som sob medida: quando tecnologia e sofisticação definem a experiência sonora",
+      "excerpt": "Com a linha Tour, a JBL combina engenharia acústica de alta performance, tecnologias de personalização e design contemporâneo, elevando a experiência do áudio premium",
+      "image": "https://s2-gq.glbimg.com/cSLlrHpFeNZTfsggM1XykB1f88s=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/Y/u/LmUuyERBG2WajdeLjI1w/capa.png",
+      "link": "https://gq.globo.com/marcas-parceiras/noticia/2026/12/som-sob-medida-quando-tecnologia-e-sofisticacao-definem-a-experiencia-sonora.ghtml",
       "mentions": [],
-      "pubDate": "2026-12-22T13:00:00+00:00"
+      "pubDate": "2026-12-22T13:00:22+00:00"
     },
     {
       "id": "beb8c4a9e13b",
@@ -2322,6 +2692,18 @@
       "link": "https://fashionista.com/2026/12/georgia-louise-longevity-wellness-skin-care-interview",
       "mentions": [],
       "pubDate": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "id": "2f57c8193ffa",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "GQ Brasil",
+      "title": "Treinos de até seis horas, banhos de gelo e jejum: os hábitos fitness dos famosos em 2026",
+      "excerpt": "Ano novo, vida nova? Inspire-se, ao seu modo e possibilidade, com os exercícios das celebridades e comece um novo ano com mais saúde.",
+      "image": "https://s2-gq.glbimg.com/WLH4e12OTzIQTLMcHcQ8-uIWRB8=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/y/X/pjmscVRem7I0OLY9INUw/montagem.jpg",
+      "link": "https://gq.globo.com/bem-estar/fitness/noticia/2026/12/treinos-de-ate-seis-horas-banhos-de-gelo-e-jejum-os-habitos-fitness-dos-famosos-em-2026.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-22T12:58:48+00:00"
     },
     {
       "id": "6770b2069f7c",
@@ -2422,6 +2804,18 @@
       "pubDate": "2026-12-21T17:37:34+00:00"
     },
     {
+      "id": "9957171ccc72",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "GQ Brasil",
+      "title": "Com 320 garrafas e avaliação de até R$ 21,5 milhões, coleção de uísques americanos mais valiosa da história vai a leilão",
+      "excerpt": "Batizada de William A. Richardson, a coleção será leiloada em 23 de janeiro de 2027",
+      "image": "https://s2-gq.glbimg.com/EEUOUY4NrGGI0GehwIctU0haED0=/i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/V/p/uuZPXARWGlgTvhpIN1Og/the-william-a-richardson-whiskey-collection-scaled.avif",
+      "link": "https://gq.globo.com/lifestyle/noticia/2026/12/com-320-garrafas-e-avaliacao-de-ate-r-215-milhoes-colecao-de-uisques-americanos-mais-valiosa-da-historia-vai-a-leilao.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-21T17:33:50+00:00"
+    },
+    {
       "id": "5fd4a6f98bb7",
       "editorial": "cultura",
       "scope": "internacional",
@@ -2458,18 +2852,6 @@
       "pubDate": "2026-12-21T14:59:02+00:00"
     },
     {
-      "id": "e56ec85a817e",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Cool Hunting",
-      "title": "Sant Roch Opens a Café Across From the Tuileries",
-      "excerpt": "The new café in Paris focuses on wellness and warmth with its sauna-inspired wood interior and functional drink offerings Sant Roch made its name on saunas and cold plunges. Now it has …",
-      "image": "https://coolhunting.com/wp-content/uploads/2026/12/DSF0473-768x614.jpg",
-      "link": "https://coolhunting.com/design/sant-roch-opens-a-cafe-across-from-the-tuileries/",
-      "mentions": [],
-      "pubDate": "2026-12-21T12:03:00+00:00"
-    },
-    {
       "id": "1d69c415075a",
       "editorial": "cultura",
       "scope": "nacional",
@@ -2492,18 +2874,6 @@
       "link": "https://i-d.co/article/bklava-passes-the-courvoisier/",
       "mentions": [],
       "pubDate": "2026-12-21T10:53:46+00:00"
-    },
-    {
-      "id": "b95feced8ea4",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Dezeen",
-      "title": "Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin apartment renovation",
-      "excerpt": "Local studio Batek Architekten has overhauled a \"gutted space\" in Berlin, creating a tactile, contemporary interior with touches that nod to historic apartments in the city. The post Batek…",
-      "image": "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_sq-1024x1024.jpg",
-      "link": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
-      "mentions": [],
-      "pubDate": "2026-12-20T06:00:00+00:00"
     }
   ]
 }
