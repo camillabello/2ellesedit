@@ -1,53 +1,29 @@
 {
-  "generatedAt": "2026-12-29T17:49:42.645912+00:00",
+  "generatedAt": "2026-12-29T23:19:54.032331+00:00",
   "articles": [
     {
-      "id": "8ede0c935e23",
+      "id": "2ff4ff041775",
       "editorial": "cultura",
       "scope": "nacional",
       "source": "Exame",
-      "title": "Sempre disponível, pouco respeitado: por que pedir desculpas pelos seus limites no trabalho sai caro",
-      "excerpt": "Pesquisa de Columbia e Stanford mostra que ceder demais pesa contra a imagem profissional tanto quanto impor demais",
+      "title": "O vinho de Andrea Bocelli: uma promessa ao pai e quase dois séculos de história na Toscana",
+      "excerpt": "Em um bate-papo exclusivo com a EXAME, o tenor italiano compartilha suas memórias de infância, a relação entre música e vinho e a história da vinícola familiar, que amplia sua presença no Brasil",
       "image": null,
-      "link": "https://exame.com/carreira/sempre-disponivel-pouco-respeitado-por-que-pedir-desculpas-pelos-seus-limites-no-trabalho-sai-caro/",
+      "link": "https://exame.com/casual/o-vinho-de-andrea-bocelli-uma-promessa-ao-pai-e-quase-dois-seculos-de-historia-na-toscana/",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:37.118970+00:00"
+      "pubDate": "2026-12-29T23:19:49.367668+00:00"
     },
     {
-      "id": "c747c3b36f8e",
+      "id": "c89e982a6823",
       "editorial": "cultura",
       "scope": "nacional",
       "source": "Exame",
-      "title": "O que não colar no chatbot da empresa: os dados que podem expor o seu negócio e a sua carreira",
-      "excerpt": "Dados pessoais, senhas e planos estratégicos exigem cuidado mesmo em ferramentas corporativas; veja como usar a IA sem expor informações",
+      "title": "Vale a pena fazer Administração? O que mudou no curso com a inteligência artificial",
+      "excerpt": "A IA assumiu a parte operacional da profissão. O que sobrou é justamente o trabalho que paga mais",
       "image": null,
-      "link": "https://exame.com/inteligencia-artificial/o-que-nao-colar-no-chatbot-da-empresa-os-dados-que-podem-expor-o-seu-negocio-e-a-sua-carreira/",
+      "link": "https://exame.com/carreira/vale-a-pena-fazer-administracao-o-que-mudou-no-curso-com-a-inteligencia-artificial/",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:37.118382+00:00"
-    },
-    {
-      "id": "a8bd47ad0d8b",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Exame",
-      "title": "Hashdex cria ETF que investe em ação da Strategy e paga dividendos mensais",
-      "excerpt": "STRH11 tem 85% de exposição aos papéis preferenciais STRC, da empresa norte-americana, e 15% ao CDI",
-      "image": null,
-      "link": "https://exame.com/future-of-money/hashdex-cria-etf-que-investe-em-acao-da-strategy-e-paga-dividendos-mensais/",
-      "mentions": [],
-      "pubDate": "2026-12-29T17:49:37.118240+00:00"
-    },
-    {
-      "id": "dbf1f173b147",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Exame",
-      "title": "Seis perguntas sobre carreira para fazer antes de escolher um curso de inteligência artificial",
-      "excerpt": "Do nível de conhecimento ao formato das aulas, o que avaliar para não investir tempo e dinheiro no programa errado",
-      "image": null,
-      "link": "https://exame.com/carreira/seis-perguntas-sobre-carreira-para-fazer-antes-de-escolher-um-curso-de-inteligencia-artificial/",
-      "mentions": [],
-      "pubDate": "2026-12-29T17:49:37.117392+00:00"
+      "pubDate": "2026-12-29T23:19:49.366589+00:00"
     },
     {
       "id": "f1b9f678cbb7",
@@ -59,7 +35,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/sallve-recebe-ikesaki-para-dia-de-cocriacao-e-treinamento",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.472937+00:00"
+      "pubDate": "2026-12-29T23:19:42.241345+00:00"
     },
     {
       "id": "f93ddaff12a6",
@@ -71,7 +47,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/protetor-solar-antioleosidade-por-dentro-da-formula",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.472786+00:00"
+      "pubDate": "2026-12-29T23:19:42.241195+00:00"
     },
     {
       "id": "283ce354bb7c",
@@ -83,7 +59,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/como-usar-o-protetor-solar-antioleosidade",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.472641+00:00"
+      "pubDate": "2026-12-29T23:19:42.241051+00:00"
     },
     {
       "id": "9e9202d28a54",
@@ -95,7 +71,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/protetor-solar-antioleosidade-conheca-5-beneficios-para-pele-oleosa",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.472572+00:00"
+      "pubDate": "2026-12-29T23:19:42.240983+00:00"
     },
     {
       "id": "69d7423c5925",
@@ -107,7 +83,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/vitamina-c-pura-x-derivadas-quais-as-diferencas",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.472427+00:00"
+      "pubDate": "2026-12-29T23:19:42.240839+00:00"
     },
     {
       "id": "a7ae6836c7ca",
@@ -119,7 +95,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-conheca-a-formula",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.472334+00:00"
+      "pubDate": "2026-12-29T23:19:42.240748+00:00"
     },
     {
       "id": "246f1129a0ec",
@@ -131,7 +107,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/6-motivos-para-voce-se-apaixonar-pelo-bastao-vitamina-c-pura",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.472206+00:00"
+      "pubDate": "2026-12-29T23:19:42.240622+00:00"
     },
     {
       "id": "db5832e5ea42",
@@ -143,7 +119,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-conheca-a-tecnologia-de-dupla-camada",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.472045+00:00"
+      "pubDate": "2026-12-29T23:19:42.240464+00:00"
     },
     {
       "id": "225607197097",
@@ -155,7 +131,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/bastao-vitamina-c-pura-como-usar-e-com-o-que-combinar",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.471876+00:00"
+      "pubDate": "2026-12-29T23:19:42.240299+00:00"
     },
     {
       "id": "967d2e85a897",
@@ -167,7 +143,7 @@
       "image": null,
       "link": "https://www.sallve.com.br/blogs/sallve/elastina-o-que-e-e-o-que-faz-na-nossa-pele",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:30.471782+00:00"
+      "pubDate": "2026-12-29T23:19:42.240204+00:00"
     },
     {
       "id": "fff7ebb6b710",
@@ -179,7 +155,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/beauty/article/71475/1/20-important-celebrity-beauty-looks-2026-ranked-doechii-zendaya-alysa-liu?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-20-most-important-celebrity-beauty-looks-of-2026-ranked",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.138403+00:00"
+      "pubDate": "2026-12-29T23:19:35.192963+00:00"
     },
     {
       "id": "a7eeb7f340c8",
@@ -191,7 +167,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/art-photography/article/71592/1/kaws-on-skate-culture-the-escapism-of-painting-and-his-new-absolut-collab?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=kaws-on-skate-culture-the-escapism-of-painting-and-his-new-absolut-collab",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.138329+00:00"
+      "pubDate": "2026-12-29T23:19:35.192888+00:00"
     },
     {
       "id": "22ab2fde1646",
@@ -203,7 +179,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=pigs-in-blankets-matieres-fecales-holiday-campaign-has-some-porky-guests",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.138061+00:00"
+      "pubDate": "2026-12-29T23:19:35.192624+00:00"
     },
     {
       "id": "dbf1fdfb1550",
@@ -215,7 +191,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/music/article/71572/1/inside-2026-apple-music-hall-charli-xcx-jorja-smith?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=exclusive-photos-of-charli-xcx-jorja-smith-and-more-at-apple-music-hall",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.137801+00:00"
+      "pubDate": "2026-12-29T23:19:35.192365+00:00"
     },
     {
       "id": "767554fccbc5",
@@ -227,7 +203,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.137706+00:00"
+      "pubDate": "2026-12-29T23:19:35.192270+00:00"
     },
     {
       "id": "56c9cc420a88",
@@ -239,7 +215,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/fashion/article/71560/1/revisiting-dazed-s-most-read-fashion-stories-of-2026-zendaya?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-10-most-read-fashion-stories-of-2026",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.137431+00:00"
+      "pubDate": "2026-12-29T23:19:35.191998+00:00"
     },
     {
       "id": "4b11a4b8214c",
@@ -251,7 +227,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/beauty/article/71584/1/ranking-looksmaxxing-hacks-by-how-ridiculous-they-are-clavicular?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=rating-looksmaxxing-hacks-by-how-ridiculous-they-are",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.137287+00:00"
+      "pubDate": "2026-12-29T23:19:35.191857+00:00"
     },
     {
       "id": "38fdd6fbe78d",
@@ -263,7 +239,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/art-photography/article/71582/1/serendipity-arts-festival-india-goa-science-museum-gaming-warfare-photography?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=serendipity-highlights-from-india-s-monumental-arts-festival",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.137184+00:00"
+      "pubDate": "2026-12-29T23:19:35.191755+00:00"
     },
     {
       "id": "91a3a88d289e",
@@ -275,7 +251,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.137088+00:00"
+      "pubDate": "2026-12-29T23:19:35.191657+00:00"
     },
     {
       "id": "5a938e89818a",
@@ -287,7 +263,7 @@
       "image": null,
       "link": "https://www.dazeddigital.com/life-culture/article/71548/1/roleplay-was-the-biggest-kink-of-2026-according-to-feeld-sex-dating-intimacy?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=roleplay-was-the-biggest-kink-of-2026-according-to-feeld",
       "mentions": [],
-      "pubDate": "2026-12-29T17:49:23.136830+00:00"
+      "pubDate": "2026-12-29T23:19:35.191405+00:00"
     },
     {
       "id": "1478b73d8fb9",
@@ -299,7 +275,7 @@
       "image": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/master/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg",
       "link": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
       "mentions": [],
-      "pubDate": "2026-12-29T17:47:22+00:00"
+      "pubDate": "2026-12-29T23:15:33+00:00"
     },
     {
       "id": "bba09b2e9da4",
@@ -313,7 +289,381 @@
       "mentions": [
         "Gucci"
       ],
-      "pubDate": "2026-12-29T17:47:22+00:00"
+      "pubDate": "2026-12-29T23:15:33+00:00"
+    },
+    {
+      "id": "79a597305140",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "The Complete Guide to K-Tip Hair Extensions, From Cost to Maintenance",
+      "excerpt": "The method offers discreet length and fullness, but a few key tricks will keep hair healthy.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/9aa55e5f-c158-4502-a46a-47bce041449b.jpeg",
+      "link": "https://www.elle.com/beauty/a74802870/best-k-tip-hair-extensions-explained/",
+      "mentions": [],
+      "pubDate": "2026-12-29T22:17:09+00:00"
+    },
+    {
+      "id": "b88e7fe84fd5",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Hypebeast",
+      "title": "SZA Takes “Low” to the Drag Strip Four Years After ‘SOS’",
+      "excerpt": "Summary SZA has released a video for “Low,” her 2022 track featuring Travis ScottDirector Gibson Hazard puts the singer behind the wheel of a sports car with an SOS license plate Four years after SZA…",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fsza-low-travis-scott-sos-video-00.jpg?w=800&cbr=1&q=90&fit=max",
+      "link": "https://hypebeast.com/2026/12/sza-low-travis-scott-sos-gibson-hazard-music-video",
+      "mentions": [],
+      "pubDate": "2026-12-29T22:12:51+00:00"
+    },
+    {
+      "id": "7a2490e17f2b",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "5 Unexpected Winter Trends That Will Make Cold-Weather Outfits Feel Fresh",
+      "excerpt": "Miniskirts, sheer heels, and playful accessories are getting a winter twist.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/156b990e-6163-416d-8a7c-97d155ea6244.jpg",
+      "link": "https://www.elle.com/fashion/shopping/a74807497/how-to-style-unexpected-winter-trends-2027/",
+      "mentions": [],
+      "pubDate": "2026-12-29T22:11:02+00:00"
+    },
+    {
+      "id": "83e8ba968118",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Retro One-Pieces, Sculptural Cutouts, and the Swim Trends Taking Over 2027",
+      "excerpt": "From retro one-pieces to sculptural cutouts, these are the styles making waves.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/1b6f0dd0-1cc2-4159-bab9-0f9de75cbf09.jpg",
+      "link": "https://www.elle.com/fashion/shopping/a74764331/2027-swimwear-style-trends/",
+      "mentions": [],
+      "pubDate": "2026-12-29T22:08:37+00:00"
+    },
+    {
+      "id": "98d749d400d3",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Highsnobiety",
+      "title": "It Took One Piece of Good Leather To Make This Elegant Vans Shoe",
+      "excerpt": "Vans & Billy's drops a Premium Authentic sneaker featuring a one-piece upper. Here's everything on the super-elegant release.",
+      "image": null,
+      "link": "https://www.highsnobiety.com/p/vans-authentic-one-piece/",
+      "mentions": [],
+      "pubDate": "2026-12-29T22:02:19+00:00"
+    },
+    {
+      "id": "f3f2fd9e99fe",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Highsnobiety",
+      "title": "Nike’s Wonderfully Wild Dunks Aren’t For Everyone",
+      "excerpt": "Nike drops \"Animal Print\" Dunk Low sneakers covered in various wild prints. Here's everything on the release.",
+      "image": null,
+      "link": "https://www.highsnobiety.com/p/nike-dunk-low-animal-print/",
+      "mentions": [],
+      "pubDate": "2026-12-29T22:00:13+00:00"
+    },
+    {
+      "id": "8f9ceee9a7d1",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Highsnobiety",
+      "title": "Nike’s Skate-able Black Forces Are Back (& Somehow Even Cleaner)",
+      "excerpt": "Nike SB ain't done with the Air Force 1 Low skate shoe yet. It's dropping a new all-black version at the top of 2027.",
+      "image": null,
+      "link": "https://www.highsnobiety.com/p/nike-sb-air-force-1-black/",
+      "mentions": [],
+      "pubDate": "2026-12-29T21:59:19+00:00"
+    },
+    {
+      "id": "6abe7f26376f",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Highsnobiety",
+      "title": "Nike’s Air Max Sneaker-Boot Looks Even Slicker on Grey Days",
+      "excerpt": "NIke's Air Max Goadome Low gets a \"Smoke Grey\" makeover, resulting in this extra sleek take on the ACG model.",
+      "image": null,
+      "link": "https://www.highsnobiety.com/p/nike-air-max-goadome-low-grey/",
+      "mentions": [],
+      "pubDate": "2026-12-29T21:57:54+00:00"
+    },
+    {
+      "id": "6f5563164f31",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Highsnobiety",
+      "title": "Nike's Luxe Leather Air Jordans Caught a Tokyo Drift",
+      "excerpt": "The Air Jordan 12 \"Motorsport\" sneaker arrives as clean black leather take inspired by Tokyo's late-night car scene.",
+      "image": null,
+      "link": "https://www.highsnobiety.com/p/jordan-12-motorsport/",
+      "mentions": [],
+      "pubDate": "2026-12-29T21:56:03+00:00"
+    },
+    {
+      "id": "ad4587ad173c",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "The Top Perfume Trends of Winter 2027 Go Beyond Sweet and Into the Woods",
+      "excerpt": "Get ready for scents that are sugary, spicy, and a little smoky.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/e468b0fb-8eef-4a08-9717-ae6125e527cd.png",
+      "link": "https://www.elle.com/beauty/a74746614/winter-2026-2027-perfume-trends/",
+      "mentions": [],
+      "pubDate": "2026-12-29T21:54:58+00:00"
+    },
+    {
+      "id": "e93d29b049b7",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Estas famosas já aderiram à cor Aqua Splash nas unhas e vão te inspirar",
+      "excerpt": "A eleita nova cor de 2027 já é queridinha das celebridades, que levaram a paleta à manicure, cada uma com o seu estilo.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/Famosas-com-unha-Aqua-Splah.png",
+      "link": "https://capricho.abril.com.br/beleza/estas-famosas-ja-aderiram-a-cor-aqua-splash-nas-unhas-e-vao-te-inspirar/",
+      "mentions": [],
+      "pubDate": "2026-12-29T21:19:45+00:00"
+    },
+    {
+      "id": "52f32585cd84",
+      "editorial": "em-pauta",
+      "scope": "internacional",
+      "source": "The Cut",
+      "title": "What Happened on The Wire’s Reunion Shoot?",
+      "excerpt": "A woman called the cops on four Black actors during the photo shoot in Harlem.",
+      "image": "https://pyxis.nymag.com/v1/imgs/074/fb5/6ce9f56fa405b7d0577fa38cf0f302d2eb-GettyImages-114616341.1x.rsocial.w1200.jpg",
+      "link": "http://www.thecut.com/article/what-happened-on-the-wire-reunion-shoot.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+      "mentions": [],
+      "pubDate": "2026-12-29T21:10:27+00:00"
+    },
+    {
+      "id": "593ee50f6cee",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Standalone Flagships in January",
+      "excerpt": "The streetwear brand will close its Miami store on Jan. 3 and its NYC door on Jan. 10.",
+      "image": null,
+      "link": "https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726/",
+      "mentions": [],
+      "pubDate": "2026-12-29T20:48:28+00:00"
+    },
+    {
+      "id": "d53830005139",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Harper's Bazaar Brasil",
+      "title": "5 tendências para casamentos em 2027",
+      "excerpt": "Dos vestidos de noiva com saias esculturais aos bolos de casamento de um único andar, Bazaar Noiva elege suas apostas para o próximo ano Um casamento sem flores na decoração, um bolo de um único…",
+      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/04/Elisa-Zarzur_Cha-Bar-5-scaled-768x960.jpeg",
+      "link": "https://harpersbazaar.uol.com.br/bazaar-noiva/5-tendencias-para-casamentos-em-2027/",
+      "mentions": [],
+      "pubDate": "2026-12-29T20:42:10+00:00"
+    },
+    {
+      "id": "b1e575d88be7",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "Rita Ora Gleams in Glossy Winter Ensemble at Dick Clark’s New Year’s Rockin’ Eve Press Conference",
+      "excerpt": "Ora appeared in a vibrant red Kulakovsky coat and sleek black boots.",
+      "image": null,
+      "link": "https://wwd.com/pop-culture/celebrity-news/rita-ora-glossy-winter-ensemble-times-square-nye-press-1239515408/",
+      "mentions": [],
+      "pubDate": "2026-12-29T20:35:03+00:00"
+    },
+    {
+      "id": "5efa3d961b4c",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "The 11 Best Activewear Brands of 2026",
+      "excerpt": "These sartorial winners have mastered the balance between performance and lifestyle. Here's what to snag from their online shelves.",
+      "image": null,
+      "link": "https://wwd.com/shop/shop-fashion/best-activewear-brands-to-shop-online-this-year-1238989501/",
+      "mentions": [],
+      "pubDate": "2026-12-29T20:27:31+00:00"
+    },
+    {
+      "id": "6d793e7fdab5",
+      "editorial": "moda",
+      "scope": "nacional",
+      "source": "Steal the Look",
+      "title": "Um GPS para 2027: o Mapa do Ano mostra o caminho do seu ano",
+      "excerpt": "Como a Numerologia indica a rota, os desvios e as melhores fases do seu 2027, e como usar esse guia no dia a dia",
+      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/12/gps-guia-mapa-ano-pessoal-personare-capa-1024x1024.png",
+      "link": "https://stealthelook.com.br/um-gps-para-2027-o-mapa-do-ano-mostra-o-caminho-do-seu-ano/",
+      "mentions": [],
+      "pubDate": "2026-12-29T20:00:00+00:00"
+    },
+    {
+      "id": "9462493deff3",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Veja como e onde comprar a coleção de Volta às Aulas da CAPRICHO para 2027",
+      "excerpt": "Da agenda de sapinhos à mochila xadrez de pelúcia, veja os preços e os links de compra da nova coleção de material escolar da CH.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/08/thumb-credeal1.png",
+      "link": "https://capricho.abril.com.br/comportamento/veja-como-e-onde-comprar-a-colecao-de-volta-as-aulas-da-capricho-para-2027/",
+      "mentions": [],
+      "pubDate": "2026-12-29T19:44:14+00:00"
+    },
+    {
+      "id": "055c342920a6",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Harper's Bazaar US",
+      "title": "Kylie Jenner Is an ’80s Babe in Shoulder Pads and Chainmail for Timothée Chalamet’s 31st Birthday Celebration",
+      "excerpt": "And she accessorized with the tiniest Hermès Kelly",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/99b22d0f-59cf-4ae9-9624-ccd36eb18a10.jpg",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74810565/kylie-jenner-shoulder-pads-chainmail-top-timothee-chalamet-31st-birthday-party-photos/",
+      "mentions": [],
+      "pubDate": "2026-12-29T19:21:00+00:00"
+    },
+    {
+      "id": "611057d7ad91",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "How Mielle Organics Founder Monique Rodriguez Went From Nursing to Running a Million-Dollar Hair Care Business",
+      "excerpt": "She has also expanded into longevity and philanthropy.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/4eda1cf4-7b83-4609-bb7f-5e4b2a1c5d25.jpg",
+      "link": "https://www.elle.com/beauty/hair/a74806152/monique-rodriguez-mielle-organics-founder-interview/",
+      "mentions": [],
+      "pubDate": "2026-12-29T19:10:22+00:00"
+    },
+    {
+      "id": "f726e5454a54",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "One of Michael Jordan’s Most Important Sneakers Is Getting a Major Update With Snakeskin",
+      "excerpt": "Western-style stitching is also featured on the upcoming Heritage Reimagined style.",
+      "image": null,
+      "link": "https://wwd.com/footwear-news/sneaker-news/air-jordan-12-retro-heritage-reimagined-release-date-ja7878-001-1239515185/",
+      "mentions": [],
+      "pubDate": "2026-12-29T19:02:16+00:00"
+    },
+    {
+      "id": "4fe79921d734",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "Five London Hotels Worth a Visit When They Open in 2027",
+      "excerpt": "With jazz speakeasies, penthouse observatories and icy martinis on offer, there’s something for every type of visitor at these new hotels set to open in the first half of 2027.",
+      "image": null,
+      "link": "https://wwd.com/eye/lifestyle/five-london-hotels-definitely-worth-visit-when-open-2027-1239514450/",
+      "mentions": [],
+      "pubDate": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id": "272494e6c666",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Nylon",
+      "title": "Van Cleef & Arpels’ Butterflies High Jewelry Blooms at Lotusland",
+      "excerpt": "A trip out West to explore some of nature’s finest work, diamonds and all.",
+      "image": "https://imgix.bustle.com/uploads/image/2026/12/29/debc45df/26_ll_-_jewelry_room_-_018.jpg?w=1200&fit=max",
+      "link": "https://www.nylon.com/fashion/van-cleef-arpels-butterfly-collection-2026",
+      "mentions": [],
+      "pubDate": "2026-12-29T18:58:05+00:00"
+    },
+    {
+      "id": "3f48743f95b7",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Harper's Bazaar US",
+      "title": "Dior Addict Just Launched Lip Gloss and Fragrance for Vanilla Lovers",
+      "excerpt": "We spoke with Peter Philips, creative and image director of Christian Dior Makeup, for a full breakdown on the maison's new gourmand releases",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/d2b82bc7-2fab-4845-858c-28be145ca00d.gif",
+      "link": "https://www.harpersbazaar.com/beauty/makeup/a74803745/dior-addict-lip-maximizer-vanilla-glow-perfume-launch/",
+      "mentions": [
+        "Dior"
+      ],
+      "pubDate": "2026-12-29T18:53:59+00:00"
+    },
+    {
+      "id": "80101bcf43ae",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Highsnobiety",
+      "title": "State of the Art: Why Luxury Brands Couldn’t Stop Culturemogging This Year",
+      "excerpt": "From the Venice Biennale to the countless fashion-funded print magazines launched this year, 2026 was the year luxury labels used art to commodify taste.",
+      "image": null,
+      "link": "https://www.highsnobiety.com/p/2026-art-fashion-culturemog/",
+      "mentions": [],
+      "pubDate": "2026-12-29T18:28:27+00:00"
+    },
+    {
+      "id": "ee45c8f235e6",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Estes truques caseiros transformam seu ventilador em um ‘ar-condicionado’",
+      "excerpt": "Com garrafas PET, gelo e até caixas de isopor, tutoriais viralizam nas redes sociais prometendo aliviar o calor.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/ar-condicionado.jpg",
+      "link": "https://capricho.abril.com.br/comportamento/truques-caseiros-para-transformar-seu-ventilador-em-um-ar-condicionado/",
+      "mentions": [],
+      "pubDate": "2026-12-29T18:20:08+00:00"
+    },
+    {
+      "id": "8bc6084b78f8",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Harper's Bazaar Brasil",
+      "title": "London Calling: 8 experiências para redescobrir Londres",
+      "excerpt": "Do Reino Unido* Londres é uma daquelas cidades que conhecemos antes mesmo de pisar nela. Dos Beatles a Harry Styles, de Vivienne Westwood a Alexander McQueen, de Um Lugar Chamado Notting Hill a The…",
+      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/12/01a-regent-street-natal-768x512.jpg",
+      "link": "https://harpersbazaar.uol.com.br/bazaar-man/london-calling-8-experiencias-para-redescobrir-londres/",
+      "mentions": [],
+      "pubDate": "2026-12-29T18:17:03+00:00"
+    },
+    {
+      "id": "7916483f8ac2",
+      "editorial": "lifestyle",
+      "scope": "internacional",
+      "source": "Vogue Paris",
+      "title": "Les restaurants où célébrer le Nouvel An 2027",
+      "excerpt": "Le Poisson Volant, Lapérouse, Casa Pregonda… Les adresses les plus courues de la capitale s'affaire en cuisine pour concocter un menu hors-pairs à déguster en ce dernier dîner de l'année.",
+      "image": "https://media.vogue.fr/photos/689322250ef2bd7d5ee5c977/master/pass/250313_VOGUEFRANCE_ANOK_CBF01_SHOT_07_031_R4_C%20(1).jpg",
+      "link": "https://www.vogue.fr/article/nouvel-an-2027-restaurants-diner",
+      "mentions": [],
+      "pubDate": "2026-12-29T18:01:29+00:00"
+    },
+    {
+      "id": "d89b68db1ffd",
+      "editorial": "cultura",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Livros que vão virar filmes e séries em 2027 para você ler desde já",
+      "excerpt": "Dos romances que conquistaram o BookTok ao retorno de Nárnia, confira as histórias que estão a caminho dos cinemas e do streaming.",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/06/beach-read.jpeg",
+      "link": "https://capricho.abril.com.br/entretenimento/livros-que-vao-virar-filmes-e-series-em-2027-para-voce-ler-desde-ja/",
+      "mentions": [],
+      "pubDate": "2026-12-29T18:00:58+00:00"
+    },
+    {
+      "id": "5d171cb316f8",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "WWD",
+      "title": "James Harden’s Adidas Sneaker Gets a Pan-African Makeup Through a Paris Creative Studio Collab",
+      "excerpt": "Jah Jah is collaborating with Adidas for the third time in less than a year.",
+      "image": null,
+      "link": "https://wwd.com/footwear-news/sneaker-news/jah-jah-adidas-harden-vol-11-release-date-lb9018-1239514896/",
+      "mentions": [],
+      "pubDate": "2026-12-29T17:57:04+00:00"
+    },
+    {
+      "id": "c7d29e81a537",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "The 11 Best Books for Planning a Wedding, According to an Expert",
+      "excerpt": "“Planning with purpose leads to more joy and less overwhelm.”",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/download-15-685aeb367b098.png",
+      "link": "https://www.elle.com/fashion/shopping/g65174877/best-wedding-planner-books/",
+      "mentions": [],
+      "pubDate": "2026-12-29T17:50:08+00:00"
     },
     {
       "id": "37f4293abdd8",
@@ -328,18 +678,6 @@
       "pubDate": "2026-12-29T17:38:37+00:00"
     },
     {
-      "id": "af6893e0fd7b",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "First Look: Michael Jordan’s Most Popular Air Jordan Is Getting a New 2000s-Inspired Style Soon",
-      "excerpt": "The Air Jordan 4 Retro OG Musik will be released at retail in January.",
-      "image": null,
-      "link": "https://wwd.com/footwear-news/sneaker-news/air-jordan-4-retro-og-musik-ja8136-200-1239514794/",
-      "mentions": [],
-      "pubDate": "2026-12-29T17:05:06+00:00"
-    },
-    {
       "id": "e4e5eaeee6a1",
       "editorial": "cultura",
       "scope": "internacional",
@@ -350,6 +688,18 @@
       "link": "https://www.harpersbazaar.com/culture/art-books-music/a74731320/pop-girls-movies-2026-soundtracks-scores/",
       "mentions": [],
       "pubDate": "2026-12-29T17:01:35+00:00"
+    },
+    {
+      "id": "cbc49a58fa3f",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "The Cut",
+      "title": "A Very Detailed Astrological Preview of 2027",
+      "excerpt": "The transits, eclipses, and retrogrades that will define the year — and who you’ll become by the end of it.",
+      "image": "https://pyxis.nymag.com/v1/imgs/a77/40b/347f64004e54c20ce154b9920c13dd9e11-2027-astrology.1x.rsocial.w1200.jpg",
+      "link": "http://www.thecut.com/article/astrology-preview-2027-what-to-expect-predictions.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
+      "mentions": [],
+      "pubDate": "2026-12-29T17:00:20+00:00"
     },
     {
       "id": "80c89e1805ba",
@@ -364,16 +714,16 @@
       "pubDate": "2026-12-29T17:00:05+00:00"
     },
     {
-      "id": "9b2f6cfe1169",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "Homem transforma caminhão de mudanças em casa de 19 m²",
-      "excerpt": "Adaptação levou 18 meses e custou R$ 488 mil",
-      "image": "https://s2-casavogue.glbimg.com/n7dBVJuNi8FLJgjD03iHb74zX10=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/z/N/VPF7VtSuePw6n4NZrYsg/homem-transforma-caminhao-de-mudancas-em-casa-de-19-m2-2-.jpg",
-      "link": "https://casavogue.globo.com/smart/noticia/2026/12/homem-transforma-caminhao-de-mudancas-em-casa-de-19-m.ghtml",
+      "id": "337ff104586b",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "The Cut",
+      "title": "Gigi Hadid and Bradley Cooper Announce a New Partnership",
+      "excerpt": "True love is a brand collaboration.",
+      "image": "https://pyxis.nymag.com/v1/imgs/686/bc2/0b45c3531e562010d39733133f2a4893c0-bradley-cooper-gigi-hadid.1x.rsocial.w1200.jpg",
+      "link": "http://www.thecut.com/article/gigi-hadid-and-bradley-cooper-announce-a-new-partnership.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "mentions": [],
-      "pubDate": "2026-12-29T16:55:33+00:00"
+      "pubDate": "2026-12-29T16:58:43+00:00"
     },
     {
       "id": "ed6abaea55a7",
@@ -398,18 +748,6 @@
       "link": "https://www.elle.com/culture/celebrities/a74811237/katy-perry-justin-trudeau-christmas-holiday-instagram-photos-2026/",
       "mentions": [],
       "pubDate": "2026-12-29T16:32:22+00:00"
-    },
-    {
-      "id": "11f6249c1d62",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "How Meghan Markle’s Return to the United Kingdom Sparked a Style Update",
-      "excerpt": "The As Ever founder and her husband Prince Harry returned to the U. K. in August.",
-      "image": null,
-      "link": "https://wwd.com/pop-culture/celebrity-news/meghan-markle-united-kingdom-return-style-1239514580/",
-      "mentions": [],
-      "pubDate": "2026-12-29T16:29:17+00:00"
     },
     {
       "id": "c394475e2b2b",
@@ -484,18 +822,6 @@
       "pubDate": "2026-12-29T16:00:51+00:00"
     },
     {
-      "id": "fd6804932fbc",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "How AI Can Help Fashion Connect with Cotton-Seeking Consumers",
-      "excerpt": "In the apparel industry, makers are using AI and predictive analytics to understand consumer preferences for cotton-rich activewear and athleisure.",
-      "image": null,
-      "link": "https://wwd.com/sourcing-journal/lifestyle-monitor/how-ai-can-help-fashion-connect-with-consumers-cotton-rich-activewear-1239497936/",
-      "mentions": [],
-      "pubDate": "2026-12-29T16:00:00+00:00"
-    },
-    {
       "id": "91d2a1d02c0a",
       "editorial": "moda",
       "scope": "internacional",
@@ -506,18 +832,6 @@
       "link": "https://hypebeast.com/2026/12/bape-mastermind-japan-eyewear-collection-teaser",
       "mentions": [],
       "pubDate": "2026-12-29T15:47:30+00:00"
-    },
-    {
-      "id": "93ebfa47ff83",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "Undefeated Has a Second Air Jordan 5 Coming in ‘Chocolate’ Brown for 2027",
-      "excerpt": "An early pair has surfaced through comprehensive imagery.",
-      "image": null,
-      "link": "https://wwd.com/footwear-news/sneaker-news/undefeated-air-jordan-5-chocolate-release-date-jf3394-200-1239514667/",
-      "mentions": [],
-      "pubDate": "2026-12-29T15:46:33+00:00"
     },
     {
       "id": "8073247d108d",
@@ -542,18 +856,6 @@
       "link": "https://elle.com.br/beleza/guarda-roupa-olfativo-como-usar-a-perfumaria-para-expressar-seu-estilo",
       "mentions": [],
       "pubDate": "2026-12-29T15:19:03+00:00"
-    },
-    {
-      "id": "6c57bf151d59",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "Santuário de cães resgatados acolhe animais com sofás, camas e casinhas individuais",
-      "excerpt": "Abrigo nos Estados Unidos foi idealizado para oferecer o conforto de um lar",
-      "image": "https://s2-casavogue.glbimg.com/ziIYZgZW22CoxtDZzEeOxn_KH20=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/B/S/yicGPaRiyfpAvsklB1VA/santuario-de-caes-resgatados-acolhe-animais-com-sofas-camas-e-casinhas-individuais-1-.jpg",
-      "link": "https://casavogue.globo.com/smart/noticia/2026/12/santuario-de-caes-resgatados-acolhe-animais-com-sofas-camas-e-casinhas-individuais.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-29T15:11:49+00:00"
     },
     {
       "id": "55d948441c17",
@@ -604,18 +906,6 @@
       "pubDate": "2026-12-29T15:00:00+00:00"
     },
     {
-      "id": "15beb7124e6e",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "Forget Designer Fashion. The World Cup Shirt Was 2026’s Biggest Trend",
-      "excerpt": "The popularity of FIFA merch underscored how sports influenced fashion throughout the year.",
-      "image": null,
-      "link": "https://wwd.com/sourcing-journal/sj-denim/trendalytics-world-cup-shirt-biggest-trend-2026-1239514057/",
-      "mentions": [],
-      "pubDate": "2026-12-29T15:00:00+00:00"
-    },
-    {
       "id": "22a0fc696e42",
       "editorial": "moda",
       "scope": "internacional",
@@ -650,18 +940,6 @@
       "link": "https://www.refinery29.com/en-us/reader-favorite-gifts-splurges?utm_source=feed&utm_medium=rss",
       "mentions": [],
       "pubDate": "2026-12-29T14:47:21+00:00"
-    },
-    {
-      "id": "6bdf62de4010",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "WWD",
-      "title": "2026 Was the Year of the Running Shoe Collaboration — Here Were the 11 Best",
-      "excerpt": "The year's best includes chrome speed trainers, max-cushioned shoes that look toasted and more.",
-      "image": null,
-      "link": "https://wwd.com/footwear-news/sneaker-news/2026-best-running-shoe-collaborations-1239514007/",
-      "mentions": [],
-      "pubDate": "2026-12-29T14:42:04+00:00"
     },
     {
       "id": "bf83bd14f76d",
@@ -724,30 +1002,6 @@
       "pubDate": "2026-12-29T14:00:25+00:00"
     },
     {
-      "id": "a12fce84fe7f",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "The Best, Most Surprising, and Downright Bizarre Pop Culture Moments of 2026",
-      "excerpt": "What a year!",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/efe3a223-e9a1-47d1-98b5-f39ddb31f9e2.jpg",
-      "link": "https://www.elle.com/culture/celebrities/a74760468/best-pop-culture-moments-2026/",
-      "mentions": [],
-      "pubDate": "2026-12-29T14:00:00+00:00"
-    },
-    {
-      "id": "f5d718f1bc8c",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "10 Bourbon Perfumes That Bring Cozy, Boozy Glamour to Your Fragrance Wardrobe",
-      "excerpt": "From bourbon vanilla to whiskey accords, these scents are cozy with a boozy twist.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/3925fdf6-95e0-4be4-ab4f-7b206c01ff7d.jpg",
-      "link": "https://www.elle.com/beauty/makeup-skin-care/a74787363/best-bourbon-perfumes/",
-      "mentions": [],
-      "pubDate": "2026-12-29T14:00:00+00:00"
-    },
-    {
       "id": "ce076a896b18",
       "editorial": "cultura",
       "scope": "nacional",
@@ -782,18 +1036,6 @@
       "link": "https://www.vogue.com/article/kim-bekker-exits-isabel-marant",
       "mentions": [],
       "pubDate": "2026-12-29T13:48:44+00:00"
-    },
-    {
-      "id": "f74deb67fdc4",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "Casa de acumulador (com tudo dentro) é colocada à venda por R$ 2,2 milhões",
-      "excerpt": "Imóvel construído em 1965 tem três quartos, quintal e galpão; anúncio destaca potencial de reforma ou demolição",
-      "image": "https://s2-casavogue.glbimg.com/YfXN0CfB26BXlmew1RRpwHaT7_w=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/v/c/WHvr7bTfi62iwgz5BjVg/casa-de-acumulador-com-tudo-dentro-e-colocada-a-venda-por-r-2-2-milhoes-3-.jpeg",
-      "link": "https://casavogue.globo.com/casa-vogue-estate/noticia/2026/12/casa-de-acumulador-com-tudo-dentro-e-colocada-a-venda-por-r-22-milhoes.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-29T13:42:27+00:00"
     },
     {
       "id": "5f5275a816a7",
@@ -904,30 +1146,6 @@
       "pubDate": "2026-12-29T13:00:00+00:00"
     },
     {
-      "id": "3d92afd11d76",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "The AstroTwins’ Guide to Aquarius in 2027",
-      "excerpt": "This year will take you in a whole new direction.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/1ea579de-c18e-4420-8356-1a2037d50057.jpg",
-      "link": "https://www.elle.com/horoscopes/profile/a74753981/aquarius-horoscope-2027/",
-      "mentions": [],
-      "pubDate": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "id": "baa9d36168a1",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "Short Round Nail Designs That Prove Less Canvas Can Still Make a Statement",
-      "excerpt": "From micro-French tips to jelly tints, these designs make a smaller nail shape feel intentional.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/e6497295-8e0a-44c7-8de2-be6c5ba56471.jpeg",
-      "link": "https://www.elle.com/beauty/a74766545/short-round-nail-ideas/",
-      "mentions": [],
-      "pubDate": "2026-12-29T13:00:00+00:00"
-    },
-    {
       "id": "a76d050e6b1f",
       "editorial": "beleza",
       "scope": "internacional",
@@ -936,6 +1154,18 @@
       "excerpt": "Indie labels can't outspend the biggest players on TikTok Shop, so they're competing via community, consistency and a willingness to do the work themselves.",
       "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkwNDQ2/untitled.jpg?profile=rss&x=51&y=47",
       "link": "https://fashionista.com/2026/12/live-shopping-indie-beauty-brands-2",
+      "mentions": [],
+      "pubDate": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "b09d078c54a2",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "ArchDaily Brasil",
+      "title": "Hotel Palácio da Anunciada / Fragmentos",
+      "excerpt": "Na Rua das Portas de Santo Antão, no centro de Lisboa , um palácio do século XVIII e seu vizinho pombalino do século XIX, o Prédio Nobre, foram unificados e convertidos em um hotel cinco estrelas de…",
+      "image": null,
+      "link": "https://www.archdaily.com.br/pt/1191042/hotel-palacio-da-anunciada-fragmentos",
       "mentions": [],
       "pubDate": "2026-12-29T13:00:00+00:00"
     },
@@ -1008,6 +1238,18 @@
       "excerpt": "It's been an adventure.",
       "image": "https://cdn.mos.cms.futurecdn.net/tURSVHK5BkDEid69Vssoii-1920-80.jpg",
       "link": "https://www.whowhatwear.com/beauty/best-hair-products-for-fast-hair-growth",
+      "mentions": [],
+      "pubDate": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "id": "7796c873f814",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "ArchDaily Brasil",
+      "title": "Residência La Memoire / Studio PHH Architects",
+      "excerpt": "Repleta de história e situada em um terreno frágil, mas dramático, o sonho dos proprietários de zelar pela propriedade enquanto ampliavam e renovavam a casa rapidamente se tornou um desafio…",
+      "image": null,
+      "link": "https://www.archdaily.com.br/pt/1151193/residencia-la-memoire-studio-phh-architects",
       "mentions": [],
       "pubDate": "2026-12-29T12:00:00+00:00"
     },
@@ -1096,6 +1338,18 @@
       "pubDate": "2026-12-29T11:00:00+00:00"
     },
     {
+      "id": "0b9d40f19c8b",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Vogue’s Guide to the Lingerie Brands to Know in 2026",
+      "excerpt": "These are the best lingerie brands for all bodies, styles, and price ranges. Whether it’s comfort or confidence, shop Natori, Skims, Fleur du Mal and more.",
+      "image": "https://assets.vogue.com/photos/6b1c53ed6ba133d27aa46e60/master/pass/ARAKS_QUINTANA_JAM_SHOPIFY-2.jpg",
+      "link": "https://www.vogue.com/article/best-lingerie-brands",
+      "mentions": [],
+      "pubDate": "2026-12-29T11:00:00+00:00"
+    },
+    {
       "id": "9f0e6c6b120f",
       "editorial": "moda",
       "scope": "internacional",
@@ -1116,18 +1370,6 @@
       "excerpt": "Vogue asked a tarot reader and astrologer to predict 2027 trends.",
       "image": "https://assets.vogue.com/photos/6b297d79900368eef2ce34d6/master/pass/Astrology_V2.jpg",
       "link": "https://www.vogue.com/article/fashion-forecast-a-tarot-reader-and-astrologer-predict-2027-trends",
-      "mentions": [],
-      "pubDate": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "id": "0b9d40f19c8b",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Vogue’s Guide to the Lingerie Brands to Know in 2026",
-      "excerpt": "These are the best lingerie brands for all bodies, styles, and price ranges. Whether it’s comfort or confidence, shop Natori, Skims, Fleur du Mal and more.",
-      "image": "https://assets.vogue.com/photos/6b1c53ed6ba133d27aa46e60/master/pass/ARAKS_QUINTANA_JAM_SHOPIFY-2.jpg",
-      "link": "https://www.vogue.com/article/best-lingerie-brands",
       "mentions": [],
       "pubDate": "2026-12-29T11:00:00+00:00"
     },
@@ -1315,42 +1557,6 @@
       "pubDate": "2026-12-29T09:00:54+00:00"
     },
     {
-      "id": "426fd503663b",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Sessão da Tarde hoje: Qual filme a Globo exibe nesta terça-feira (29/12/2026)",
-      "excerpt": "Clássico da Disney estrelado por Amy Adams mistura animação, música e choque cultural em plena Nova York.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/Filme-Encantada-1.png",
-      "link": "https://capricho.abril.com.br/entretenimento/sessao-da-tarde-hoje-qual-filme-a-globo-exibe-nesta-terca-feira-29-12-2026/",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:00:47+00:00"
-    },
-    {
-      "id": "2ba127c891e8",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Look do dia: Kardashian-Jenner apostam no brilho natalino",
-      "excerpt": "Clã reúne acetinados, peles e vermelho intenso na festa de Natal e mostra como levar o glamour festivo para o dia a dia.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2022/05/kardashians.jpg",
-      "link": "https://capricho.abril.com.br/moda/look-do-dia-kardashian-jenner-apostam-no-brilho-natalino/",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:00:16+00:00"
-    },
-    {
-      "id": "9daed9192d2d",
-      "editorial": "em-pauta",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "Can a Bag’s Texture Become Its Signature?",
-      "excerpt": "Louis Vuitton’s newly reintroduced Epi line, which has roots in the 1980s, makes the case.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/2df2cc0e-ede7-4d59-83c2-fb9be50501f3.jpg",
-      "link": "https://www.elle.com/fashion/accessories/a74785131/louis-vuitton-epi-leather-bags/",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:00:00+00:00"
-    },
-    {
       "id": "74b8e459a872",
       "editorial": "moda",
       "scope": "internacional",
@@ -1377,64 +1583,16 @@
       "pubDate": "2026-12-29T09:00:00+00:00"
     },
     {
-      "id": "d18121233448",
-      "editorial": "cultura",
+      "id": "7b204fa59b23",
+      "editorial": "moda",
       "scope": "internacional",
       "source": "Who What Wear",
-      "title": "Not Trainers, Not Ankle Boots—These Are the Flats and Heels That Look Chicest With Tights",
-      "excerpt": "Natalie Munro is Who What Wear UK’s news writer. Having worked in the fashion industry since her time at university—where she obtained a BA in Journalism from University of the Arts London…",
-      "image": "https://cdn.mos.cms.futurecdn.net/yDujpYjx5WemKuhxsFrtv4-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/opaque-tights-heels-loafers-outfits-kelly-rutherford-2026",
+      "title": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
+      "excerpt": "A little fashion clairvoyance, courtesy of a handbag-obsessed editor.",
+      "image": "https://cdn.mos.cms.futurecdn.net/3xGaWcy2DFay529as3LcE6-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
       "mentions": [],
       "pubDate": "2026-12-29T09:00:00+00:00"
-    },
-    {
-      "id": "cbfae9785b5f",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "Antiga escola de 1910 ganha expansão contemporânea e vira centro universitário em Montreal",
-      "excerpt": "Com 5.910 m², o projeto preserva a fachada histórica em estilo neotudor e acrescenta dois pavimentos de linguagem contemporânea, com espaços dedicados à aprendizagem, à pesquisa e ao empreendedorismo",
-      "image": "https://s2-casavogue.glbimg.com/9AgSzW_igt92cpuyh9PxZ9IWQDE=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/A/l/l6N5Q5SnOuEzZhKngrhQ/antiga-escola-1910-vira-centro-universitario-1.jpg",
-      "link": "https://casavogue.globo.com/esg/educacao/noticia/2026/12/antiga-escola-de-1910-ganha-expansao-contemporanea-e-vira-centro-universitario-em-montreal.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:00:00+00:00"
-    },
-    {
-      "id": "b579ab1f922e",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "A costa mais tranquila da Espanha pode ser a melhor surpresa do Mediterrâneo",
-      "excerpt": "Falar da \"Espanha esvaziada\" remete ao despovoamento rural do interior; mas o que acontece com o fenômeno das moradias que ficam vazias sazonalmente no litoral, fora da temporada de verão?",
-      "image": "https://s2-casavogue.glbimg.com/Qmm9L-M0Xb5SYip1SofLsq-aQNg=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/J/J/3uerSVQfiYqGzC01EY5w/a-costa-mais-tranquila-da-espanha-pode-ser-surpresa.jpg",
-      "link": "https://casavogue.globo.com/lazer-e-cultura/viagem/noticia/2026/12/a-costa-mais-tranquila-da-espanha-pode-ser-a-melhor-surpresa-do-mediterraneo.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:00:00+00:00"
-    },
-    {
-      "id": "e16c4a6f8bed",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Highsnobiety",
-      "title": "Converse’s Greasiest Chuck Taylors Belong in the 'Mad Max' Universe",
-      "excerpt": "Converse debuts a Distressed Leather Chuck 70 sneaker which looks like it survived the apocalypse in the most luxe way.",
-      "image": null,
-      "link": "https://www.highsnobiety.com/p/converse-chuck-70-distressed-leather/",
-      "mentions": [],
-      "pubDate": "2026-12-29T08:59:46+00:00"
-    },
-    {
-      "id": "16df0bd36431",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Highsnobiety",
-      "title": "adidas’ Blue Leather Sneaker Is as Luxe as It Is Spezial",
-      "excerpt": "adidas drops a nice vintage-ish blue leather Handball Spezial sneaker. Here's everything on the luxe release.",
-      "image": null,
-      "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-leather/",
-      "mentions": [],
-      "pubDate": "2026-12-29T08:57:00+00:00"
     },
     {
       "id": "c77f17a2b05e",
@@ -1447,30 +1605,6 @@
       "link": "https://hypebeast.com/2026/12/nude-project-sebago-capsides-ranger-collaboration-release-info",
       "mentions": [],
       "pubDate": "2026-12-29T08:54:04+00:00"
-    },
-    {
-      "id": "de675fa3a4d4",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Highsnobiety",
-      "title": "Nike’s All-New Thicc Sneaker Is Like a Swoosh Balenci-HOKA Runner",
-      "excerpt": "Nike's Flow Neva is a brand-new HOKA-coded sneaker developed by the Greater China team. Here's everything on the exclusive release.",
-      "image": null,
-      "link": "https://www.highsnobiety.com/p/nike-flow-neva-sneakers/",
-      "mentions": [],
-      "pubDate": "2026-12-29T08:54:00+00:00"
-    },
-    {
-      "id": "4991b9689025",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Highsnobiety",
-      "title": "Nike’s Winter-Worthy Air Max Has a Wild Side",
-      "excerpt": "Nike's Air Max 95 Big Bubble \"Fauna Brown\" sneaker is the latest wild & winter-ready sneaker wrapped in fur & reptilian textures.",
-      "image": null,
-      "link": "https://www.highsnobiety.com/p/nike-air-max-95-fauna-brown-pony-hair/",
-      "mentions": [],
-      "pubDate": "2026-12-29T08:52:36+00:00"
     },
     {
       "id": "4660f4e6e770",
@@ -1567,18 +1701,6 @@
       "link": "https://www.vogue.co.uk/article/opulent-fashion-outfits",
       "mentions": [],
       "pubDate": "2026-12-29T07:09:00+00:00"
-    },
-    {
-      "id": "4e51e484b298",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "Pisces Daily Horoscope",
-      "excerpt": "(February 19 - March 20)",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/pisces-final-65c5440b949f5.jpg",
-      "link": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
-      "mentions": [],
-      "pubDate": "2026-12-29T07:00:02+00:00"
     },
     {
       "id": "a8799ef3e426",
@@ -1715,18 +1837,6 @@
       "pubDate": "2026-12-29T06:00:00+00:00"
     },
     {
-      "id": "eccd43954b60",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Vogue Paris",
-      "title": "La leçon de Nanni Moretti, réalisateur des Cœurs affamés : “La première idée est souvent la pire”",
-      "excerpt": "Dans Les Cœurs affamés, son nouveau film, Nanni Moretti met en scène Jasmine Trinca et Louis Garrel dans une histoire d’amour impossible, étirée à travers l’Europe. Rencontre.",
-      "image": "https://media.vogue.fr/photos/6b23fa73373a5e4c6ac841b5/master/pass/interview%20Nanni%20Moretti%20film%20LES%20COEURS%20AFFAMES%20-%20Louis%20garrel%20%C2%A9%20Alberto%20Novelli.jpg",
-      "link": "https://www.vogue.fr/article/interview-lecon-cinema-nanni-moretti-realisateur-les-coeurs-affames-film",
-      "mentions": [],
-      "pubDate": "2026-12-29T06:00:00+00:00"
-    },
-    {
       "id": "08f20996cda1",
       "editorial": "lifestyle",
       "scope": "internacional",
@@ -1749,18 +1859,6 @@
       "link": "https://www.wallpaper.com/architecture/top-10-architecture-moments-of-2026",
       "mentions": [],
       "pubDate": "2026-12-29T05:00:00+00:00"
-    },
-    {
-      "id": "c5625c6c1810",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Hypebeast",
-      "title": "The Keith Haring Pop Shop x Albino & Preto Capsule Puts Pop Art in a Chokehold",
-      "excerpt": "Summary Albino & Preto and Keith Haring Pop Shop have joined forces on a capsule built around jiu-jitsu training gear and everyday staplesHaring's graphics appear across a gi, rash guards, shorts…",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fkeith-haring-pop-shop-albino-preto-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-      "link": "https://hypebeast.com/2026/12/keith-haring-pop-shop-albino-preto-collaboration-collection-release-info",
-      "mentions": [],
-      "pubDate": "2026-12-29T03:41:57+00:00"
     },
     {
       "id": "e302e2637946",
@@ -1787,18 +1885,6 @@
       "pubDate": "2026-12-29T00:01:00+00:00"
     },
     {
-      "id": "36a9ed37b372",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Highsnobiety",
-      "title": "Shai’s Signature Nike Hoops Shoe Is as Saucy as the Original",
-      "excerpt": "Nike reveals Shai Gilgeous-Alexander's signature shoe, the Shai 002. It's just as clean as his first sneaker.",
-      "image": null,
-      "link": "https://www.highsnobiety.com/p/nike-shai-002/",
-      "mentions": [],
-      "pubDate": "2026-12-28T21:52:39+00:00"
-    },
-    {
       "id": "7ea7aed31e06",
       "editorial": "moda",
       "scope": "internacional",
@@ -1811,18 +1897,6 @@
       "pubDate": "2026-12-28T21:26:04+00:00"
     },
     {
-      "id": "f4f0cb65c088",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Look all black com brilhos é uma das apostas de Maisa para o Ano-Novo",
-      "excerpt": "Atriz escolheu um 'pretinho' nada básico para a primeira noite de festas dessa temporada e combinou top de brilho com o tão amado mini shorts.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-14.52.31.jpeg",
-      "link": "https://capricho.abril.com.br/moda/look-all-black-com-brilhos-e-uma-das-aposta-de-maisa-para-o-ano-novo/",
-      "mentions": [],
-      "pubDate": "2026-12-28T19:51:09+00:00"
-    },
-    {
       "id": "87066d0aa048",
       "editorial": "cultura",
       "scope": "internacional",
@@ -1833,30 +1907,6 @@
       "link": "http://www.thecut.com/article/the-pope-got-a-puppy.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
       "mentions": [],
       "pubDate": "2026-12-28T19:39:10+00:00"
-    },
-    {
-      "id": "425a8231029c",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Highsnobiety",
-      "title": "What Makes a Birkenstock a Birkenstock? “It’s Just Looking at the Feet.”",
-      "excerpt": "Birkenstock's chief product officer breaks down the Boston clog, from the origins of its name to how it makes collaborations work (or not).",
-      "image": null,
-      "link": "https://www.highsnobiety.com/p/birkenstock-boston-interview/",
-      "mentions": [],
-      "pubDate": "2026-12-28T19:37:17+00:00"
-    },
-    {
-      "id": "4339d7f93fcb",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Highsnobiety",
-      "title": "One Good Ski Set for Mogging the Slopes",
-      "excerpt": "One Good is Highsnobiety's series on the tried, tested, & trusted products we love. This round features a ski suit that will enhance your winter rides.",
-      "image": null,
-      "link": "https://www.highsnobiety.com/p/one-good-the-north-face-skims-skiwear/",
-      "mentions": [],
-      "pubDate": "2026-12-28T19:06:31+00:00"
     },
     {
       "id": "c113b5b5a4d8",
@@ -1905,18 +1955,6 @@
       "link": "https://revistamarieclaire.globo.com/cultura/noticia/2026/12/o-enigma-cuba-6-documentarios-que-ajudam-a-conhecer-a-ilha-e-seu-povo.ghtml",
       "mentions": [],
       "pubDate": "2026-12-28T16:43:00+00:00"
-    },
-    {
-      "id": "7c86c69cf35c",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "Cama suspensa, casa na árvore e escorregador na cozinha: uma casa divertida de R$ 4,3 milhões",
-      "excerpt": "Localizada em Minnesota, nos Estados Unidos, residência surpreende pela decoração lúdica e pelo contato com a natureza",
-      "image": "https://s2-casavogue.glbimg.com/Q3mpwr2hMCtUUc6D0aU9LI7o9Bo=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/m/J/CYRM3vTayn37cNLsxWDg/cama-suspensa-casa-na-arvore-e-escorregador-na-cozinha-uma-casa-divertida-de-r-4-3-milhoes-5-.jpg",
-      "link": "https://casavogue.globo.com/casa-vogue-estate/noticia/2026/12/cama-suspensa-casa-na-arvore-e-escorregador-na-cozinha-uma-casa-divertida-de-r-43-milhoes.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-28T16:26:46+00:00"
     },
     {
       "id": "4c5112c60da1",
@@ -1979,32 +2017,6 @@
       "pubDate": "2026-12-28T15:00:00+00:00"
     },
     {
-      "id": "beca2186ed3a",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "Capital Mundial dos Casamentos registra queda no número de uniões; entenda a crise",
-      "excerpt": "Las Vegas, nos Estados Unidos, tem cada vez menos celebrações matrimoniais",
-      "image": "https://s2-casavogue.glbimg.com/pgdfgJ2GojjdhOsk4yqjZNqPTeE=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/T/q/DX9ezfSFGwLWF5BOHiAg/capital-mundial-dos-casamentos-registra-queda-no-numero-de-unioes-entenda-a-crise-1-.jpg",
-      "link": "https://casavogue.globo.com/lazer-e-cultura/viagem/noticia/2026/12/capital-mundial-dos-casamentos-registra-queda-no-numero-de-unioes-entenda-a-crise.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-28T14:57:10+00:00"
-    },
-    {
-      "id": "8e7f07ae30af",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Harper's Bazaar US",
-      "title": "Bella Hadid Spent Her Christmas Volunteering at a Local Charity",
-      "excerpt": "She was even in charge of the toy drive",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/cd170e7b-4fbb-4123-b083-0a2ebc761cab.png",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74803053/bella-hadid-christmas-volunteering-los-ageles-charity-toy-drive-photos/",
-      "mentions": [
-        "Bella Hadid"
-      ],
-      "pubDate": "2026-12-28T14:22:39+00:00"
-    },
-    {
       "id": "8fd9e3b8a394",
       "editorial": "beleza",
       "scope": "internacional",
@@ -2053,30 +2065,6 @@
       "pubDate": "2026-12-28T14:00:25+00:00"
     },
     {
-      "id": "1735de55d552",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "Harper's Bazaar US",
-      "title": "34 New Year’s Nail Ideas to Help You Ring in 2027",
-      "excerpt": "These elevated styles are gilded, sparkly, and a little bit extra (in a good way)",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/hbz-winter-nail-trends-25-6949ed576181d.png",
-      "link": "https://www.harpersbazaar.com/beauty/nails/a74772227/new-years-nails-2027/",
-      "mentions": [],
-      "pubDate": "2026-12-28T14:00:00+00:00"
-    },
-    {
-      "id": "cd136beecdd7",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "Tradicional bola da Times Square, em Nova York, ganha novo visual para a virada de 2027",
-      "excerpt": "Constellation Ball recebe novos cristais de luxo",
-      "image": "https://s2-casavogue.glbimg.com/wbiD5VGaNfcTIgeihpo9TC2dzjU=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/h/B/rBrqzOQhGr72SsZjU3Mg/tradicional-bola-da-times-square-em-nova-york-ganha-novo-visual-para-a-virada-de-2027-7-.jpeg",
-      "link": "https://casavogue.globo.com/smart/noticia/2026/12/tradicional-bola-da-times-square-em-nova-york-ganha-novo-visual-para-a-virada-de-2027.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-28T13:43:47+00:00"
-    },
-    {
       "id": "e0d7f0124eda",
       "editorial": "lifestyle",
       "scope": "nacional",
@@ -2087,42 +2075,6 @@
       "link": "https://elle.com.br/lifestyle/sobremesas-geladas-e-faceis",
       "mentions": [],
       "pubDate": "2026-12-28T13:00:56+00:00"
-    },
-    {
-      "id": "7af93be26906",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "The Cut",
-      "title": "My Year of Betting on Hope",
-      "excerpt": "In work and in love, writes Marilee Fiebig, I was scared to start over. Luckily, I took the risk in 2026.",
-      "image": "https://pyxis.nymag.com/v1/imgs/634/fcb/87ca25f19014239ad7185bb8926cbf1b73-marilee-fiebig-1-ibay.1x.rsocial.w1200.jpg",
-      "link": "http://www.thecut.com/article/marilee-fiebig-essay-hope-andrew-shue.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "mentions": [],
-      "pubDate": "2026-12-28T13:00:45+00:00"
-    },
-    {
-      "id": "024de4d546a7",
-      "editorial": "beleza",
-      "scope": "internacional",
-      "source": "The Cut",
-      "title": "The Beauty Products Kiko Mizuhara Uses to the Last Drop",
-      "excerpt": "CurrentBody LED mask, Monastery retinol, and Nonfiction lip balm.",
-      "image": "https://pyxis.nymag.com/v1/imgs/f69/250/56b1502c5766486bdb09d9f5aafd49a708-lede-.1x.rsocial.w1200.jpg",
-      "link": "http://www.thecut.com/article/kiko-mizuhara-skin-care-routine-best-beauty-products.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "mentions": [],
-      "pubDate": "2026-12-28T13:00:45+00:00"
-    },
-    {
-      "id": "e12adfce4b56",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "The Cut",
-      "title": "My Year of Wanting More",
-      "excerpt": "In 2026, Reece Weaver said “good-bye” to the Dallas Cowboys Cheerleaders and “hello” to new, even sparklier dreams.",
-      "image": "https://pyxis.nymag.com/v1/imgs/aea/bc2/437527d5de2da8e51c6bb18e59b010c0e1-reeeweaver-lede.1x.rsocial.w1200.jpg",
-      "link": "http://www.thecut.com/article/reece-weaver-my-year-of-wanting-more.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "mentions": [],
-      "pubDate": "2026-12-28T12:00:37+00:00"
     },
     {
       "id": "6ed2b251c6e6",
@@ -2161,30 +2113,6 @@
       "pubDate": "2026-12-28T09:50:00+00:00"
     },
     {
-      "id": "3776e2964cdb",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "ArchDaily Brasil",
-      "title": "Pietro Porcinai: Um Arquiteto Paisagista Modernista",
-      "excerpt": "A primeira monografia abrangente, criada em colaboração com o arquivo Porcinai, sobre um dos arquitetos paisagistas mais influentes do século XX. Um herói modernista pouco reconhecido, Pietro…",
-      "image": null,
-      "link": "https://www.archdaily.com.br/pt/1190974/pietro-porcinai-um-arquiteto-paisagista-modernista",
-      "mentions": [],
-      "pubDate": "2026-12-28T09:15:00+00:00"
-    },
-    {
-      "id": "50ba9b8cb358",
-      "editorial": "moda",
-      "scope": "nacional",
-      "source": "ArchDaily Brasil",
-      "title": "Os marcos da vida de um arquiteto",
-      "excerpt": "Aos 90 anos, o arquiteto austríaco Carl Pruscha reflete sobre a obra de sua vida e a classifica como um fracasso — um veredito que Nipun Prabhakar testa pelo Nepal e pelo Sri Lanka. Publicado como o…",
-      "image": null,
-      "link": "https://www.archdaily.com.br/pt/1190960/os-marcos-da-vida-de-um-arquiteto",
-      "mentions": [],
-      "pubDate": "2026-12-28T09:05:00+00:00"
-    },
-    {
       "id": "de0bfdd65112",
       "editorial": "beleza",
       "scope": "internacional",
@@ -2193,30 +2121,6 @@
       "excerpt": "In Taipei, 22STUDIO are transforming concrete into timepieces, pens and trophies, turning an everyday construction material into highly coveted items. Now they’re launching a speaker",
       "image": "https://cdn.mos.cms.futurecdn.net/F4U3SJFBX8YWuxTdruGzXK-1920-80.jpg",
       "link": "https://www.wallpaper.com/tech/the-beauty-of-concrete-taiwanese-designers-22studio-elevate-an-industrial-material",
-      "mentions": [],
-      "pubDate": "2026-12-28T09:00:00+00:00"
-    },
-    {
-      "id": "f5572216c2a5",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "Casa de veraneio combina itens de decoração de Brasil e Portugal",
-      "excerpt": "A região da Comporta, em Portugal, abriga uma antiga casa de veraneio, arquitetada por Nuno Lopes e reformada por Carolina Maluhy para uma família de brasileiros",
-      "image": "https://s2-casavogue.glbimg.com/7i49NcUOrJ4wwn0-bv6l4cd3ee8=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/K/k/FAIzi7SQeH0G5lgFOYxg/carolina-maluhy-casa-vogue-5-.jpg",
-      "link": "https://casavogue.globo.com/interiores/casas/noticia/2026/12/casa-de-veraneio-combina-itens-de-decoracao-de-brasil-e-portugal.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-28T09:00:00+00:00"
-    },
-    {
-      "id": "f9d72f69420d",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Casa Vogue",
-      "title": "17 destinos remotos pelo mundo que merecem entrar no seu roteiro",
-      "excerpt": "De ilhas da Polinésia a uma cidade na Sibéria, esses destinos merecem entrar na lista de qualquer amante de aventura",
-      "image": "https://s2-casavogue.glbimg.com/EL0837kT3wzRKBiJKXZvadSS-Dg=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/8/Y/GNWUMIQEuRVJ4S9UppNw/gettyimages-913068418.jpg",
-      "link": "https://casavogue.globo.com/lazer-e-cultura/viagem/noticia/2026/12/17-destinos-remotos-pelo-mundo.ghtml",
       "mentions": [],
       "pubDate": "2026-12-28T09:00:00+00:00"
     },
@@ -2455,18 +2359,6 @@
       "pubDate": "2026-12-26T12:29:00+00:00"
     },
     {
-      "id": "334b463a06f5",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Harper's Bazaar Brasil",
-      "title": "Os hits que marcaram 2026",
-      "excerpt": "Ao longo de 2026, lançamentos chegaram às plataformas e ganharam as redes sociais. De Lady Gaga, Madonna e Bruno Mars a Anitta, Charli XCX, Olivia Rodrigo e Tame Impala, o ano trouxe novidades de…",
-      "image": "https://harpersbazaar.uol.com.br/wp-content/uploads/2026/12/adela-nicole-kidman-768x447.jpg",
-      "link": "https://harpersbazaar.uol.com.br/cultura/os-hits-que-marcaram-2026/",
-      "mentions": [],
-      "pubDate": "2026-12-26T11:26:07+00:00"
-    },
-    {
       "id": "b740c5602970",
       "editorial": "moda",
       "scope": "nacional",
@@ -2541,18 +2433,6 @@
       "pubDate": "2026-12-25T14:23:06+00:00"
     },
     {
-      "id": "520ef1142346",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Steal the Look",
-      "title": "O que levar na bolsa de praia no Réveillon? 7 itens indispensáveis",
-      "excerpt": "Vai passar o Réveillon na praia? Confira os itens indispensáveis para levar na bolsa e aproveitar o dia com conforto e praticidade.",
-      "image": "https://static.stealthelook.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-15T150706.728.png",
-      "link": "https://stealthelook.com.br/o-que-levar-na-bolsa-de-praia-no-reveillon-8-itens-indispensaveis/",
-      "mentions": [],
-      "pubDate": "2026-12-25T13:00:00+00:00"
-    },
-    {
       "id": "9d8081e8f762",
       "editorial": "cultura",
       "scope": "nacional",
@@ -2611,54 +2491,6 @@
       "link": "https://monocle.com/travel/hospitality/how-to-be-a-good-dinner-guest/",
       "mentions": [],
       "pubDate": "2026-12-24T00:01:00+00:00"
-    },
-    {
-      "id": "82fa2c137be0",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Monocle",
-      "title": "It’s time to find your sea legs with our 2026/2027 edition of ‘The Escapist’",
-      "excerpt": "From the luxury groups and operators rethinking ocean travel to the canny entrepreneurs breathing new life into their hometowns, there’s plenty going on around the world to inspire your next…",
-      "image": "https://monocle.com/wp-content/uploads/2026/12/EDS-LETTER.jpg?fit=1011%2C730&#038;resize=1011%2C730",
-      "link": "https://monocle.com/travel/escapist-andrew-tuck-editor-letter-2027/",
-      "mentions": [],
-      "pubDate": "2026-12-23T18:57:00+00:00"
-    },
-    {
-      "id": "7961f120d5ce",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Monocle",
-      "title": "Sailing the Nile from Luxor to Aswan aboard the ‘Nile Canopus’",
-      "excerpt": "Sailing, cruising, drifting along - the appeal of life aboard a handsomely decked-out vessel is winning over a new generation of travellers and luxury players. The post Sailing the Nile from Luxor to…",
-      "image": "https://monocle.com/wp-content/uploads/2026/12/EGYPT-BEYOND_Monocle_Elena-Heatherwick-1657_CROP.jpg?w=584&#038;resize=584%2C730",
-      "link": "https://monocle.com/travel/sailing-nile-luxor-aswan-nile-canopus-boat/",
-      "mentions": [],
-      "pubDate": "2026-12-23T18:56:00+00:00"
-    },
-    {
-      "id": "75f45352cc99",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Monocle",
-      "title": "One peninsula on the cusp of Croatia, Slovenia and Italy: Monocle’s roadtrip across Istria",
-      "excerpt": "Though part of three countries, the Adriatic’s largest peninsula has an identity of its own. We take a journey to savour the region’s cuisine, culture and way of life. The post One peninsula on the…",
-      "image": "https://monocle.com/wp-content/uploads/2026/12/PSorgetti_07671_CROP.jpg?resize=584%2C730",
-      "link": "https://monocle.com/travel/itinerary-experience-road-trip-istria-trieste-rovinj-labin/",
-      "mentions": [],
-      "pubDate": "2026-12-23T18:56:00+00:00"
-    },
-    {
-      "id": "453917ac2f5c",
-      "editorial": "lifestyle",
-      "scope": "internacional",
-      "source": "Monocle",
-      "title": "Beyond the superyachts: Why the Costa Smeralda’s real luxury is its landscape",
-      "excerpt": "Amid the undisturbed terrain of this stretch of the Med, you’ll find natural wine, good food and striking modernist architecture – but the true draw is the setting itself. The post Beyond the…",
-      "image": "https://monocle.com/wp-content/uploads/2026/12/Blue-Zone-monocle-Andrea-Pugiotto-hr-_DSF6632_CROP.jpg?w=584&#038;resize=584%2C730",
-      "link": "https://monocle.com/travel/sardinia-costa-smeralda-luxury-local-traditions/",
-      "mentions": [],
-      "pubDate": "2026-12-23T18:55:00+00:00"
     }
   ]
 }
