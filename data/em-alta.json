@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-29T09:19:44.284894+00:00",
+  "generatedAt": "2026-12-29T17:49:42.648529+00:00",
   "items": [
+    {
+      "id": "1478b73d8fb9",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Ralph Lauren Fall 1995 Ready-to-Wear",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/master/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg",
+      "link": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
+      "mentions": [],
+      "pubDate": "2026-12-29T17:47:22+00:00",
+      "trendingReason": null
+    },
     {
       "id": "bba09b2e9da4",
       "editorial": "moda",
@@ -13,100 +26,85 @@
       "mentions": [
         "Gucci"
       ],
-      "pubDate": "2026-12-29T09:18:00+00:00",
+      "pubDate": "2026-12-29T17:47:22+00:00",
       "trendingReason": null
     },
     {
-      "id": "6408694bc895",
+      "id": "37f4293abdd8",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "The $6 Lip and Cheek Tint ELLE Editors Love",
+      "excerpt": "We can’t get enough of this stain.",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/eb76c304-ad3c-42a4-aeaa-120e38ad72d9.jpg",
+      "link": "https://www.elle.com/beauty/makeup-skin-care/a74762913/elf-sheer-for-it-blush-lip-tint-review/",
+      "mentions": [],
+      "pubDate": "2026-12-29T17:38:37+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "e4e5eaeee6a1",
+      "editorial": "cultura",
+      "scope": "internacional",
+      "source": "Harper's Bazaar US",
+      "title": "The New Generation of Pop Girls Takes Over the Movies",
+      "excerpt": "From Charli XCX’s Wuthering Heights soundtrack to Ethel Cain’s vocals in Werwulf , the pop girls made their presence known in the music of 2026 movies",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/3e8bbae2-5181-4efb-b05c-b327237edf6a.jpg",
+      "link": "https://www.harpersbazaar.com/culture/art-books-music/a74731320/pop-girls-movies-2026-soundtracks-scores/",
+      "mentions": [],
+      "pubDate": "2026-12-29T17:01:35+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "80c89e1805ba",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Capricho",
+      "title": "Como fazer a maquiagem marcante de Lara Raj, do KATSEYE",
+      "excerpt": "Do glow na pele ao olhar marcante e à boca bem contornada, veja como reproduzir a maquiagem característica da cantora",
+      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/Maquiagem-Lara-Raj-do-KATSEYE.png",
+      "link": "https://capricho.abril.com.br/beleza/como-fazer-a-maquiagem-marcante-de-lara-raj-do-katseye/",
+      "mentions": [],
+      "pubDate": "2026-12-29T17:00:05+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "9b2f6cfe1169",
+      "editorial": "lifestyle",
+      "scope": "nacional",
+      "source": "Casa Vogue",
+      "title": "Homem transforma caminhão de mudanças em casa de 19 m²",
+      "excerpt": "Adaptação levou 18 meses e custou R$ 488 mil",
+      "image": "https://s2-casavogue.glbimg.com/n7dBVJuNi8FLJgjD03iHb74zX10=/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2026/z/N/VPF7VtSuePw6n4NZrYsg/homem-transforma-caminhao-de-mudancas-em-casa-de-19-m2-2-.jpg",
+      "link": "https://casavogue.globo.com/smart/noticia/2026/12/homem-transforma-caminhao-de-mudancas-em-casa-de-19-m.ghtml",
+      "mentions": [],
+      "pubDate": "2026-12-29T16:55:33+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "ed6abaea55a7",
       "editorial": "moda",
       "scope": "internacional",
-      "source": "Vogue US",
-      "title": "Gucci Spring 1997 Ready-to-Wear",
+      "source": "Harper's Bazaar US",
+      "title": "7 Ways to Style Your Hiking Boots This Winter",
+      "excerpt": "The pragmatic footwear gets a fashion touch",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/609fb358-cbea-4a1e-92e0-cfbcff28d907.jpg",
+      "link": "https://www.harpersbazaar.com/fashion/trends/a74718044/how-to-style-hiking-boots-winter-outfits/",
+      "mentions": [],
+      "pubDate": "2026-12-29T16:52:15+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "7535742e8ef9",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Elle US",
+      "title": "Katy Perry and Justin Trudeau Coordinate in Matching Christmas Looks in New Photos",
       "excerpt": "",
-      "image": "https://assets.vogue.com/photos/6b252fd7a3d3ed12ba1c1579/master/pass/00039-gucci-spring-1997-ready-to-wear-CN10078131-georgina-grenville.jpg",
-      "link": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
-      "mentions": [
-        "Gucci"
-      ],
-      "pubDate": "2026-12-29T09:18:00+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "832a34eebc4a",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa e Jardim",
-      "title": "Bancada para refeições rápidas na cozinha: medidas mínimas + 19 inspirações",
-      "excerpt": "Com planejamento e medidas adequadas, bancadas substituem mesas tradicionais, ampliam a funcionalidade e se adaptam até a cozinhas com menos de 10 m²",
-      "image": "https://s2-casaejardim.glbimg.com/q7q5EdEsyoTOvssiPEKb-iuu5dI=/i.s3.glbimg.com/v1/AUTH_a0b7e59562ef42049f4e191fe476fe7d/internal_photos/bs/2024/S/2/9BJqu7S36BAJpAIX3Bfg/2022-01-31-pilares-guiam-projeto-de-apartamento-totalmente-integrado-2.jpeg",
-      "link": "https://revistacasaejardim.globo.com/decoracao/noticia/2026/12/bancada-cozinha-medidas-refeicoes-rapidas.ghtml",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/a54ce94f-a349-48bc-bc84-14a966317c13.png",
+      "link": "https://www.elle.com/culture/celebrities/a74811237/katy-perry-justin-trudeau-christmas-holiday-instagram-photos-2026/",
       "mentions": [],
-      "pubDate": "2026-12-29T09:10:01+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "ad4940773219",
-      "editorial": "lifestyle",
-      "scope": "nacional",
-      "source": "Casa e Jardim",
-      "title": "Como criar um jardim inspirado na Mata Atlântica apenas com plantas nativas",
-      "excerpt": "Conheça as espécies mais indicadas para o paisagismo residencial e saiba como combiná-las e distribuí-las em quintais e varandas",
-      "image": "https://s2-casaejardim.glbimg.com/pcg0zWbctoK4MxPjuwmP3lOmex4=/i.s3.glbimg.com/v1/AUTH_a0b7e59562ef42049f4e191fe476fe7d/internal_photos/bs/2025/B/T/O1hpzIRWWaThhHt0JBYw/3-fachada-telhado-ceramica-colonial-paisagismo-david-bastos.jpg",
-      "link": "https://revistacasaejardim.globo.com/paisagismo/noticia/2026/12/como-criar-um-jardim-inspirado-na-mata-atlantica-apenas-com-plantas-nativas.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:05:00+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "c45682c94705",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Marie Claire Brasil",
-      "title": "Otimismo e alegria: 6 perfumes para dar as boas-vindas a um novo ano",
-      "excerpt": "Selecionamos fragrâncias com notas cítricas, frutadas e florais que evocam frescor, vitalidade e aquela vontade de começar tudo de novo",
-      "image": "https://s2-marieclaire.glbimg.com/TthrTeyyJ5DPWAncNniicX4zk60=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/4/u/6TvodCSWWcwBRDSekm0g/1.-5.jpg",
-      "link": "https://revistamarieclaire.globo.com/beleza/noticia/2026/12/otimismo-e-alegria-6-perfumes-para-dar-as-boas-vindas-a-um-novo-ano.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:03:01+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "821586fc31e8",
-      "editorial": "beleza",
-      "scope": "nacional",
-      "source": "Marie Claire Brasil",
-      "title": "Ano-Novo na praia: 5 penteados elegantes para driblar o calor e a umidade",
-      "excerpt": "Veja ideias práticas para enfrentar a brisa beira-mar e manter o visual intacto na virada",
-      "image": "https://s2-marieclaire.glbimg.com/hFGA5m7qITOBbJ_n7zvPy-8fR-c=/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2026/2/H/cmZxaYSWCGlfjIzdCzXA/saveclip.app-453070251-18482985973063211-3362078406332985252-n-2.jpg",
-      "link": "https://revistamarieclaire.globo.com/beleza/noticia/2026/12/ano-novo-na-praia-5-penteados-elegantes-para-driblar-o-calor-e-a-umidade.ghtml",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:03:00+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "7b9167d638ea",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Qual a fase da Lua nesta terça-feira (29/12/2026)? Veja o calendário",
-      "excerpt": "Na reta final de 2026, a Lua segue em transição minguante após a Cheia e se aproxima da virada para o Quarto Minguante.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2021/08/fases_lua_astrologia.jpg",
-      "link": "https://capricho.abril.com.br/comportamento/qual-a-fase-da-lua-nesta-terca-feira-29-12-2026-veja-o-calendario/",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:00:54+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "426fd503663b",
-      "editorial": "cultura",
-      "scope": "nacional",
-      "source": "Capricho",
-      "title": "Sessão da Tarde hoje: Qual filme a Globo exibe nesta terça-feira (29/12/2026)",
-      "excerpt": "Clássico da Disney estrelado por Amy Adams mistura animação, música e choque cultural em plena Nova York.",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/Filme-Encantada-1.png",
-      "link": "https://capricho.abril.com.br/entretenimento/sessao-da-tarde-hoje-qual-filme-a-globo-exibe-nesta-terca-feira-29-12-2026/",
-      "mentions": [],
-      "pubDate": "2026-12-29T09:00:47+00:00",
+      "pubDate": "2026-12-29T16:32:22+00:00",
       "trendingReason": null
     }
   ]
