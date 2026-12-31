@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-31T02:21:17.575803+00:00",
+  "generatedAt": "2026-12-31T12:02:42.296991+00:00",
   "items": [
+    {
+      "id": "5bcfcd5636ed",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Vogue US",
+      "title": "Balenciaga Fall 1999 Ready-to-Wear",
+      "excerpt": "",
+      "image": "https://assets.vogue.com/photos/6b29030501590cc99007d668/master/pass/00012-balenciaga-fall-1999-ready-to-wear-CN10078409-anne-catherine-lacroix.jpg",
+      "link": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
+      "mentions": [
+        "Balenciaga"
+      ],
+      "pubDate": "2026-12-31T12:01:37+00:00",
+      "trendingReason": null
+    },
     {
       "id": "d50f74cd4c6b",
       "editorial": "moda",
@@ -11,7 +26,7 @@
       "image": "https://assets.vogue.com/photos/6b23cbeea22d6b50aec40e8f/master/pass/00044-ralph-lauren-fall-1999-ready-to-wear-CN10074348-teresa-lourenco.jpg",
       "link": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/ralph-lauren",
       "mentions": [],
-      "pubDate": "2026-12-31T02:20:11+00:00",
+      "pubDate": "2026-12-31T12:01:37+00:00",
       "trendingReason": null
     },
     {
@@ -24,85 +39,72 @@
       "image": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/master/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg",
       "link": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
       "mentions": [],
-      "pubDate": "2026-12-31T02:20:11+00:00",
+      "pubDate": "2026-12-31T12:01:37+00:00",
       "trendingReason": null
     },
     {
-      "id": "c844248d0b91",
+      "id": "e97559e1b3ed",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "I Got a “Nail Facial,” and My Manicure Has Never Looked Better—Now I’m Obsessed With This Polish Duo",
+      "excerpt": "Jamie Chevron is Who What Wear’s senior beauty editor based in New York City. She specializes in trend forecasting, having tested countless beauty products and treatments to inform her discerning…",
+      "image": "https://cdn.mos.cms.futurecdn.net/ehzJY3PmwxWRs7jjCgcsdJ-1920-80.png",
+      "link": "https://www.whowhatwear.com/beauty/nails/nail-facial-manicure",
+      "mentions": [],
+      "pubDate": "2026-12-31T12:00:00+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "fe687287c497",
+      "editorial": "beleza",
+      "scope": "internacional",
+      "source": "Who What Wear",
+      "title": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+      "excerpt": "Okay, obsessed.",
+      "image": "https://cdn.mos.cms.futurecdn.net/PdoZKojYz6rB54D4iq8J3V-1920-80.jpg",
+      "link": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+      "mentions": [],
+      "pubDate": "2026-12-31T12:00:00+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "b52c238799c7",
+      "editorial": "beleza",
+      "scope": "nacional",
+      "source": "Elle Brasil",
+      "title": "CORTES DE CABELO QUE SERÃO TENDÊNCIA NO VERÃO",
+      "excerpt": "Do pixie ao ultralongo, descubra quais são os cortes de cabelo que devem ganhar força na temporada mais quente do ano.",
+      "image": "https://images.elle.com.br/2026/12/cortes-de-cabelo-620x840.png",
+      "link": "https://elle.com.br/stories/cortes-de-cabelo-no-verao",
+      "mentions": [],
+      "pubDate": "2026-12-31T11:30:05+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "637e1546b95e",
+      "editorial": "moda",
+      "scope": "internacional",
+      "source": "Hypebeast",
+      "title": "HUMAN MADE Puts Its New Year Sheep on a Stadium Jacket and a Handmade Toy",
+      "excerpt": "Summary HUMAN MADE’s Year of the Sheep collection includes a wool stadium jacket, a check shirt and a keyringThe handmade sheep figure is exclusive to the online storeSales begin January 2 at 11 a.m…",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhuman-made-sheep-2027-wide-00.jpg?w=800&cbr=1&q=90&fit=max",
+      "link": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
+      "mentions": [],
+      "pubDate": "2026-12-31T11:20:50+00:00",
+      "trendingReason": null
+    },
+    {
+      "id": "d718bdd343f9",
       "editorial": "cultura",
       "scope": "internacional",
-      "source": "Vogue US",
-      "title": "In New York, Indie Music Lovers Are Ditching the Algorithm and Getting Into Gunk",
-      "excerpt": "In a time of streaming and AI music, an artist-run magazine offers a return to the analog.",
-      "image": "https://assets.vogue.com/photos/6aa05b243783063163ecff88/master/pass/260815_Gunk_Anniversary_party_secret_riso_club%20417.jpeg",
-      "link": "https://www.vogue.com/article/you-really-should-have-read-gunk-music-zine",
+      "source": "Vogue Paris",
+      "title": "Le Nouvel An au cinéma : quand minuit fait basculer le cours de l’histoire",
+      "excerpt": "Amours, déboires et nuits blanches : que révèle le réveillon du Nouvel An de notre irrépressible envie de tout changer ? Réponse sur grand écran.",
+      "image": "https://media.vogue.fr/photos/6b33d4728feeff17ce5516df/master/pass/AFP__20180209__CHL_100180__v1__HighRes__PhantomThread.jpg",
+      "link": "https://www.vogue.fr/article/nouvel-an-reveillon-cinema-films-scenes-cultes",
       "mentions": [],
-      "pubDate": "2026-12-31T01:54:15+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "39b3241698bd",
-      "editorial": "em-pauta",
-      "scope": "internacional",
-      "source": "Elle US",
-      "title": "Which Coach Bag Goes With Everything?",
-      "excerpt": "Two bags, endless outfit possibilities.",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/ca340d2e-af97-4ab9-9b56-55af4bfb27b4.jpg",
-      "link": "https://www.elle.com/fashion/shopping/a74655104/which-coach-bag-goes-with-everything/",
-      "mentions": [],
-      "pubDate": "2026-12-30T22:00:00+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "c9f47c2f0ac8",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "The Shopbop Sale Section Is Major RN—21 Chic Discounted Items You Won't Regret",
-      "excerpt": "Jennifer Camp Forbes is currently a senior shopping editor at Who What Wear, where she has worked in a variety of capacities for over a decade, including creative director and various editor roles…",
-      "image": "https://cdn.mos.cms.futurecdn.net/M2cid8L7erY6gyRhfSLNiT-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-shopbop-sale-picks-december-2026",
-      "mentions": [],
-      "pubDate": "2026-12-30T22:00:00+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "cb9608ffa49f",
-      "editorial": "cultura",
-      "scope": "internacional",
-      "source": "Vogue US",
-      "title": "The Biggest Celebrity Engagements of 2026",
-      "excerpt": "The latest couple to share their engagement news in 2026? Model Amelia Gray and her boyfriend, Nicolai Marciano.",
-      "image": "https://assets.vogue.com/photos/6b10a96a7b76cf4b9e09a076/master/pass/2255936057",
-      "link": "https://www.vogue.com/article/celebrity-engagements-2026",
-      "mentions": [],
-      "pubDate": "2026-12-30T21:25:19+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "34fa8ab88480",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "I Asked ChatGPT Which 2027 Color Trend Looks Good on Everyone—Here's the Answer (and What to Buy)",
-      "excerpt": "Allyson is a senior editor for Who What Wear. She joined the company in 2014 as co-founder Katherine Power's executive assistant and over the years has written hundreds of stories for Who What Wear…",
-      "image": "https://cdn.mos.cms.futurecdn.net/mhzMjSpP6K6MrKcKBgPDPj-1920-80.jpg",
-      "link": "https://www.whowhatwear.com/fashion/trends/muted-teal-color-trend",
-      "mentions": [],
-      "pubDate": "2026-12-30T21:05:23+00:00",
-      "trendingReason": null
-    },
-    {
-      "id": "f11d35645088",
-      "editorial": "moda",
-      "scope": "internacional",
-      "source": "Who What Wear",
-      "title": "J.Crew! Ref! Shopbop! Winter's Most Enticing Finds Are Hiding in These New Arrivals",
-      "excerpt": "Thirty items I'm adding to my cart.",
-      "image": "https://cdn.mos.cms.futurecdn.net/gBmiYEejzhbU3SUWqzvprg-1920-80.png",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-new-arrivals-jcrew-shopbop-reformation-winter-2026",
-      "mentions": [],
-      "pubDate": "2026-12-30T21:00:00+00:00",
+      "pubDate": "2026-12-31T11:15:08+00:00",
       "trendingReason": null
     }
   ]
